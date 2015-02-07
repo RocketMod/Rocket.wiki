@@ -2,7 +2,7 @@
 
 * [[Home]]
 * Administrative Guides
-  * [[Installing-Rocket]]
+  * [[Installing Rocket]]
   * [[Permissions]]
 * Development Guides
   * [[Getting Started]]
