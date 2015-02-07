@@ -5,4 +5,4 @@ You can read more about SteamCMD in their [official Wiki](https://developer.valv
 ```bash
 steamcmd +login <username&gt; <password&gt; +force_install_dir ..\Unturned +app_update 304930 -beta preview -betapassword OPERATIONMAPLELEAF +exit
 ```
-Once you have installed Unturned 3 backup the file Unturned\Unturned_Data\Managed\Assembly-CSharp.dll.
+Once you have installed Unturned 3 backup the file **Unturned\Unturned_Data\Managed\Assembly-CSharp.dll**.
