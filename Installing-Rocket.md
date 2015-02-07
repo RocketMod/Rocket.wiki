@@ -32,13 +32,13 @@ You find the individual plugin configurations in the folders matching their name
 Servers\<Instance>\Rocket\Plugins\<Plugin>
 ```
 
-###Permissions
+###[[Permissions]]
 To add groups or add players to groups edit the file 
 ```
 Servers\<Instance>\Rocket\Permissions.config
 ```
 
-###Rocket Settings
+###[[Rocket Settings]]
 To modify general Rocket settings you can edit the file
 ```
 Servers\<Instance>\Rocket\Rocket.config
