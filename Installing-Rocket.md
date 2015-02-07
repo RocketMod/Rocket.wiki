@@ -38,8 +38,8 @@ To add groups or add players to groups edit the file
 Servers\<Instance>\Rocket\Permissions.config
 ```
 
-###Rocket Configuration
-To modify general rocket settings you can edit the file
+###Rocket Settings
+To modify general Rocket settings you can edit the file
 ```
 Servers\<Instance>\Rocket\Rocket.config
 ```
