@@ -1,5 +1,5 @@
 ## Basics
-Rocket handles permissions in the file **Unturned\<Instance&gt;\Rocket\Permissions.config**
+Rocket handles permissions in the file **Unturned\&lt;Instance&gt;\Rocket\Permissions.config**
 
 This file contains basic options to customize the permission features, groups with permissions and assignments and a whitelist for groups.
 
