@@ -14,7 +14,7 @@ This is how a Rocket settings file could look like:
 ```
 ## Detailed explanations
 ###EnableRcon
-Whether the **RocketRcon ** feature should be enabled for this instance or not.
+Whether the **RocketRcon** feature should be enabled for this instance or not.
 The Rcon implementation is a simple telnet server that can be used with the build in client in Windows or Putty.
 ###RconPassword
 This is the password you have to login with
