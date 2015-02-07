@@ -1,29 +1,15 @@
-Configure Permissions
+# Basic Configuration
 
-Basic Configuration
-
- 
-
-Options:
-
+**Options:**
 ShowGroup: Whether to show group in chat or not (Not implemented yet)
-
 DefaultGroupName: The name of the group that guests are in
-
 AdminGroupDisplayName: The display name of /admin made admins
-
 Format: The format of the plugin prefix in chat (Not implemented yet)
 
- 
-
 Groups:
-
 Name: The internal name of this group
-
 Displayname: The display name of this group shown in the chat (Not implemented yet)
-
 Commands: List of commands this group can execute
-
 Members: List of CSteamIDs aka. STEAMID64
 
 ```xml
