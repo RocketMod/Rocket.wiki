@@ -9,3 +9,19 @@ Once you have installed Unturned 3 backup the file
 ```
 Unturned\Unturned_Data\Managed\Assembly-CSharp.dll
 ```
+
+##Download & Install
+Download the latest Rocket from [here](https://ci.rocket.foundation/job/Rocket%20Release/lastStableBuild/artifact/RocketLoader/bin/Release/Rocket.zip) and unzip it into the folder Unturned_Data\Managed\. 
+
+##Installation of additional Plugins
+You can get additional plugins [here](https://rocket.foundation/all-plugins/). Place the plugins into the folder ```
+Servers\<Instance>\Rocket\Plugins
+```
+and any libraries under 
+```
+Servers\<Instance>\Rocket\Plugins\Libraries
+```
+
+##Configuration
+To add groups or add players to groups edit the file 
+```Servers\<Instance name>\Rocket\Permissions.config. You find the individual plugin configurations in the Servers\<Instance name>\Rocket\Plugins, matching each plugins name.
