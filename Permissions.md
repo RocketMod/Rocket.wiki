@@ -2,9 +2,13 @@
 
 **Options:**
 ShowGroup: Whether to show group in chat or not (Not implemented yet)
+
 DefaultGroupName: The name of the group that guests are in
+
 AdminGroupDisplayName: The display name of /admin made admins
+
 Format: The format of the plugin prefix in chat (Not implemented yet)
+
 
 Groups:
 Name: The internal name of this group
