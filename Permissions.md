@@ -40,7 +40,8 @@ This is how a permissionfile could look like:
   </Groups>
   <WhitelistedGroups />
   <NotWhitelistedMessage>you are not whitelisted.</NotWhitelistedMessage>
-</Permissions>```
+</Permissions>
+```
 
 ## Detailed explanations
 
