@@ -1,20 +1,9 @@
-# Basic Configuration
+## Basics
+Rocket handles permissions in the file Unturned/<Instance>/Rocket/Permissions.config
 
-**Options:**
-ShowGroup: Whether to show group in chat or not (Not implemented yet)
+This file contains basic options to customize the permission features, groups with permissions and assignments and a whitelist for groups.
 
-DefaultGroupName: The name of the group that guests are in
-
-AdminGroupDisplayName: The display name of /admin made admins
-
-Format: The format of the plugin prefix in chat (Not implemented yet)
-
-
-Groups:
-Name: The internal name of this group
-Displayname: The display name of this group shown in the chat (Not implemented yet)
-Commands: List of commands this group can execute
-Members: List of CSteamIDs aka. STEAMID64
+This is how a permissionfile could look like:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -53,28 +42,72 @@ Members: List of CSteamIDs aka. STEAMID64
   <NotWhitelistedMessage>you are not whitelisted.</NotWhitelistedMessage>
 </Permissions>```
 
+## Detailed explanations
 
-If you want to enable the whitelist you have to change the line#
-`<WhitelistedGroups />`
+###ShowGroup
+Whether to show group in chat or not (Not implemented yet)
 
-to
+###DefaultGroupName
+The name of the group that guests are in
 
-`<WhitelistedGroups>
+###AdminGroupDisplayName
+The display name of /admin made admins
+
+###Format
+The format of the plugin prefix in chat (Not implemented yet)
+
+###WebPermissionsUrl
+**WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
+
+The hosted permissions file is a stripped down permissions file that basically contains the following:
+```xml
+
+<?xml version="1.0" encoding="utf-8"?>
+ <Permissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+ <Groups>
+    <Group>
+      <Name>default</Name>
+      <DisplayName>Guest</DisplayName>
+      <Commands>
+        <Command>reward</Command>
+        <Command>balance</Command>
+        <Command>pay</Command>
+      </Commands>
+    </Group>
+    <Group>
+      <Name>moderator</Name>
+      <DisplayName>Moderator</DisplayName>
+      <Members>
+        <Member>76561197960287930</Member>
+      </Members>
+      <Commands>
+        <Command>tp</Command>
+        <Command>tphere</Command>
+        <Command>i</Command>
+        <Command>test</Command>
+      </Commands>
+    </Group>
+  </Groups>
+</Permissions>
+```
+###WebPermissionsTimeout
+This defines the interval in seconds **WebPermissions** will retrieve new groups from your web server.
+
+###Groups
+**Name**: The internal name of this group
+**Displayname**: The display name of this group shown in the chat (Not implemented yet)
+**Commands**: List of commands this group can execute
+**Members**: List of CSteamIDs aka. STEAMID64
+
+###WhitelistedGroups 
+If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Name**s of those groups.
+Example: 
+```xml
+<WhitelistedGroups>
 <WhitelistedGroup>moderator</WhitelistedGroup>
 <WhitelistedGroup>vip</WhitelistedGroup>
-</WhitelistedGroups>`
-
-Change the contents of this element to a list of whatever groups you want whitelisted.
-
- 
-
-Extended configuration - Setup WebPermissions
-
-Rocket can retrieve permissions from a XML file over the internet. This is helpful when trying to sync groups and permissions across multiple servers.
-
-Rocket Permissions file:
-
-WebPermissionsUrl: The URL of the permissions file on the interwebz (Could be generated from a CMS)
-
-WebCacheTimeout: Time in seconds before Rocket tries to retrieve a newer permissions file
-
+</WhitelistedGroups>
+```
+###NotWhitelistedMessage
+If **WhitelistedGroups** are setup you can specify the kick message to not-whitelisted players here. 
+_Notice: The kickmessage will be: You are kicked from this server because <NotWhitelistedMessage>._
