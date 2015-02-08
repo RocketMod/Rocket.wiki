@@ -9,6 +9,7 @@ Once you have installed Unturned 3 backup the file
 ```
 Unturned\Unturned_Data\Managed\Assembly-CSharp.dll
 ```
+**Note: If you install Rocket on your normal Unturned install you will not be able to play Unturned. This is why we strongly recommend that you use Steam CMD.**
 
 ##Download & Install
 Download the latest Rocket from [here](https://ci.rocket.foundation/job/Rocket%20Release/lastStableBuild/artifact/RocketLoader/bin/Release/Rocket.zip) and unzip it into the folder Unturned_Data\Managed\. 
