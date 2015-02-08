@@ -30,7 +30,7 @@ Servers\<Instance>\Rocket\Plugins\Libraries
 ###Plugins
 You find the individual plugin configurations in the folders matching their name under 
 ```
-Servers\<Instance>\Rocket\Plugins\<Plugin>
+Servers\<Instance>\Rocket\Plugins\<Plugin>\<Plugin>.config
 ```
 
 ###[[Permissions]]
