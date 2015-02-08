@@ -22,6 +22,7 @@ This is how a permissionfile could look like:
       <Name>default</Name>
       <DisplayName>Guest</DisplayName>
       <Commands>
+        <Command>p</Command>
         <Command>reward</Command>
         <Command>balance</Command>
         <Command>pay</Command>
@@ -34,6 +35,7 @@ This is how a permissionfile could look like:
         <Member>76561197960287930</Member>
       </Members>
       <Commands>
+        <Command>p</Command>
         <Command>tp</Command>
         <Command>tphere</Command>
         <Command>i</Command>
