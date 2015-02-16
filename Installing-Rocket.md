@@ -6,9 +6,10 @@ You can read more about SteamCMD in their [official Wiki](https://developer.valv
 ```
 steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update 304930 -beta preview -betapassword OPERATIONMAPLELEAF +exit
 ```
-Once you have installed Unturned 3 backup the file 
+Once you have installed Unturned 3 backup the files
 ```
 Unturned\Unturned_Data\Managed\Assembly-CSharp.dll
+Unturned\Unturned_Data\Managed\UnityEngine.dll
 ```
 
 ##Download & Install
