@@ -44,7 +44,10 @@ This is how a permissionfile could look like:
     </Group>
   </Groups>
   <WhitelistedGroups />
+  <ReservedSlotsGroups />
+  <ReservedSlots>0</ReservedSlots>
   <NotWhitelistedMessage>you are not whitelisted.</NotWhitelistedMessage>
+  <AllSlotsReservedMessage>all slots are in use</AllSlotsReservedMessage>
 </Permissions>
 ```
 
@@ -72,7 +75,7 @@ The hosted permissions file is a stripped down permissions file that basically c
  <Permissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
  <Groups>
     <Group>
-      <Name>default</Name>
+      <Id>default</Id>
       <DisplayName>Guest</DisplayName>
       <Commands>
         <Command>reward</Command>
@@ -81,7 +84,7 @@ The hosted permissions file is a stripped down permissions file that basically c
       </Commands>
     </Group>
     <Group>
-      <Name>moderator</Name>
+      <Id>moderator</Id>
       <DisplayName>Moderator</DisplayName>
       <Members>
         <Member>76561197960287930</Member>
@@ -100,13 +103,13 @@ The hosted permissions file is a stripped down permissions file that basically c
 This defines the interval in seconds **WebPermissions** will retrieve new groups from your web server.
 
 ###Groups
-**Name**: The internal name of this group
+**Id**: The internal name of this group
 **Displayname**: The display name of this group shown in the chat (Not implemented yet)
 **Commands**: List of commands this group can execute
 **Members**: List of CSteamIDs aka. STEAMID64
 
 ###WhitelistedGroups 
-If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Name**s of those groups.
+If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Id**s of those groups.
 Example: 
 ```xml
 <WhitelistedGroups>
@@ -117,3 +120,20 @@ Example:
 ###NotWhitelistedMessage
 If **WhitelistedGroups** are setup you can specify the kick message to not-whitelisted players here. 
 _Notice: The kickmessage will be: You are kicked from this server because <NotWhitelistedMessage&gt;._
+
+###ReservedSlotsGroups
+If you want to reserve slots to players in a specific group you can setup this list to contain the **Id**s of those groups.
+Example: 
+```xml
+<ReservedSlotsGroups>
+<ReservedSlotsGroup>moderator</ReservedSlotsGroup>
+<ReservedSlotsGroup>vip</ReservedSlotsGroup>
+</ReservedSlotsGroups>
+```
+
+###ReservedSlots
+The amount of slots to reserve to players from the groups specified in **ReservedSlotsGroups**
+
+###AllSlotsReservedMessage
+If **ReservedSlotsGroups** are setup you can specify the kick message to not-reserved players here if the server is full. 
+_Notice: The kickmessage will be: You are kicked from this server because <AllSlotsReservedMessage&gt;._
