@@ -19,7 +19,7 @@ This is how a permissionfile could look like:
   <WebCacheTimeout>60</WebCacheTimeout>
   <Groups>
     <Group>
-      <Name>default</Name>
+      <Id>default</Id>
       <DisplayName>Guest</DisplayName>
       <Commands>
         <Command>p</Command>
@@ -29,7 +29,7 @@ This is how a permissionfile could look like:
       </Commands>
     </Group>
     <Group>
-      <Name>moderator</Name>
+      <Id>moderator</Id>
       <DisplayName>Moderator</DisplayName>
       <Members>
         <Member>76561197960287930</Member>
@@ -57,7 +57,7 @@ This is how a permissionfile could look like:
 Whether to show group in chat or not (Not implemented yet)
 
 ###DefaultGroupName
-The name of the group that guests are in
+The Id of the group that guests are in
 
 ###AdminGroupDisplayName
 The display name of /admin made admins
