@@ -8,3 +8,4 @@
 * Development Guides
   * [[Getting Started]]
   * [[Setting Up a Local Testing Server]]
+* [[Contributors]]
