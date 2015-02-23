@@ -2,5 +2,5 @@ Rocket was created by fr34kyn01535 at the end of December 2014. fr34kyn01535 was
 
 The following people have contributed to Rocket so far:
 * Kunii - Initial idea for a modular server mod for Unturned 3
-* Nelson - Supporting me with knowledge about the code he is hiding from us ;D
+* Nelson - Feeding me with knowledge about the code he is hiding from us ;D
 * Gray, MasterCreate66, Trivera - Early Rocket testers
