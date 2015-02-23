@@ -1,5 +1,11 @@
 Welcome to the Rocket wiki!
-Feel free to extend this wiki :D.
+Rocket is an extensible Unturned 3 Server Mod. It acts as a simple wrapper around the games core functionality and loads custom commands, configurations and gameobjects. With a built in permission system and growing plugin ecosystem its the best way for server admins to customize their Unturned 3 server to their needs.
+
+This wiki contains usefull information about how to **setup** a Rocket server, but also covers basics in how to **develop** custom plugins. Feel free to extend or correct the wiki.
+
+If you want do download the latest Rocket, head over to our website at https://rocket.foundation/get-rocket/. You can also browse the official plugin repository at https://rocket.foundation/all-plugins/.
+
+
 
                                             
                                                    ,:
@@ -7,8 +13,8 @@ Feel free to extend this wiki :D.
                                                 /   :
                                              --'   /
                                              \/ />/
-                                             / <//_\            Rocket
-                                          __/   /               Unturned 3 Server Mod
+                                             / <//_\            
+                                          __/   /               
                                           )'-. /
                                           ./  :\
                                            /.' '
