@@ -6,7 +6,7 @@ This wiki contains usefull information about how to **setup** a Rocket server, b
 If you want do download the latest Rocket, head over to our website at https://rocket.foundation/get-rocket/. 
 You can also browse the official plugin repository at https://rocket.foundation/all-plugins/.
 
-If you want to contact us feel free to drop us an e-mail at info@rocket.foundation or join our XMPP muc at rocket@conference.bam.yt
+If you want to contact us feel free to drop us an e-mail at info@rocket.foundation or join our XMPP muc at xmpp://rocket@conference.bam.yt
 
 
                                             
