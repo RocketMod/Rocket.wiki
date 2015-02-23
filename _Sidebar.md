@@ -7,4 +7,4 @@
   * [[Rocket Settings]]
 * Development Guides
   * [[Getting Started]]
-  * [[Setting up a Local Test Server]]
+  * [[Setting Up a Local Testing Server]]
