@@ -13,3 +13,30 @@ Brilliant! Now that you have all the required components its time to get started
 Alright! Time to get down to business. This tutorial will be written for VS13, but should be easy enough to follow along with if you are using another IDE.
 
 When you open VS13 you should be met by this screen:
+
+<a href="http://tinypic.com?ref=1f71tw" target="_blank"><img src="http://i62.tinypic.com/1f71tw.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Now the next thing you want to do is create a new project.  Go to File -> New Project.  Make sure you select a Class Project as that will create a .dll file.  Edit the name for what your project will be and click okay.  For this, I named it sample.
+
+<a href="http://tinypic.com?ref=2hns2ly" target="_blank"><img src="http://i59.tinypic.com/2hns2ly.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Now you should have this screen.
+
+<a href="http://tinypic.com?ref=9t1ils" target="_blank"><img src="http://i57.tinypic.com/9t1ils.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Make sure you have the Solution Explorer open as this is the easiest way to add references.  If you don't have it open, go to View and click on Solution Explorer.  Then right click on References in it and click Add Reference.
+
+Now this picture shows that I have already added references before.  You will need to use browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
+You will need:
+* Assembly-CSharp.dll - from Rocket.zip
+* Assembly-CSharp-firstpass.dll - from the Unturned/Unturned_Data/Managed folder
+* RocketAPI.dll - from Rocket.zip
+* UnityEngine.dell - from Rocket.zip
+
+<a href="http://tinypic.com?ref=6zvabm" target="_blank"><img src="http://i57.tinypic.com/6zvabm.png" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Once all 4 are added and are checked, click Ok.  (Yes some of these don't reference the Downloads folder and one does.  This development setup has a server setup with Rocket for testing so I reference those directly.  That is another article.)
+
+Now you are ready to start making your plugin!  Just make sure to reference the code needed in the using at the top of the file.  You'll see in this picture that I have included all the files for demonstration and started the code towards making a new command.
+
+<a href="http://tinypic.com?ref=21jw4tk" target="_blank"><img src="http://i61.tinypic.com/21jw4tk.png" border="0" alt="Image and video hosting by TinyPic"></a>
