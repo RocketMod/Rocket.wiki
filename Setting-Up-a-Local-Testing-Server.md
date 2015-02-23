@@ -1,5 +1,3 @@
-# Setting up a Local Test Server
-
 Now that you have started on your plugin, or are ready to start testing your code, you need some way to test it.  The easiest way is to create a server on the same computer you develop on (and probably play on).
 
 **_Before you do anything, make a backup!  You don't necessarily have to backup your entire computer, but at least your development plugin files and the Unturned game code._**
