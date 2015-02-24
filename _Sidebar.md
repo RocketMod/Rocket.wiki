@@ -4,6 +4,7 @@
 * Administrative Guides
   * [[Installing Rocket]]
   * [[Permissions]]
+  * [[Commands]]
   * [[Rocket Settings]]
 * Development Guides
   * [[Getting Started]]
