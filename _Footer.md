@@ -1,4 +1,3 @@
-
 ***
 Rocket is a project by the Rocket Foundation and [[Contributors]] - © 2015
 Rocket Foundation is not affiliated with Unturned 3 or Smartly Dressed Games.
