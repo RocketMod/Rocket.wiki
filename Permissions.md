@@ -104,8 +104,11 @@ This defines the interval in seconds **WebPermissions** will retrieve new groups
 
 ###Groups
 **Id**: The internal name of this group
+
 **Displayname**: The display name of this group shown in the chat (Not implemented yet)
+
 **Commands**: List of commands this group can execute
+
 **Members**: List of CSteamIDs aka. STEAMID64
 
 ###WhitelistedGroups 
