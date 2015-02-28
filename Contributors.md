@@ -5,3 +5,6 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * Nelson - Feeding me with knowledge about the code he is hiding from us ;D
 * Gray, MasterCreate66, Trivera - Early Rocket testers
 * Zamirathe - Developer Guides on this wiki
+
+Donators
+* Jody
