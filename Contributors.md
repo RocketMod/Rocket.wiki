@@ -8,6 +8,4 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 
 Donators
 
-* Jody
-
-> Keep up the great work
+> Jody: Keep up the great work
