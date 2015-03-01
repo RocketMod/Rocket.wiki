@@ -10,6 +10,9 @@ This is how a Rocket settings file could look like:
   <EnableRcon>true</EnableRcon>
   <RconPassword>superbadasspassword</RconPassword>
   <RconPort>27020</RconPort>
+  <EnableJoinLeaveMessages>false</EnableJoinLeaveMessages>
+  <JoinMessage>{0} connected to the server</JoinMessage>
+  <LeaveMessage>{0} disconnected from the server</LeaveMessage>
 </RocketSettings>
 ```
 ## Detailed explanations
@@ -20,3 +23,9 @@ The Rcon implementation is a simple telnet server that can be used with the buil
 This is the password you have to login with
 ###RconPort
 By default the RconPort setting is set to 0, which means 100 ports above the gameport. If you specify the numeric port this will be overridden.
+###EnableJoinLeaveMessages
+Enable the messages on join / leave
+###JoinMessage
+Message format for the join messages (Has to include {0} as placeholder for the charactername)
+###LeaveMessage
+Message format for the leave messages (Has to include {0} as placeholder for the charactername)
