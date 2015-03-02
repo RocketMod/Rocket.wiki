@@ -9,7 +9,7 @@ To start off with, let's do a simple command that when you type /hello it send H
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class CommandHello : Command 
         {
@@ -54,7 +54,7 @@ This is where you will do whatever you want your command to do.  For now, we are
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class CommandHello : Command 
         {
