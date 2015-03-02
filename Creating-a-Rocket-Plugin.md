@@ -62,18 +62,15 @@ This is where you will do whatever you want your command to do.  For now, we are
             {
                 this.commandName = "hello";
                 this.commandHelp = "Says hello to global chat.";
-                this.commandInfo = (string)this.commandName + " - " + (string)this.commandHelp;
+                this.commandInfo = this.commandName + " - " + this.commandHelp;
             }
 
             protected override void execute(SteamPlayerID playerid, string msg)
             {
-                RocketChatManager.Say("Hello!", EChatMode.GLOBAL);
+                RocketChatManager.Say("Hello!");
             }
         }
     }
-The default of RocketChatManager.Say is EChatMode.GlOBAL, so you can just use:
-
-    RocketChatManager.Say("Hello!");
 However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out for neater code.
 
 At this point you can build your plugin and put the dll file into the Rocket/Plugins folder and the command will be available in game.
