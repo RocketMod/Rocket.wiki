@@ -1,0 +1,148 @@
+You have a command and now the main code for your plugin, but not everyone will want the message to say Hello! every minute.  A configuration is a good thing to have to let each server admin customize your plugin to their needs.  It is actually very simple in and of itself as Rocket does most of the work for you.  Start with:
+
+    using Rocket.RocketAPI;
+
+    namespace sample
+    {
+        public class SampleConfiguration : RocketConfiguration
+        {
+            public RocketConfiguration DefaultConfiguration
+            {
+                get 
+                {
+                    return new SampleConfiguration
+                    {
+                    };
+                }
+            }
+        }
+    }
+
+Now add some properties.  Admins might like to be able to turn your plugin off as well as customize the message sent and how often.  So add:
+
+    bool Enabled;
+    ushort sendInterval;
+    string sendMsg;
+
+Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
+
+    public RocketConfiguration DefaultConfiguration
+    {
+        get 
+        {
+            return new SampleConfiguration
+            {
+                Enabled = true,
+                sendInterval = 60,
+                sendMsg = "Hello!"
+            };
+        }
+    }
+
+Now edit the the main code to point to your config class instead the default config and run off the settings there.  As an example, your total plugin will now look like this.
+
+SampleConfiguration.cs
+
+    using Rocket.RocketAPI;
+
+    namespace sample
+    {
+        public class SampleConfiguration : RocketConfiguration
+        {
+            bool Enabled;
+            ushort sendInterval;
+            string sendMsg;
+
+            public RocketConfiguration DefaultConfiguration
+            {
+                get 
+                {
+                    return new SampleConfiguration
+                    {
+                        Enabled = true,
+                        sendInterval = 60,
+                        sendMsg = "Hello!"
+                    };
+                }
+            }
+        }
+    }
+
+Sample.cs
+
+    using System;
+    using Rocket.RocketAPI;
+    using SDG;
+    using UnityEngine;
+
+    namespace sample
+    {
+        public class Sample : RocketPlugin<SampleConfiguration>
+        {
+            private DateTime lastCalled;
+            private static SampleConfiguration config;
+
+            public Sample()
+            {
+                return;
+            }
+            protected override void Load()
+            {
+                this.lastCalled = DateTime.Now;
+                config = RocketPlugin<SampleConfiguration>.Configuration;
+            }
+            private void checkChat()
+            {
+                DateTime current = DateTime.Now;
+                if ((current - this.lastCalled).TotalSeconds > config.sendInterval)
+                {
+                    sendChat();
+                    this.lastCalled = DateTime.Now;
+                }
+            }
+            public static void sendChat()
+            {
+                RocketChatManager.Say(config.sendMsg);
+            }
+            public void FixedUpdate()
+            {
+                if (Loaded && config.Enabled)
+                this.checkChat();
+            }
+        }
+    }
+
+CommandHello.cs
+
+    using System;
+    using Rocket.RocketAPI;
+    using SDG;
+    using UnityEngine;
+
+    namespace sample
+    {
+        public class CommandHello : Command 
+        {
+            public CommandHello()
+            {
+                this.commandName = "hello";
+                this.commandHelp = "Says hello to global chat.";
+                this.commandInfo = (string)this.commandName + " - " + (string)this.commandHelp;
+            }
+
+            protected override void execute(SteamPlayerID playerid, string msg)
+            {
+                Sample.sendChat();
+            }
+        }
+    }
+
+You will notice a few differences.
+1. It is now derived from RocketPlugin<SampleConfiguration> instead of RocketPlugin<RocketConfiguration>.
+2. Set the properties of the main plugin on load of the plugin instead of on the line of the property.
+3. Added into the check on the FixedUpdate to check the config on whether the plugin Enabled is true
+4. The message sent to chat and how often it is sent is now dependent on the config.
+
+So there you have it.  A very simple, spam the chat with a message plugin for Rocket.  It has a command that can run it independent of the timer, it will run at a set time, and it is configurable by the admin to say what they want and when they want.  Now using this very basic setup, you can make a configurable plugin for Rocket that you want to make.
+
+Please note that while I tried to include programming best practices, it may not be the best in all areas.  I am including references in files that may not need to be there for example, but I am assuming you would already know to only include what you use.  The possibilities Rocket opens though you may need all 4 references and maybe more.  There may also be inconsistencies between parts of the tutorial and in the code style itself.
