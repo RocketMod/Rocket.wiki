@@ -31,6 +31,7 @@ This will make your class be a child of the Command class out of Unturned.  This
 
     public CommandHello()
 This is your initialization of the command.  This has to be set to follow Unturned commands like so:
+
     public CommandHello()
     {
         this.commandName = "hello";
