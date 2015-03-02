@@ -70,7 +70,7 @@ This is where you will do whatever you want your command to do.  For now, we are
             }
         }
     }
-All we are doing is sending Hello! to everyone in the chat.  The default of RocketChatManager.Say is EChatMode.GlOBAL, so you can just use:
+The default of RocketChatManager.Say is EChatMode.GlOBAL, so you can just use:
 
     RocketChatManager.Say("Hello!");
 However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out.
