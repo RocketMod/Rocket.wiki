@@ -139,11 +139,15 @@ CommandHello.cs
 
 You will notice a few differences.
 
-1. It is now derived from RocketPlugin<SampleConfiguration> instead of RocketPlugin<RocketConfiguration>.
-2. Set the properties of the main plugin on load of the plugin instead of on the line of the property.
-3. Added into the check on the FixedUpdate to check the config on whether the plugin Enabled is true
+1. It is now derived from `RocketPlugin<SampleConfiguration>` instead of `RocketPlugin<RocketConfiguration>`.
+2. Set the properties of the main plugin on load of the plugin instead of on the line of the property being initialized.
+3. Added into the check on the FixedUpdate to check the config on whether the plugin config Enabled is true
 4. The message sent to chat and how often it is sent is now dependent on the config.
 
 So there you have it.  A very simple, spam the chat with a message plugin for Rocket.  It has a command that can run it independent of the timer, it will run at a set time, and it is configurable by the admin to say what they want and when they want.  Now using this very basic setup, you can make a configurable plugin for Rocket that you want to make.
 
-Please note that while I tried to include programming best practices, it may not be the best in all areas.  I am including references in files that may not need to be there for example, but I am assuming you would already know to only include what you use.  The possibilities Rocket opens though you may need all 4 references and maybe more.  There may also be inconsistencies between parts of the tutorial and in the code style itself.
+Please note that while I tried to include programming best practices, it may not be the best in all areas.  I am including references to files that may not need to be there for example, but I am assuming you would already know to only include what you use. There may also be inconsistencies between parts of the tutorial and in the code style itself.
+
+~Zamirathe
+
+[Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
