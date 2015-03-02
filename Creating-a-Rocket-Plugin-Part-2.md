@@ -11,10 +11,6 @@ Well you created a command, but now you want your plugin to do or check for some
         {
             private DateTime lastCalled = DateTime.Now;
 
-            public Sample()
-            {
-                return;
-            }
             protected override void Load()
             {
 
@@ -33,8 +29,9 @@ Each of these methods you can still use yourself and override the default from R
 
     public void FixedUpdate()
     {
-    if (Loaded)
-    this.checkChat();
+        if (Loaded){
+            this.checkChat();
+        }
     }
 Just going to have the update run a method every update call.  It is important that you check the Loaded property (no this in it as it is a static inherited property) to make sure that the plugin has fully loaded before you do anything.  Now to add that method checkChat.
 
@@ -68,10 +65,6 @@ sample.cs
         {
             private DateTime lastCalled = DateTime.Now;
 
-            public Sample()
-            {
-                return;
-            }
             private void checkChat()
             {
                 DateTime current = DateTime.Now;
@@ -81,10 +74,12 @@ sample.cs
                     this.lastCalled = DateTime.Now;
                 }
             }
+
             public static void SendChat()
             {
                 RocketChatManager.Say("Hello!");
             }
+
             public void FixedUpdate()
             {
                 if (Loaded)
