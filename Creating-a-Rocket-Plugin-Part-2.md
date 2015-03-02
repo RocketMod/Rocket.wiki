@@ -1,4 +1,4 @@
-Well you created a command, but now you want your plugin to do or check for something every game update.  A game update is called every second.  This allows you to have your code run on a timer.  Here is the basic setup below.
+Well you created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
 
     using System;
     using Rocket.RocketAPI;
