@@ -31,7 +31,7 @@ I have left the class name the same as the namespace as this will be the main st
 
 Each of these methods you can still use yourself and override the default from RocketPlugin or leave out completely if you don't need it.  The most important one for this plugin is FixedUpdate.
 
-    public void Update()
+    public void FixedUpdate()
     {
     if (Loaded)
     this.checkChat();
