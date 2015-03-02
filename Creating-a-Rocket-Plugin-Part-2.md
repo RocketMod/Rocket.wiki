@@ -7,11 +7,11 @@ Well you created a command, but now you want your plugin to do or check for some
 
     namespace sample
     {
-        public class sample : RocketPlugin<RocketConfiguration>
+        public class Sample : RocketPlugin<RocketConfiguration>
         {
             private DateTime lastCalled = DateTime.Now;
 
-            public sample()
+            public Sample()
             {
                 return;
             }
@@ -25,7 +25,7 @@ Well you created a command, but now you want your plugin to do or check for some
         }
     }
 I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
-* sample() is the initialize method of the sample class.
+* Sample() is the initialize method of the sample class.
 * Load() is run after start by Rocket but still at initial load of the plugin
 * FixedUpdate() is called every game update
 
@@ -47,9 +47,9 @@ Just going to have the update run a method every update call.  It is important t
             this.lastCalled = DateTime.Now;
         }
     }
-For simplicity all it is going to do is check if the last time the property lastCalled was over a minute ago.  If it is, it will call sendChat and reset the property time.
+For simplicity all it is going to do is check if the last time the property lastCalled was over a minute ago.  If it is, it will call SendChat and reset the property time.
 
-    public static void sendChat()
+    public static void SendChat()
     {
         RocketChatManager.Say("Hello!");
     }
@@ -64,11 +64,11 @@ sample.cs
 
     namespace sample
     {
-        public class sample : RocketPlugin<RocketConfiguration>
+        public class Sample : RocketPlugin<RocketConfiguration>
         {
             private DateTime lastCalled = DateTime.Now;
 
-            public sample()
+            public Sample()
             {
                 return;
             }
@@ -81,7 +81,7 @@ sample.cs
                     this.lastCalled = DateTime.Now;
                 }
             }
-            public static void sendChat()
+            public static void SendChat()
             {
                 RocketChatManager.Say("Hello!");
             }
@@ -113,9 +113,11 @@ commandHello.cs
 
             protected override void execute(SteamPlayerID playerid, string msg)
             {
-                sample.sendChat();
+                Sample.SendChat();
             }
         }
     }
 
 Now you have a plugin that will spam the global chat every minute with Hello! and also allow you to use the command /hello.  In the next part I will introduce a configuration so you can add a configuration file to your plugin for admins to configure to their needs.
+
+[Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Forward to Part 3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
