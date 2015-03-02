@@ -79,3 +79,5 @@ However, if you could potentially have your plugin calling not just global (i.e 
 At this point you can build your plugin and put the dll file into the Rocket/Plugins folder and the command will be available in game.
 
 So that is just a simple plugin that let's you do a very simple command.  Obviously your command can do a lot more than just output to chat, but the setup here will stay the same.  For the next part, I will show how to have your plugin check for updates every game update and then do something.
+
+[Forward to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
