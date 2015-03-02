@@ -10,7 +10,7 @@ You have a command and now the main code for your plugin, but not everyone will 
             {
                 get 
                 {
-                    return new SampleConfiguration
+                    return new SampleConfiguration()
                     {
                     };
                 }
@@ -30,7 +30,7 @@ Now you need to set the default configuration so that if someone wants to use th
     {
         get 
         {
-            return new SampleConfiguration
+            return new SampleConfiguration()
             {
                 Enabled = true,
                 SendInterval = 60,
@@ -57,7 +57,7 @@ SampleConfiguration.cs
             {
                 get 
                 {
-                    return new SampleConfiguration
+                    return new SampleConfiguration()
                     {
                         Enabled = true,
                         SendInterval = 60,
@@ -80,34 +80,31 @@ Sample.cs
         public class Sample : RocketPlugin<SampleConfiguration>
         {
             private DateTime lastCalled;
-            private static SampleConfiguration config;
 
-            public Sample()
-            {
-                return;
-            }
             protected override void Load()
             {
                 this.lastCalled = DateTime.Now;
-                config = RocketPlugin<SampleConfiguration>.Configuration;
             }
             private void checkChat()
             {
                 DateTime current = DateTime.Now;
-                if ((current - this.lastCalled).TotalSeconds > config.SendInterval)
+                if ((current - this.lastCalled).TotalSeconds > Sample.Configuration.SendInterval)
                 {
                     SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
+
             public static void SendChat()
             {
-                RocketChatManager.Say(config.SendMsg);
+                RocketChatManager.Say(Sample.Configuration.SendMsg);
             }
+
             public void FixedUpdate()
             {
-                if (Loaded && config.Enabled)
-                this.checkChat();
+                if (Loaded && Sample.Configuration.Enabled){
+                    this.checkChat();
+                }
             }
         }
     }
