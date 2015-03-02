@@ -138,6 +138,7 @@ CommandHello.cs
     }
 
 You will notice a few differences.
+
 1. It is now derived from RocketPlugin<SampleConfiguration> instead of RocketPlugin<RocketConfiguration>.
 2. Set the properties of the main plugin on load of the plugin instead of on the line of the property.
 3. Added into the check on the FixedUpdate to check the config on whether the plugin Enabled is true
