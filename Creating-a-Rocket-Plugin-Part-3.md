@@ -21,8 +21,8 @@ You have a command and now the main code for your plugin, but not everyone will 
 Now add some properties.  Admins might like to be able to turn your plugin off as well as customize the message sent and how often.  So add:
 
     bool Enabled;
-    ushort sendInterval;
-    string sendMsg;
+    ushort SendInterval;
+    string SendMsg;
 
 Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
 
@@ -33,8 +33,8 @@ Now you need to set the default configuration so that if someone wants to use th
             return new SampleConfiguration
             {
                 Enabled = true,
-                sendInterval = 60,
-                sendMsg = "Hello!"
+                SendInterval = 60,
+                SendMsg = "Hello!"
             };
         }
     }
@@ -50,8 +50,8 @@ SampleConfiguration.cs
         public class SampleConfiguration : RocketConfiguration
         {
             bool Enabled;
-            ushort sendInterval;
-            string sendMsg;
+            ushort SendInterval;
+            string SendMsg;
 
             public RocketConfiguration DefaultConfiguration
             {
@@ -60,8 +60,8 @@ SampleConfiguration.cs
                     return new SampleConfiguration
                     {
                         Enabled = true,
-                        sendInterval = 60,
-                        sendMsg = "Hello!"
+                        SendInterval = 60,
+                        SendMsg = "Hello!"
                     };
                 }
             }
@@ -94,15 +94,15 @@ Sample.cs
             private void checkChat()
             {
                 DateTime current = DateTime.Now;
-                if ((current - this.lastCalled).TotalSeconds > config.sendInterval)
+                if ((current - this.lastCalled).TotalSeconds > config.SendInterval)
                 {
-                    sendChat();
+                    SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
-            public static void sendChat()
+            public static void SendChat()
             {
-                RocketChatManager.Say(config.sendMsg);
+                RocketChatManager.Say(config.SendMsg);
             }
             public void FixedUpdate()
             {
@@ -132,7 +132,7 @@ CommandHello.cs
 
             protected override void execute(SteamPlayerID playerid, string msg)
             {
-                Sample.sendChat();
+                Sample.SendChat();
             }
         }
     }
