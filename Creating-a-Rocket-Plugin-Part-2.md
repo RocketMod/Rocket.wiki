@@ -5,7 +5,7 @@ Well you created a command, but now you want your plugin to do or check for some
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class Sample : RocketPlugin<RocketConfiguration>
         {
@@ -62,7 +62,7 @@ sample.cs
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class Sample : RocketPlugin<RocketConfiguration>
         {
@@ -100,7 +100,7 @@ commandHello.cs
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class CommandHello : Command 
         {
