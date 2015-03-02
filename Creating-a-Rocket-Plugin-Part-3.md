@@ -2,7 +2,7 @@ You have a command and now the main code for your plugin, but not everyone will 
 
     using Rocket.RocketAPI;
 
-    namespace sample
+    namespace Sample
     {
         public class SampleConfiguration : RocketConfiguration
         {
@@ -45,7 +45,7 @@ SampleConfiguration.cs
 
     using Rocket.RocketAPI;
 
-    namespace sample
+    namespace Sample
     {
         public class SampleConfiguration : RocketConfiguration
         {
@@ -75,7 +75,7 @@ Sample.cs
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class Sample : RocketPlugin<SampleConfiguration>
         {
@@ -119,7 +119,7 @@ CommandHello.cs
     using SDG;
     using UnityEngine;
 
-    namespace sample
+    namespace Sample
     {
         public class CommandHello : Command 
         {
