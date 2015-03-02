@@ -7,39 +7,36 @@ Well you created a command, but now you want your plugin to do or check for some
 
     namespace sample
     {
-        internal class sample : RocketPlugin
+        public class sample : RocketPlugin<RocketConfiguration>
         {
             private DateTime lastCalled = DateTime.Now;
 
-            public sample() : base()
+            public sample()
             {
                 return;
             }
-            public void Start()
-            {
-            }
-            protected virtual void Load()
+            protected override void Load()
             {
 
             }
-            public void Update()
+            public void FixedUpdate()
             {
             }
         }
     }
-I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin and is set to internal.  (internal is not required)  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
-* sample() is the initialize method of the sample class and is sending it back to base class.
-* Start() is where you can put code to run when the plugin is first started, by default just calls Load()
-* Load() is run after start but still at initial load
-* Update() is called every game update which is every second
+I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
+* sample() is the initialize method of the sample class.
+* Load() is run after start by Rocket but still at initial load of the plugin
+* FixedUpdate() is called every game update
 
-Each of these methods you can still use yourself and override the default from RocketPlugin or leave out completely if you don't need it.  The most important one for this plugin is Update.
+Each of these methods you can still use yourself and override the default from RocketPlugin or leave out completely if you don't need it.  The most important one for this plugin is FixedUpdate.
 
     public void Update()
     {
+    if (Loaded)
     this.checkChat();
     }
-Just going to have the update run a method every second.  Now to add that method.
+Just going to have the update run a method every second.  It is important that you check the Loaded property (no this) to make sure that the plugin has fully loaded before you do anything.  Now to add that method checkChat.
 
     private void checkChat()
     {
@@ -54,7 +51,7 @@ For simplicity all it is going to do is check if the last time the property last
 
     public static void sendChat()
     {
-        RocketChatManager.Say("Hello!", EChatMode.GLOBAL);
+        RocketChatManager.Say("Hello!");
     }
 All this does is what our command did, but now on a timer.  The method has been set static, so that you can now call the function from your command.  So the total plugin code would look like this.  All methods that did nothing have been removed.
 
@@ -67,12 +64,11 @@ sample.cs
 
     namespace sample
     {
-        internal class sample : RocketPlugin
+        public class sample : RocketPlugin<RocketConfiguration>
         {
-            public DateTime lastCalled = DateTime.Now;
+            private DateTime lastCalled = DateTime.Now;
 
             public sample()
-                : base()
             {
                 return;
             }
@@ -89,8 +85,9 @@ sample.cs
             {
                 RocketChatManager.Say("Hello!", EChatMode.GLOBAL);
             }
-            public void Update()
+            public void FixedUpdate()
             {
+                if (Loaded)
                 this.checkChat();
             }
         }
