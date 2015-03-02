@@ -121,4 +121,4 @@ commandHello.cs
         }
     }
 
-Now you have a plugin that will spam the global chat every second with Hello! and also allow you to use the command /hello.  In the next part I will introduce a configuration so you can add a configuration file to your plugin for admins to configure to their needs.
+Now you have a plugin that will spam the global chat every minute with Hello! and also allow you to use the command /hello.  In the next part I will introduce a configuration so you can add a configuration file to your plugin for admins to configure to their needs.
