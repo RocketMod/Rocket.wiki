@@ -40,9 +40,9 @@ This is your initialization of the command.  This has to be set to follow Unturn
 commandName is what you will use to call your command.  In this case, /hello.  commandInfo is shown if the game is asked to show the command help.
 
 Now for the execute method.
+
     protected override void execute(SteamPlayerID playerid, string msg)
-    {
-                
+    {            
     }
 The game will automatically pass the id of the caller to the method, which I have here to get as playerid.  It will also pass any arguments that were sent with the command as a string.  In this case we don't have any arguments, but we need a string variable there to prevent errors.
 
@@ -71,8 +71,9 @@ This is where you will do whatever you want your command to do.  For now, we are
         }
     }
 All we are doing is sending Hello! to everyone in the chat.  The default of RocketChatManager.Say is EChatMode.GlOBAL, so you can just use:
+
     RocketChatManager.Say("Hello!");
-However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there.  If you are only ever going to call to global, then you can leave it out.
+However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out.
 
 At this point you can build your plugin and put the dll file into the Rocket/Plugins folder and the command will be available in game.
 
