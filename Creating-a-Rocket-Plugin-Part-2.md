@@ -61,7 +61,7 @@ sample.cs
 
     namespace Sample
     {
-        public class Sample : RocketPlugin<RocketConfiguration>
+        public class Sample : RocketPlugin
         {
             private DateTime lastCalled = DateTime.Now;
 
