@@ -49,9 +49,9 @@ SampleConfiguration.cs
     {
         public class SampleConfiguration : RocketConfiguration
         {
-            bool Enabled;
-            ushort SendInterval;
-            string SendMsg;
+            public bool Enabled;
+            public ushort SendInterval;
+            public string SendMsg;
 
             public RocketConfiguration DefaultConfiguration
             {
