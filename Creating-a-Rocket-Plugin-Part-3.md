@@ -124,7 +124,7 @@ CommandHello.cs
             {
                 this.commandName = "hello";
                 this.commandHelp = "Says hello to global chat.";
-                this.commandInfo = (string)this.commandName + " - " + (string)this.commandHelp;
+                this.commandInfo = this.commandName + " - " + this.commandHelp;
             }
 
             protected override void execute(SteamPlayerID playerid, string msg)
