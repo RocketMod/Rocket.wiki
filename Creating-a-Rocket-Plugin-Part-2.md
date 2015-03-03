@@ -7,7 +7,7 @@ Well you created a command, but now you want your plugin to do or check for some
 
     namespace Sample
     {
-        public class Sample : RocketPlugin<RocketConfiguration>
+        public class Sample : RocketPlugin
         {
             private DateTime lastCalled = DateTime.Now;
 
