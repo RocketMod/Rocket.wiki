@@ -36,7 +36,7 @@ This is your initialization of the command.  This has to be set to follow Unturn
     {
         this.commandName = "hello";
         this.commandHelp = "Says hello to global chat.";
-        this.commandInfo = (string)this.commandName + " - " + (string)this.commandHelp;
+        this.commandInfo = this.commandName + " - " + this.commandHelp;
     }
 commandName is what you will use to call your command.  In this case, /hello.  commandInfo is shown if the game is asked to show the command help.
 
