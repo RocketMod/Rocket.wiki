@@ -8,7 +8,10 @@
   * [[Rocket Settings]]
 * Development Guides
   * [[Getting Started]]
-  * [[Setting Up a Local Testing Server]]
+  * [Creating a Rocket Plugin]
+        1 (https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)[Part1]
+        2 (https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)[Part2]
+        3 (https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)[Part3]
   * [[Setting Up a GitHub Repo]]
 * [[Contributors]]
 * [[Connecting to the XMPP muc]]
