@@ -3,9 +3,9 @@
 * [[Home]]
 * Administrative Guides
   * [[Installing Rocket]]
-  * [[Permissions]]
-  * [[Commands]]
   * [[Rocket Settings]]
+  * [[Commands]]
+  * [[Permissions]]
 * Development Guides
   * [[Getting Started]]
   * Creating your first Plugin
