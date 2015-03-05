@@ -27,11 +27,11 @@ Now you should have this screen.
 Make sure you have the Solution Explorer open as this is the easiest way to add references.  If you don't have it open, go to View and click on Solution Explorer.  Then right click on References in it and click Add Reference.
 
 Now this picture shows that I have already added references before.  You will need to use browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
-You will need:
-* Assembly-CSharp.dll - from Rocket.zip
-* Assembly-CSharp-firstpass.dll - from the Unturned/Unturned_Data/Managed folder
-* RocketAPI.dll - from Rocket.zip
-* UnityEngine.dell - from Rocket.zip
+You will need the following files from the latest Rocket release:
+* Assembly-CSharp.dll
+* Assembly-CSharp-firstpass.dll
+* RocketAPI.dll 
+* UnityEngine.dll
 
 <a href="http://tinypic.com?ref=6zvabm" target="_blank"><img src="http://i57.tinypic.com/6zvabm.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
