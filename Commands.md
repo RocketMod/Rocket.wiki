@@ -2,7 +2,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 
 
 * **/god** - turns on and off god mode
-* **/i** **<item id / name>**/**<amount>** - gives yourself <amount> of <itemid>, <amount> is optional and defaults to 1
+* **/i** **&lt;item id / name>**/**<amount>** - gives yourself <amount> of <itemid>, <amount> is optional and defaults to 1
 * **/v** **<vehicle id / name>** - gives you a vehicle of <vehicle id>
 * **/lag** - shows the server's TPS and when last restarted
 * **/p** - tells you what group (admin, moderator, vip, etc) you are in and what commands you can use`
