@@ -16,4 +16,4 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/rocket** - About us :)
 
 
-All Unturned commands are available by using / instead of @.  All commands are available to admins.  All other groups will only have access to the commands listed in the Permissions.config file.
+All Unturned commands are prefixed with a **/** instead of **@**.  All commands are available to admins.  All other groups will only have access to the commands listed in the Permissions.config file.
