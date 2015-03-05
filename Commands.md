@@ -12,7 +12,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 
 ### Informative
 * **/lag** - shows the server's TPS and when last restarted
-* **/p** - tells you what group (admin, moderator, vip, etc) you are in and what commands you can use
+* **/p** - tells you what group you are in and what commands you can use
 * **/rocket** - About us :)
 
 
