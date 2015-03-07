@@ -23,6 +23,7 @@ This is how a permissionfile could look like:
       <DisplayName>Guest</DisplayName>
       <Commands>
         <Command>p</Command>
+        <Command>p.reload</Command>
         <Command>reward</Command>
         <Command>balance</Command>
         <Command>pay</Command>
