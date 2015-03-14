@@ -11,8 +11,10 @@ This is how a Rocket settings file could look like:
   <RconPassword>superbadasspassword</RconPassword>
   <RconPort>27020</RconPort>
   <EnableJoinLeaveMessages>false</EnableJoinLeaveMessages>
-  <JoinMessage>{0} connected to the server</JoinMessage>
-  <LeaveMessage>{0} disconnected from the server</LeaveMessage>
+  <AutomaticShutdownNotificationMessage>This server will be restarted in 30 seconds</AutomaticShutdownNotificationMessage>
+  <AutomaticShutdownInterval>600</AutomaticShutdownInterval>
+  <AutomaticShutdownClearLevel>true</AutomaticShutdownClearLevel>
+  <AutomaticShutdownClearPlayers>true</AutomaticShutdownClearPlayers>
 </RocketSettings>
 ```
 ## Detailed explanations
@@ -25,7 +27,9 @@ This is the password you have to login with
 By default the RconPort setting is set to 0, which means 100 ports above the gameport. If you specify the numeric port this will be overridden.
 ###EnableJoinLeaveMessages
 Enable the messages on join / leave
-###JoinMessage
-Message format for the join messages (Has to include {0} as placeholder for the charactername)
-###LeaveMessage
-Message format for the leave messages (Has to include {0} as placeholder for the charactername)
+###AutomaticShutdownInterval
+Interval in seconds the server is automaticly shutdown (in order to restart with an external restart script for example)
+###AutomaticShutdownClearLevel
+If set to true, Rocket will flush the level data when automatic shutdown fires
+###AutomaticShutdownClearPlayers
+If set to true, Rocket will flush the players data when automatic shutdown fires
