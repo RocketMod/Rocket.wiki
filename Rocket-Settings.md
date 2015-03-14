@@ -11,7 +11,6 @@ This is how a Rocket settings file could look like:
   <RconPassword>superbadasspassword</RconPassword>
   <RconPort>27020</RconPort>
   <EnableJoinLeaveMessages>false</EnableJoinLeaveMessages>
-  <AutomaticShutdownNotificationMessage>This server will be restarted in 30 seconds</AutomaticShutdownNotificationMessage>
   <AutomaticShutdownInterval>600</AutomaticShutdownInterval>
   <AutomaticShutdownClearLevel>true</AutomaticShutdownClearLevel>
   <AutomaticShutdownClearPlayers>true</AutomaticShutdownClearPlayers>
