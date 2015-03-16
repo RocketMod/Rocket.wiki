@@ -7,6 +7,18 @@ This is how a Rocket settings file could look like:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RocketSettings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<TextCommands>
+    <TextCommand>
+      <Name>rules</Name>
+      <Help>Shows the server rules</Help>
+      <Text>
+        <Line>#1 No offensive content in the chat, respect other players</Line>
+        <Line>#2 No bug using, exploiting or abuse of powers</Line>
+        <Line>#3 Don't ask admins for items, teleports, loot respawn, ect.</Line>
+        <Line>#4 Please speak english in the public chat</Line>
+      </Text>
+    </TextCommand>
+  </TextCommands>
   <EnableRcon>true</EnableRcon>
   <RconPassword>superbadasspassword</RconPassword>
   <RconPort>27020</RconPort>
@@ -17,6 +29,8 @@ This is how a Rocket settings file could look like:
 </RocketSettings>
 ```
 ## Detailed explanations
+###TextCommands
+Add commands that trigger chat messages when executed
 ###EnableRcon
 Whether the **RocketRcon** feature should be enabled for this instance or not.
 The Rcon implementation is a simple telnet server that can be used with the build in client in Windows or Putty.
