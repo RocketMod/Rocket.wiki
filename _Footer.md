@@ -1,4 +1,4 @@
 ***
-Rocket is a project by the Rocket Foundation and [[Contributors]] - © 2015 [[License]]
+Rocket is a project by the Rocket Foundation and [[Contributors]] - [[License]]
 
 If you like our work consider [buying us a beer, or pizza, or a new computer](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JEN2U5TQN9AFG) ;)
