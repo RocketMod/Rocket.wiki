@@ -1,7 +1,7 @@
 ## Basics
 Rocket handles permissions in the file 
 ```
-Unturned\<Instance>\Rocket\Permissions.config
+Unturned\<Instance>\Rocket\Permissions.config.xml
 ```
 
 This file contains basic options to customize the permission features, groups with permissions and assignments and a whitelist for groups.
