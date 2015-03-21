@@ -1,7 +1,7 @@
 ## Basics
 You can specify settings to Rocket on a per server instance level in 
 ```
-Unturned\<Instance>\Rocket\Rocket.config
+Unturned\<Instance>\Rocket\Rocket.config.xml
 ```
 This is how a Rocket settings file could look like:
 ```xml
