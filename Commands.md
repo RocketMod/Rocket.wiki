@@ -7,6 +7,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/tp &lt;player id / name>** - teleports you to a given player
 * **/tphere** **&lt;player id / name>** - teleports a given player to you
 * **/heal [player id / name]** - heals a given player / leave blank for self-heal
+* **/vanish - turns on and off invisibility to other players
 
 ### Features
 * **/home**- teleports you to your last bed placed
