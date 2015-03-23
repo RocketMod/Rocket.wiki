@@ -16,7 +16,7 @@ Unturned\Unturned_Data\Managed\UnityEngine.dll
 Download the latest Rocket from [here](https://ci.rocket.foundation/job/Rocket%20Release/lastStableBuild/artifact/RocketLoader/bin/Release/Rocket.zip) and unzip it into the folder Unturned_Data\Managed\. 
 
 ##Installation of additional Plugins
-You can get additional plugins [here](https://rocket.foundation/all-plugins/). Place the plugins into the folder 
+You can get additional plugins [here](https://dev.rocket.foundation). Place the plugins into the folder 
 ```
 Servers\<Instance>\Rocket\Plugins
 ```
