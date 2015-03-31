@@ -20,9 +20,9 @@ You have a command and now the main code for your plugin, but not everyone will 
 
 Now add some properties.  Admins might like to be able to turn your plugin off as well as customize the message sent and how often.  So add:
 
-    bool Enabled;
-    ushort SendInterval;
-    string SendMsg;
+    public bool Enabled;
+    public ushort SendInterval;
+    public string SendMsg;
 
 Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
 
@@ -87,24 +87,24 @@ Sample.cs
                 this.Instance = this;
                 this.lastCalled = DateTime.Now;
             }
+
             private void checkChat()
             {
-                DateTime current = DateTime.Now;
-                if ((current - this.lastCalled).TotalSeconds > Sample.Instance.Configuration.SendInterval)
+                if ((DateTime.Now- this.lastCalled).TotalSeconds > Sample.Instance.Configuration.SendInterval)
                 {
-                    SendChat();
+                    this.SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
 
             public static void SendChat()
             {
-                RocketChatManager.Say(Sample.Instance.Configuration.SendMsg);
+                RocketChatManager.Say(this.Configuration.SendMsg);
             }
 
             public void FixedUpdate()
             {
-                if (Loaded && Sample.Instance.Configuration.Enabled){
+                if (this.Loaded && this.Configuration.Enabled){
                     this.checkChat();
                 }
             }
@@ -120,18 +120,26 @@ CommandHello.cs
 
     namespace Sample
     {
-        public class CommandHello : Command 
+        public class CommandHello : IRocketCommand
         {
-            public CommandHello()
+            public bool RunFromConsole
             {
-                this.commandName = "hello";
-                this.commandHelp = "Says hello to global chat.";
-                this.commandInfo = this.commandName + " - " + this.commandHelp;
+                get { return false; }
             }
 
-            protected override void execute(SteamPlayerID playerid, string msg)
+            public string Name
             {
-                Sample.SendChat();
+                get { return "hello"; }
+            }
+
+            public string Help
+            {
+                get { return "A sample command";}
+            }
+
+            public void Execute(Steamworks.CSteamID caller, string command)
+            {
+                    Sample.SendChat();
             }
         }
     }
