@@ -5,72 +5,67 @@ Now that you have your set up from my [Getting Started](https://github.com/Rocke
 To start off with, let's do a simple command that when you type /hello it send Hello! to Chat.  Here is the starting code.
 
     using System;
-    using Rocket.RocketAPI;
-    using SDG;
     using UnityEngine;
+    using Rocket.RocketAPI;
 
     namespace Sample
     {
-        public class CommandHello : Command 
+        public class CommandHello : IRocketCommand
         {
-            public CommandHello()
+            public bool RunFromConsole
             {
-                
+                get { return false; }
             }
 
-            protected override void execute(SteamPlayerID playerid, string msg)
+            public string Name
             {
-                
-            }
-        }
-    }
-I have changed the name of the class to be CommandHello.  This will make it easier to know what this file is for just looking at the name.  Also change the name of the file to commandHello in your project as well.
-
-    public class CommandHello : Command
-This will make your class be a child of the Command class out of Unturned.  This is important as this is how it gets recognized as a command.
-
-    public CommandHello()
-This is your initialization of the command.  This has to be set to follow Unturned commands like so:
-
-    public CommandHello()
-    {
-        this.commandName = "hello";
-        this.commandHelp = "Says hello to global chat.";
-        this.commandInfo = this.commandName + " - " + this.commandHelp;
-    }
-commandName is what you will use to call your command.  In this case, /hello.  commandInfo is shown if the game is asked to show the command help.
-
-Now for the execute method.
-
-    protected override void execute(SteamPlayerID playerid, string msg)
-    {            
-    }
-The game will automatically pass the id of the caller to the method, which I have here to get as playerid.  It will also pass any arguments that were sent with the command as a string.  In this case we don't have any arguments, but we need a string variable there to prevent errors.
-
-This is where you will do whatever you want your command to do.  For now, we are just going to send Hello! to chat.  Your page in total would now look like this:
-
-    using System;
-    using Rocket.RocketAPI;
-    using SDG;
-    using UnityEngine;
-
-    namespace Sample
-    {
-        public class CommandHello : Command 
-        {
-            public CommandHello()
-            {
-                this.commandName = "hello";
-                this.commandHelp = "Says hello to global chat.";
-                this.commandInfo = this.commandName + " - " + this.commandHelp;
+                get { return "hello"; }
             }
 
-            protected override void execute(SteamPlayerID playerid, string msg)
+            public string Help
+            {
+                get { return "A sample command";}
+            }
+
+            public void Execute(Steamworks.CSteamID caller, string command)
             {
                 RocketChatManager.Say("Hello!");
             }
         }
     }
+I have changed the name of the class to be CommandHello.  This will make it easier to know what this file is for just looking at the name.  Also change the name of the file to commandHello in your project as well.
+
+    public class CommandHello : IRocketCommand
+This will make your class implement the interface IRocketCommand.  This is important as this is how it gets recognized as a command.
+
+    public bool RunFromConsole
+    {
+        get { return false; }
+    }
+
+    public string Name
+    {
+        get { return "hello"; }
+    }
+
+    public string Help
+    {
+        get { return "A sample command";}
+    }
+
+commandName is what you will use to call your command.  In this case, /hello.  commandInfo is shown if the game is asked to show the command help.
+
+Now for the execute method.
+
+    public void Execute(Steamworks.CSteamID caller, string command)
+    {            
+        RocketChatManager.Say("Hello!");
+    }
+
+The game will automatically pass the id of the caller to the method, which I have here to get as playerid.  It will also pass any arguments that were sent with the command as a string. 
+
+This is where you will do whatever you want your command to do.  For now, we are just going to send Hello! to chat. 
+
 However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out for neater code.
 
 At this point you can build your plugin and put the dll file into the Rocket/Plugins folder and the command will be available in game.
