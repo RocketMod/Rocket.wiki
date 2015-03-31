@@ -15,13 +15,13 @@ Well you created a command, but now you want your plugin to do or check for some
             {
 
             }
+
             public void FixedUpdate()
             {
             }
         }
     }
 I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
-* Sample() is the initialize method of the sample class.
 * Load() is run after start by Rocket but still at initial load of the plugin
 * FixedUpdate() is called every game update
 
@@ -29,7 +29,7 @@ Each of these methods you can still use yourself and override the default from R
 
     public void FixedUpdate()
     {
-        if (Loaded){
+        if (this.Loaded){
             this.checkChat();
         }
     }
@@ -37,10 +37,9 @@ Just going to have the update run a method every update call.  It is important t
 
     private void checkChat()
     {
-        DateTime current = DateTime.Now;
-        if ((current - this.lastCalled).TotalSeconds > 60)
+        if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
         {
-            sendChat();
+            SendChat();
             this.lastCalled = DateTime.Now;
         }
     }
@@ -56,7 +55,6 @@ sample.cs
 
     using System;
     using Rocket.RocketAPI;
-    using SDG;
     using UnityEngine;
 
     namespace Sample
@@ -67,10 +65,9 @@ sample.cs
 
             private void checkChat()
             {
-                DateTime current = DateTime.Now;
-                if ((current - this.lastCalled).TotalSeconds > 60)
+                if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
                 {
-                    sendChat();
+                    this.sendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
@@ -82,7 +79,7 @@ sample.cs
 
             public void FixedUpdate()
             {
-                if (Loaded)
+                if (this.Loaded)
                 this.checkChat();
             }
         }
@@ -92,21 +89,28 @@ commandHello.cs
 
     using System;
     using Rocket.RocketAPI;
-    using SDG;
     using UnityEngine;
 
     namespace Sample
     {
-        public class CommandHello : Command 
+        public class CommandHello : IRocketCommand
         {
-            public CommandHello()
+            public bool RunFromConsole
             {
-                this.commandName = "hello";
-                this.commandHelp = "Says hello to global chat.";
-                this.commandInfo = (string)this.commandName + " - " + (string)this.commandHelp;
+                get { return false; }
             }
 
-            protected override void execute(SteamPlayerID playerid, string msg)
+            public string Name
+            {
+                get { return "hello"; }
+            }
+
+            public string Help
+            {
+                get { return "A sample command";}
+            }
+
+            public void Execute(Steamworks.CSteamID caller, string command)
             {
                 Sample.SendChat();
             }
