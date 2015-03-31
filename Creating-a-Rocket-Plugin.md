@@ -53,7 +53,7 @@ This will make your class implement the interface IRocketCommand.  This is impor
         get { return "A sample command";}
     }
 
-commandName is what you will use to call your command.  In this case, /hello.  commandInfo is shown if the game is asked to show the command help.
+Name is what you will use to call your command.  In this case, /hello. Help is shown if the game is asked to show the command help.
 
 Now for the execute method.
 
