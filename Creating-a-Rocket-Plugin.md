@@ -62,11 +62,11 @@ Now for the execute method.
         RocketChatManager.Say("Hello!");
     }
 
-The game will automatically pass the id of the caller to the method, which I have here to get as playerid.  It will also pass any arguments that were sent with the command as a string. 
+The game will automatically pass the id of the caller to the method, which I have here to get as caller.  It will also pass any arguments that were sent with the command as a string. 
 
 This is where you will do whatever you want your command to do.  For now, we are just going to send Hello! to chat. 
 
-However, if you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out for neater code.
+However, you could potentially have your plugin calling not just global (i.e chatting to the local area, caller's group, or caller), it is good practice to put the EChatMode in there so you know which line sends chat to where at a glance.  If you are only ever going to call to global, then you can leave it out for neater code.
 
 At this point you can build your plugin and put the dll file into the Rocket/Plugins folder and the command will be available in game.
 
