@@ -33,7 +33,7 @@ Each of these methods you can still use yourself and override the default from R
             this.checkChat();
         }
     }
-Just going to have the update run a method every update call.  It is important that you check the Loaded property (no this in it as it is a static inherited property) to make sure that the plugin has fully loaded before you do anything.  Now to add that method checkChat.
+Just going to have the update run a method every update call.  It is important that you check the Loaded property (it is a static inherited property) to make sure that the plugin has fully loaded before you do anything.  Now to add that method checkChat.
 
     private void checkChat()
     {
