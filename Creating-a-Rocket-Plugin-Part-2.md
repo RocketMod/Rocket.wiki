@@ -110,7 +110,7 @@ commandHello.cs
                 get { return "A sample command";}
             }
 
-            public void Execute(Steamworks.CSteamID caller, string command)
+            public void Execute(RocketPlayer caller, string command)
             {
                 Sample.SendChat();
             }
