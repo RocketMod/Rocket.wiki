@@ -27,7 +27,7 @@ To start off with, let's do a simple command that when you type /hello it send H
                 get { return "A sample command";}
             }
 
-            public void Execute(Steamworks.CSteamID caller, string command)
+            public void Execute(RocketPlayer caller, string command)
             {
                 RocketChatManager.Say("Hello!");
             }
@@ -57,7 +57,7 @@ Name is what you will use to call your command.  In this case, /hello. Help is s
 
 Now for the execute method.
 
-    public void Execute(Steamworks.CSteamID caller, string command)
+    public void Execute(RocketPlayer caller, string command)
     {            
         RocketChatManager.Say("Hello!");
     }
