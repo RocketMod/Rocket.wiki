@@ -84,7 +84,7 @@ Sample.cs
 
             protected override void Load()
             {
-                this.Instance = this;
+                Instance = this;
                 this.lastCalled = DateTime.Now;
             }
 
