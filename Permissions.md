@@ -44,8 +44,6 @@ This is how a permissionfile could look like:
   <WhitelistedGroups />
   <ReservedSlotsGroups />
   <ReservedSlots>0</ReservedSlots>
-  <NotWhitelistedMessage>you are not whitelisted.</NotWhitelistedMessage>
-  <AllSlotsReservedMessage>all slots are in use</AllSlotsReservedMessage>
 </Permissions>
 ```
 
