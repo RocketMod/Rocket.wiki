@@ -109,9 +109,6 @@ Example:
 <WhitelistedGroup>vip</WhitelistedGroup>
 </WhitelistedGroups>
 ```
-###NotWhitelistedMessage
-If **WhitelistedGroups** are setup you can specify the kick message to not-whitelisted players here. 
-_Notice: The kickmessage will be: You are kicked from this server because <NotWhitelistedMessage&gt;._
 
 ###ReservedSlotsGroups
 If you want to reserve slots to players in a specific group you can setup this list to contain the **Id**s of those groups.
@@ -125,7 +122,3 @@ Example:
 
 ###ReservedSlots
 The amount of slots to reserve to players from the groups specified in **ReservedSlotsGroups**
-
-###AllSlotsReservedMessage
-If **ReservedSlotsGroups** are setup you can specify the kick message to not-reserved players here if the server is full. 
-_Notice: The kickmessage will be: You are kicked from this server because <AllSlotsReservedMessage&gt;._
