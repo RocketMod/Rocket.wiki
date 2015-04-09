@@ -11,10 +11,7 @@ This is how a permissionfile could look like:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Permissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <ShowGroup>true</ShowGroup>
-  <DefaultGroupName>default</DefaultGroupName>
-  <AdminGroupDisplayName>Admin</AdminGroupDisplayName>
-  <Format>[{0}] </Format>
+  <DefaultGroupId>default</DefaultGroupId>
   <WebPermissionsUrl> </WebPermissionsUrl>
   <WebCacheTimeout>60</WebCacheTimeout>
   <Groups>
@@ -54,17 +51,8 @@ This is how a permissionfile could look like:
 
 ## Detailed explanations
 
-###ShowGroup
-Whether to show group in chat or not (Not implemented yet)
-
-###DefaultGroupName
+###DefaultGroupId
 The Id of the group that guests are in
-
-###AdminGroupDisplayName
-The display name of /admin made admins
-
-###Format
-The format of the plugin prefix in chat (Not implemented yet)
 
 ###WebPermissionsUrl
 **WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
