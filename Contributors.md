@@ -7,6 +7,7 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * Big J - He had an idea
 
 Donators:
-* Jody > Keep up the great work
+* Jody
+ > Keep up the great work
 
 * Dylan donated us 1/3 beer
