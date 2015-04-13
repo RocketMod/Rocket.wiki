@@ -10,4 +10,4 @@ Donators:
 * Jody
  > Keep up the great work
 
-* Dylan donated us 1/3 beer
+* Dylan102 donated us 1/3 beer
