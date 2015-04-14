@@ -9,7 +9,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/heal [player id / name]** - heals a given player / leave blank for self-heal
 * **/vanish** - turns on and off invisibility to other players
 * **/duty** - allows you to turn on and off admin (like for moderators)
-* **/investigate **&lt;player name>** - tells you the player's Steam 64 id.
+* **/investigate** **&lt;player name>** - tells you the player's Steam 64 id.
 
 ### Features
 * **/home**- teleports you to your last bed placed
