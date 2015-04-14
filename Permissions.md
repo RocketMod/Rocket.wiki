@@ -99,7 +99,7 @@ This defines the interval in seconds **WebPermissions** will retrieve new groups
 **Members**: List of CSteamIDs aka. STEAMID64
 
 ###WhitelistedGroups 
-If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Id**s of those groups.
+If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Id**s of those groups. **Important: The vanilla whitelist has to be disabled for this to work!**
 Example: 
 ```xml
 <WhitelistedGroups>
