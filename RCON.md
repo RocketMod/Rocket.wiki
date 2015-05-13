@@ -2,7 +2,7 @@ The normal RCON server is a light implementation of the telnet protocoll and wor
 
 If you want to actually send commands to the server via scripts, the minimal RCON is probably the better option.
 
-`php
+```php
 <?php
 	sendCommand("127.0.0.1", "1234","changeme","shutdown");
 
@@ -14,4 +14,4 @@ If you want to actually send commands to the server via scripts, the minimal RCO
 		return $buffer === "true";
 	}
 ?>
-`
+```
