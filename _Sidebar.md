@@ -7,7 +7,6 @@
   * [[Commands]]
   * [[Permissions]]
   * [[RCON]]
-  * [[Improve Performance]]
 * Development Guides
   * [[Getting Started]]
   * Creating your first Plugin
