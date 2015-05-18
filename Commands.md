@@ -2,14 +2,14 @@ This is a list of all of the commands available in Rocket.  This does not includ
 
 ### Admin
 * **/god** - turns on and off god mode
-* **/i** **&lt;item id / name>**/**<amount>** - gives you items
-* **/v** **&lt;vehicle id / name>** - gives you a vehicle
-* **/tp &lt;player id / name>** - teleports you to a given player
-* **/tphere** **&lt;player id / name>** - teleports a given player to you
-* **/heal [player id / name]** - heals a given player / leave blank for self-heal
+* **/i** **&lt;item id / "name">** **[amount]** - gives you items
+* **/v** **&lt;vehicle id / "name">** - gives you a vehicle
+* **/tp &lt;player id / "name">** - teleports you to a given player
+* **/tphere** **&lt;player id / "name">** - teleports a given player to you
+* **/heal [player id / "name"]** - heals a given player / leave blank for self-heal
 * **/vanish** - turns on and off invisibility to other players
 * **/duty** - allows you to turn on and off admin (like for moderators)
-* **/investigate** **&lt;player name>** - tells you the player's Steam 64 id.
+* **/investigate** **&lt;"player name">** - tells you the player's Steam 64 id.
 
 ### Features
 * **/home**- teleports you to your last bed placed
@@ -23,4 +23,6 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/rocket** - About us :)
 
 
-All Unturned commands are prefixed with a **/** instead of **@**.  All commands are available to admins.  All other groups will only have access to the commands listed in the Permissions.config.xml file.
+All Unturned commands are prefixed with a **/** instead of **@**, and use a space as the parameter separator instead of a forward slash. Parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
+
+All commands are available to admins.  All other groups will only have access to the commands listed in the Permissions.config.xml file.
