@@ -23,6 +23,6 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/rocket** - About us :)
 
 
-All Unturned commands are prefixed with a **/** instead of **@**, and use a space as the parameter separator instead of a forward slash. Parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
+All Unturned commands are prefixed with a **/** instead of **@**. All rocket commands use a space as the parameter separator instead of a forward slash. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
 
 All commands are available to admins.  All other groups will only have access to the commands listed in the Permissions.config.xml file.
