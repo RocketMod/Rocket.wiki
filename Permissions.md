@@ -57,7 +57,7 @@ The Id of the group that guests are in
 The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
 
 ###WebPermissionsTimeout
-This defines the interval in seconds **WebPermissions** will retrieve new groups from your web server.
+This defines the interval in seconds **WebPermissions** will retrieve new permissions from your web server.
 
 ###Groups
 **Id**: The internal name of this group
