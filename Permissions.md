@@ -54,38 +54,8 @@ The Id of the group that guests are in
 
 ###WebPermissionsUrl
 **WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
+The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
 
-The hosted permissions file is a stripped down permissions file that basically contains the following:
-```xml
-
-<?xml version="1.0" encoding="utf-8"?>
- <Permissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
- <Groups>
-    <Group>
-      <Id>default</Id>
-      <DisplayName>Guest</DisplayName>
-      <Commands>
-        <Command>reward</Command>
-        <Command>balance</Command>
-        <Command>pay</Command>
-      </Commands>
-    </Group>
-    <Group>
-      <Id>moderator</Id>
-      <DisplayName>Moderator</DisplayName>
-      <Members>
-        <Member>76561197960287930</Member>
-      </Members>
-      <Commands>
-        <Command>tp</Command>
-        <Command>tphere</Command>
-        <Command>i</Command>
-        <Command>test</Command>
-      </Commands>
-    </Group>
-  </Groups>
-</Permissions>
-```
 ###WebPermissionsTimeout
 This defines the interval in seconds **WebPermissions** will retrieve new groups from your web server.
 
