@@ -3,6 +3,7 @@
 * [[Home]]
 * Administrative Guides
   * [[Installing Rocket]]
+  * [[Fixing Issues]]
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
