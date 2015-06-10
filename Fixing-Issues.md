@@ -5,7 +5,7 @@ Whenever you encounter issues with Rocket please make sure to follow the followi
 XMLException are a hint for malformed xml files. The source of this exception can either be a translation file, the rocket settings or a plugin configuration. Read the exception carefully and try to identify the malformed file. Make sure it is not malformed by validating it with https://validator.w3.org/#validate_by_input.
 If you can't fix an issue with a plugin configuration file the schema most likely has changed. Simply rename the file and let the plugin recreate the file on reload, you can them simply apply your individual configurations in the new schema again.
 
-**You can't connect to your machine / Others can't connect to your machine.**
+**You can't connect to your machine / Others can't connect to your machine**
 
 First make sure if there where any errors or messages in the console. Read them carefully and try to fix eventual errors.
 If the server doesn't seem to show up in the console make sure that the ports are forwarded. Please see the handbook of your router or http://portforward.com/ for additional information. Make also sure that the Windows Firewall does not block Unturned. 
@@ -19,7 +19,7 @@ If you expire lags or timeouts then watch your memory & cpu consumption. In most
 
 If only specifiy players have issues then its most likely their internet connection. Its also very simple to find out if the lag is only client side - in very crowded regions its possible that too mutch barricades are crashing clients. 
 
-**None of the solutions above fix my problem**
+**None of the solutions above fixed my problem**
 
 If none of the solutions fixed your problem, then its important to reproduce this issue in a clean environment before you report this issue. Completely delete the Unturned folder and reinstall Unturned 3, **don't** install Rocket and don't restore backups of your level, just start the server. If the issue is no longer there, install Rocket without any plugins and check it again.
 
