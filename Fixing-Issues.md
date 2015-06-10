@@ -17,7 +17,7 @@ If your network is properly setup then try to stop the server, backup & delete p
 
 If you expire lags or timeouts then watch your memory & cpu consumption. In most of the cases either the hardware on the servers are not strong enought to handle the amount of players. If you are hosting from home the network is also likely to be the bottleneck as you not only need a good download rate but a good upload rate, and most ISPs don't offer both.
 
-If only specifiy players have issues then its most likely their internet connection. Its also very simple to find out if the lag is only client side - in very crowded regions its possible that too mutch barricades are crashing clients. 
+If only specifiy players have issues then its most likely their internet connection. Its also very simple to find out if the lag is only client side - in very crowded regions its possible that too mutch barricades are crashing clients, backup & delete player and level data and restart the server.
 
 **None of the solutions above fixed my problem**
 
