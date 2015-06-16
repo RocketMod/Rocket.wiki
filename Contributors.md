@@ -11,3 +11,4 @@ Donators:
  > Keep up the great work
 
 * Dylan102 donated us 1/3 beer
+* HalfSquare donated us 25 beer
