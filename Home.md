@@ -43,3 +43,7 @@ If you want to contact us feel free to drop us an e-mail at info@rocket.foundati
          ( 8)  ( _.aP" _a   \( \   *
        +  )/    (8P   (88    )  )
           (      "     `"       `
+
+Rocket is a project by the Rocket Foundation and [[Contributors]] | [[License]]
+
+If you like our work consider [buying us a beer or a pizza](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JEN2U5TQN9AFG) ;)
