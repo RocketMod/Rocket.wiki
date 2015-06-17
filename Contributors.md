@@ -5,6 +5,7 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * Gray, MasterCreate66, Trivera - Early Rocket testers
 * Zamirathe - Developer Guides on this wiki
 * Big J - He had an idea
+* mullen1200 - Editor in the wiki
 
 Donators:
 * Jody donated us 6 beer
