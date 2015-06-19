@@ -17,3 +17,4 @@ Donators:
 * LYHME donated us 12 beer
 * HalfSquare donated us 25 beer
 * Evan donated us 50 beer
+* Teguh donated us a beer
