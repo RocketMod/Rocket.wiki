@@ -1,4 +1,6 @@
-**Important:** The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS
+> **Important:** The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS
+
+***
 
 This tutorial is going to assume that you have a working knowledge of C#.  I will try to explain why you set up a plugin in a specific way, but other than that I will not provide any explanations for things best explained by the C# documentation.
 
