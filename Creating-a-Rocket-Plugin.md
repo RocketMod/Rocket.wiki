@@ -13,6 +13,8 @@ To start off with, let's do a simple command that when you type /hello it send H
     using Rocket.RocketAPI;
     using Rocket.Unturned.Player;
     using Rocket.Unturned;
+    using Rocket.Unturned.Commands;
+    using System.Collections.Generic;
 
     namespace Sample
     {
@@ -83,7 +85,7 @@ Name is what you will use to call your command.  In this case, /hello. Help is s
 
 Now for the execute method.
 
-    public void Execute(RocketPlayer caller, string command)
+    public void Execute(RocketPlayer caller, string[] command)
     {            
         RocketChat.Say("Hello!");
     }
