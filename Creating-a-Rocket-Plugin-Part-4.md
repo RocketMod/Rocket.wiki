@@ -57,3 +57,5 @@ sample.cs
             }
         }
     }
+
+[Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)  [Back to Part 3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
