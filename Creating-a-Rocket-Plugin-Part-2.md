@@ -1,26 +1,26 @@
 Well you created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
 
-   using System;
-   using Rocket.API;
-   using Rocket.Unturned.Plugins;
-   using Rocket.Unturned;
+    using System;
+    using Rocket.API;
+    using Rocket.Unturned.Plugins;
+    using Rocket.Unturned;
 
-   namespace Sample
-   {
-       public class Sample : RocketPlugin
-       {
-           private DateTime lastCalled = DateTime.Now;
+    namespace Sample
+    {
+        public class Sample : RocketPlugin
+        {
+            private DateTime lastCalled = DateTime.Now;
 
-           protected override void Load()
-           {
+            protected override void Load()
+            {
 
-           }
+            }
 
-           public void FixedUpdate()
-           {
-           }
-       }
-   }
+            public void FixedUpdate()
+            {
+            }
+        }
+    }
 I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
 * Load() is run after start by Rocket but still at initial load of the plugin
 * FixedUpdate() is called every game update
@@ -53,10 +53,10 @@ All this does is what our command did, but now on a timer.  The method has been 
 
 sample.cs
 
-   using System;
-   using Rocket.API;
-   using Rocket.Unturned.Plugins;
-   using Rocket.Unturned;
+    using System;
+    using Rocket.API;
+    using Rocket.Unturned.Plugins;
+    using Rocket.Unturned;
 
     namespace Sample
     {
@@ -68,7 +68,7 @@ sample.cs
             {
                 if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
                 {
-                    this.sendChat();
+                    this.checkChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
