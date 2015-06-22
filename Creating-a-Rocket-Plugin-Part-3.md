@@ -1,12 +1,12 @@
 You have a command and now the main code for your plugin, but not everyone will want the message to say Hello! every minute.  A configuration is a good thing to have to let each server admin customize your plugin to their needs.  It is actually very simple in and of itself as Rocket does most of the work for you.  Start with:
 
-    using Rocket.RocketAPI;
+    using Rocket.API;
 
     namespace Sample
     {
-        public class SampleConfiguration : RocketConfiguration
+        public class SampleConfiguration : IRocketPluginConfiguration
         {
-            public RocketConfiguration DefaultConfiguration
+            public IRocketPluginConfiguration DefaultConfiguration
             {
                 get 
                 {
@@ -26,7 +26,7 @@ Now add some properties.  Admins might like to be able to turn your plugin off a
 
 Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
 
-    public RocketConfiguration DefaultConfiguration
+    public IRocketPluginConfiguration DefaultConfiguration
     {
         get 
         {
@@ -43,19 +43,19 @@ Now edit the the main code to point to your config class instead the default con
 
 SampleConfiguration.cs
 
-    using Rocket.RocketAPI;
+    using Rocket.API;
 
     namespace Sample
     {
-        public class SampleConfiguration : RocketConfiguration
+        public class SampleConfiguration : IRocketPluginConfiguration
         {
             public bool Enabled;
             public ushort SendInterval;
             public string SendMsg;
 
-            public RocketConfiguration DefaultConfiguration
+            public IRocketPluginConfiguration DefaultConfiguration
             {
-                get 
+                get
                 {
                     return new SampleConfiguration()
                     {
@@ -71,52 +71,47 @@ SampleConfiguration.cs
 Sample.cs
 
     using System;
-    using Rocket.RocketAPI;
-    using SDG;
-    using UnityEngine;
+    using Rocket.API;
+    using Rocket.Unturned.Plugins;
+    using Rocket.Unturned;
 
     namespace Sample
     {
-        public class Sample : RocketPlugin<SampleConfiguration>
+        public class Sample : RocketPlugin
         {
-            private DateTime lastCalled;
-            public static Sample Instance;
-
-            protected override void Load()
-            {
-                Instance = this;
-                this.lastCalled = DateTime.Now;
-            }
+            private DateTime lastCalled = DateTime.Now;
 
             private void checkChat()
             {
-                if ((DateTime.Now- this.lastCalled).TotalSeconds > Sample.Instance.Configuration.SendInterval)
+                if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
                 {
-                    this.SendChat();
+                    SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
 
             public static void SendChat()
             {
-                RocketChatManager.Say(this.Configuration.SendMsg);
+                RocketChat.Say("Hello!");
             }
 
             public void FixedUpdate()
             {
-                if (this.Loaded && this.Configuration.Enabled){
-                    this.checkChat();
-                }
+                if (this.Loaded)
+                this.checkChat();
             }
         }
     }
 
+
 CommandHello.cs
 
     using System;
-    using Rocket.RocketAPI;
-    using SDG;
     using UnityEngine;
+    using Rocket.Unturned.Player;
+    using Rocket.Unturned;
+    using Rocket.Unturned.Commands;
+    using System.Collections.Generic;
 
     namespace Sample
     {
@@ -137,9 +132,19 @@ CommandHello.cs
                 get { return "A sample command";}
             }
 
-            public void Execute(RocketPlayer caller, string command)
+            public string Syntax
             {
-                    Sample.SendChat();
+                get { return "<player>";}
+            }
+
+            public List<string> Aliases
+            {
+                get { return new List<string>();}
+            }
+
+            public void Execute(RocketPlayer caller, string[] command)
+            {
+                Sample.SendChat();
             }
         }
     }
