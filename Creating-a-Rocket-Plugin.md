@@ -10,7 +10,6 @@ To start off with, let's do a simple command that when you type /hello it send H
 
     using System;
     using UnityEngine;
-    using Rocket.RocketAPI;
     using Rocket.Unturned.Player;
     using Rocket.Unturned;
     using Rocket.Unturned.Commands;
@@ -45,7 +44,7 @@ To start off with, let's do a simple command that when you type /hello it send H
                 get { return new List<string>();}
             }
 
-            public void Execute(RocketPlayer caller, string command)
+            public void Execute(RocketPlayer caller, string[] command)
             {
                 RocketChat.Say("Hello!");
             }
