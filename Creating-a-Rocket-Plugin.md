@@ -11,6 +11,8 @@ To start off with, let's do a simple command that when you type /hello it send H
     using System;
     using UnityEngine;
     using Rocket.RocketAPI;
+    using Rocket.Unturned.Player;
+    using Rocket.Unturned;
 
     namespace Sample
     {
@@ -30,10 +32,20 @@ To start off with, let's do a simple command that when you type /hello it send H
             {
                 get { return "A sample command";}
             }
+            
+            public string Syntax
+            {
+                get { return "<player>";}
+            }
+
+            public List<string> Aliases
+            {
+                get { return new List<string>();}
+            }
 
             public void Execute(RocketPlayer caller, string command)
             {
-                RocketChatManager.Say("Hello!");
+                RocketChat.Say("Hello!");
             }
         }
     }
@@ -57,13 +69,23 @@ This will make your class implement the interface IRocketCommand.  This is impor
         get { return "A sample command";}
     }
 
+    public string Syntax
+    {
+        get { return "<player>";}
+    }
+
+    public List<string> Aliases
+    {
+        get { return new List<string>();}
+    }
+
 Name is what you will use to call your command.  In this case, /hello. Help is shown if the game is asked to show the command help.
 
 Now for the execute method.
 
     public void Execute(RocketPlayer caller, string command)
     {            
-        RocketChatManager.Say("Hello!");
+        RocketChat.Say("Hello!");
     }
 
 The game will automatically pass the id of the caller to the method, which I have here to get as caller.  It will also pass any arguments that were sent with the command as a string. 
