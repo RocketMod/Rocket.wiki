@@ -164,4 +164,4 @@ Please note that while I tried to include programming best practices, it may not
 
 ~Zamirathe
 
-[Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
+[Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)  [Forward to Part 4](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
