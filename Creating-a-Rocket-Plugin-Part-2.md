@@ -68,7 +68,7 @@ sample.cs
             {
                 if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
                 {
-                    this.checkChat();
+                    SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
