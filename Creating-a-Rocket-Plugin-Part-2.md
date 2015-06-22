@@ -1,26 +1,26 @@
 Well you created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
 
-    using System;
-    using Rocket.RocketAPI;
-    using SDG;
-    using UnityEngine;
+   using System;
+   using Rocket.API;
+   using Rocket.Unturned.Plugins;
+   using Rocket.Unturned;
 
-    namespace Sample
-    {
-        public class Sample : RocketPlugin
-        {
-            private DateTime lastCalled = DateTime.Now;
+   namespace Sample
+   {
+       public class Sample : RocketPlugin
+       {
+           private DateTime lastCalled = DateTime.Now;
 
-            protected override void Load()
-            {
+           protected override void Load()
+           {
 
-            }
+           }
 
-            public void FixedUpdate()
-            {
-            }
-        }
-    }
+           public void FixedUpdate()
+           {
+           }
+       }
+   }
 I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
 * Load() is run after start by Rocket but still at initial load of the plugin
 * FixedUpdate() is called every game update
@@ -47,15 +47,16 @@ For simplicity all it is going to do is check if the last time the property last
 
     public static void SendChat()
     {
-        RocketChatManager.Say("Hello!");
+        RocketChat.Say("Hello!");
     }
 All this does is what our command did, but now on a timer.  The method has been set static, so that you can now call the function from your command.  So the total plugin code would look like this.  All methods that did nothing have been removed.
 
 sample.cs
 
-    using System;
-    using Rocket.RocketAPI;
-    using UnityEngine;
+   using System;
+   using Rocket.API;
+   using Rocket.Unturned.Plugins;
+   using Rocket.Unturned;
 
     namespace Sample
     {
@@ -74,7 +75,7 @@ sample.cs
 
             public static void SendChat()
             {
-                RocketChatManager.Say("Hello!");
+                RocketChat.Say("Hello!");
             }
 
             public void FixedUpdate()
@@ -88,8 +89,11 @@ sample.cs
 commandHello.cs
 
     using System;
-    using Rocket.RocketAPI;
     using UnityEngine;
+    using Rocket.Unturned.Player;
+    using Rocket.Unturned;
+    using Rocket.Unturned.Commands;
+    using System.Collections.Generic;
 
     namespace Sample
     {
@@ -110,7 +114,17 @@ commandHello.cs
                 get { return "A sample command";}
             }
 
-            public void Execute(RocketPlayer caller, string command)
+            public string Syntax
+            {
+                get { return "<player>";}
+            }
+
+            public List<string> Aliases
+            {
+                get { return new List<string>();}
+            }
+
+            public void Execute(RocketPlayer caller, string[] command)
             {
                 Sample.SendChat();
             }
