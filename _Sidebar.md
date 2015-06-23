@@ -16,6 +16,6 @@
     * [Part3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
     * [Part4](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
   * Rocket's Library
-    * Rocket.API
+    * [Rocket.API](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
 * [[Contributors]]
 * [[License]]
