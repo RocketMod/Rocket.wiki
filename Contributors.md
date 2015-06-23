@@ -18,3 +18,5 @@ Donators:
 * HalfSquare donated us 25 beer
 * Evan donated us 50 beer
 * Teguh donated us a beer
+* Marin donated us 7 beer
+ > Keep up the good work! :)
