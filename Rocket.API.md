@@ -9,7 +9,7 @@
 * Plugins Folder
 * Translation
   
-  * Class
+* Class
     * ImplementationSettingsSection()
 
 ###IRocketPlugin
