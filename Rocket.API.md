@@ -19,4 +19,4 @@
 * HomeDirectory
 
 ###IRocketPluginConfiguration
-*DefaultConfiguration
+* DefaultConfiguration
