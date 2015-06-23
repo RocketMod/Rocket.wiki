@@ -8,6 +8,8 @@
 * LogsFolder
 * Plugins Folder
 * Translation
+  * Class
+    * ImplementationSettingsSection()
 
 ###IRocketPlugin
 * DefaultTranslations
