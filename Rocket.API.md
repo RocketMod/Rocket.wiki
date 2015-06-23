@@ -8,6 +8,7 @@
 * LogsFolder
 * Plugins Folder
 * Translation
+  
   * Class
     * ImplementationSettingsSection()
 
