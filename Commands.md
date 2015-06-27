@@ -10,6 +10,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/vanish** - turns on and off invisibility to other players
 * **/duty** - allows you to turn on and off admin (like for moderators)
 * **/investigate** **&lt;"player name">** - tells you the player's Steam 64 id.
+* **/clear** - Marks ALL 'loot' items for deletion (useful for buggy item spawns / leftovers, etc)
 
 ### Features
 * **/home**- teleports you to your last bed placed
