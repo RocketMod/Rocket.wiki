@@ -21,3 +21,5 @@ Donators:
 * Marin donated us 7 beer
 
  > Keep up the good work! :)
+
+* Mash donated us a pint
