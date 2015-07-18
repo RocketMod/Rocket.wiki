@@ -29,8 +29,7 @@ Copyright (C) 2015  Rocket Foundation
 
 --------------------------------------------------------------------------------------
 
-Rocket Download / Update API: Terms of Service
-In order to automatically download Rocket you need an API key. 
+In order to automatically download Rocket you need an API key for our Rocket Download / Update API. 
 You may want to get your own key at https://rocket.foundation/api
 You are not allowed to share this key with anyone. 
 The key is per server (or network) and should not be made public.
