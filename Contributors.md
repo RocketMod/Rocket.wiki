@@ -23,4 +23,4 @@ Donators:
  > Keep up the good work! :)
 
 * Mash donated us a pint
-* Jake donated us less then 5% of a beer
+* Jake donated us a tiny sip of beer
