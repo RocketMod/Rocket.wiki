@@ -26,3 +26,11 @@ and http://creativecommons.org/licenses/by-nd/3.0/legalcode for the full license
 Rocket.Unturned, the API used in plugins is licensed under GPLv2.
 All plugins are automatically sub licensed under the same license.
 Copyright (C) 2015  Rocket Foundation
+
+--------------------------------------------------------------------------------------
+
+Rocket Download / Update API: Terms of Service
+In order to automatically download Rocket you need an API key. You may want to get your own key at https://rocket.foundation/api
+You are not allowed to share this key with anyone. The key is per server (or network) and should not be made public.
+We use this system to track the usage of Rocket and interest in this project and to also prevent license terms breaking.
+Make sure to comply with our license, breaking the terms will lead to a loss of your API key.
