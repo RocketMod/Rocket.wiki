@@ -23,4 +23,4 @@ Donators:
  > Keep up the good work! :)
 
 * Mash donated us a pint
-* Jake donated us a tiny sip of beer
+* Jake donated a tiny sip of beer to PayPal
