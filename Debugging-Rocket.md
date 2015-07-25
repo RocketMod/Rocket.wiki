@@ -16,15 +16,17 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 
 2. Update the Unturned 3 installation for your development environment and sync the Rocket.Unturned repo
 
-3. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
+3. Install Rocket usingh the libraries from Rocket.Unturned/lib/
 
-4. Now you are ready to go! Switch to the "Local" configuration, set a breakpoint at the portion you want to debug and compile the project
+4. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
 
-5. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
+5. Now you are ready to go! Switch to the "Local" configuration, set a breakpoint at the portion you want to debug and compile the project
 
-6. In Visual Studio, head to the menu and click Debugging -> Attach Unity Debugger, make sure to have this window open before you start the server to have Rocket waiting for you to attach
+6. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
 
-7. Start the server and do whatever is needed to trigger your breakpoints
+7. In Visual Studio, head to the menu and click Debugging -> Attach Unity Debugger, make sure to have this window open before you start the server to have Rocket waiting for you to attach
+
+8. Start the server and do whatever is needed to trigger your breakpoints
 
 ### Additional Hints:
 While the debugger is attached, you can make the extension break whenever a exception is thrown. To enable this feature head over to Extras -> Options -> Tools for Unity and enable Exception support
