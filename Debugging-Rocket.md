@@ -1,8 +1,8 @@
 _In this guide i am listing the steps to debug the Rocket Unturned project, basically also every other assembly that runs in Rocket. Feel free to make this steps more userfriendly and remove this note, thanks ;) - fr34kyn01535_
 
 ### Prequesites:
-Visual Studio 2015 (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
-Visual Studio Tools for Unity (http://unityvs.com/)
+* Visual Studio 2015 (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+* Visual Studio Tools for Unity (http://unityvs.com/)
 
 ### Preperation:
 
