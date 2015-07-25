@@ -1,16 +1,16 @@
 _In this guide i am listing the steps to debug the Rocket Unturned project, basically also every other assembly that runs in Rocket. Feel free to make this steps more userfriendly and remove this note, thanks ;) - fr34kyn01535_
 
-Prequesites:
+### Prequesites:
 Visual Studio 2015 (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
 Visual Studio Tools for Unity (http://unityvs.com/)
 
-Preperation:
+### Preperation:
 
 1. Download Unturned with SteamCMD and define a environment variable called **UNTURNED_HOME** pointing to the Unturned installation for your development environment (_C:\Users\fr34kyn01535\Desktop\Unturned_ in my case)
 
 2. Clone the Rocket.Unturned repo with Visual Studio: https://github.com/RocketFoundation/Rocket.Unturned
 
-Steps:
+### Steps:
 
 1. Open the Rocket.Unturned project in Visual Studio
 
@@ -26,7 +26,7 @@ Steps:
 
 7. Start the server and do whatever is needed to trigger your breakpoints
 
-Additional Hints:
+### Additional Hints:
 While the debugger is attached, you can make the extension break whenever a exception is thrown. To enable this feature head over to Extras -> Options -> Tools for Unity and enable Exception support
 
 Good luck with your plugins and have fun with Rocket!
