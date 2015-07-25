@@ -7,7 +7,6 @@
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
-  * [[RCON]]
 * Development Guides
   * [[Getting Started]]
   * Creating your first Plugin
