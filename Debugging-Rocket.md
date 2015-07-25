@@ -16,7 +16,7 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 
 2. Update the Unturned 3 installation for your development environment and sync the Rocket.Unturned repo
 
-3. Install Rocket usingh the libraries from Rocket.Unturned/lib/
+3. Install Rocket using the libraries from Rocket.Unturned/lib/
 
 4. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
 
