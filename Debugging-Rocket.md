@@ -18,7 +18,7 @@ Visual Studio Tools for Unity (http://unityvs.com/)
 
 3. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
 
-4. Now you are ready to go! Set a breakpoint at the portion you want to debug and compile the project
+4. Now you are ready to go! Switch to the "Local" configuration, set a breakpoint at the portion you want to debug and compile the project
 
 5. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
 
