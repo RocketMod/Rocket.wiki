@@ -15,7 +15,7 @@ Steps:
 2. Update the Unturned 3 installation for your development environment and sync the Rocket.Unturned repo
 3. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
 4. Now you are ready to go! Set a breakpoint at the portion you want to debug and compile the project
-_5. The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
+5. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
 6. In Visual Studio, head to the menu and click Debugging -> Attach Unity Debugger, make sure to have this window open before you start the server to have Rocket waiting for you to attach
 7. Start the server and do whatever is needed to trigger your breakpoints
 
