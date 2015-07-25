@@ -10,6 +10,7 @@ Preperation:
 2. Clone the Rocket.Unturned repo with Visual Studio: https://github.com/RocketFoundation/Rocket.Unturned
 
 Steps:
+
 1. Open the Rocket.Unturned project in Visual Studio
 2. Update the Unturned 3 installation for your development environment and sync the Rocket.Unturned repo
 3. Overwrite the Unturned main executable in your Unturned 3 folder with the one out of Rocket.Unturned/dev/
