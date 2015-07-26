@@ -31,6 +31,6 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 Thats it, now you can trigger breakpoints and step through your code.
 
 ### Additional Hints:
-While the debugger is attached, you can make the extension break whenever a exception is thrown. To enable this feature head over to Extras -> Options -> Tools for Unity and enable Exception support
+While the debugger is attached, you can make the extension break whenever a exception is thrown. To enable this feature head over to Extras -> Options -> Tools for Unity and enable Exception support.
 
 Good luck with your plugins and have fun with Rocket!
