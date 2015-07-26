@@ -22,7 +22,7 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 
 5. Now you are ready to go! Switch to the "Local" configuration, set a breakpoint at the portion you want to debug and compile the project
 
-6. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/_
+6. _The Rocket.Unturned does that automatically, if you want to debug your plugin make sure to enable generating debugging symbols & convert the pdb symbols to mdb symbols using the tool in Rocket.Unturned/dev/. The best way to do it is using a post build task in your project, see the Rocket.Unturned project for an example_
 
 7. In Visual Studio, head to the menu and click Debugging -> Attach Unity Debugger, make sure to have this window open before you start the server to have Rocket waiting for you to attach
 
