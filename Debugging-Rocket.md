@@ -26,7 +26,9 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 
 7. In Visual Studio, head to the menu and click Debugging -> Attach Unity Debugger, make sure to have this window open before you start the server to have Rocket waiting for you to attach
 
-8. Start the server and do whatever is needed to trigger your breakpoints
+8. Boot up the server and wait for it to say "Waiting for debugger...", then attach to the WindowsPlayer Unity Instance
+
+Thats it, now you can trigger breakpoints and step through your code.
 
 ### Additional Hints:
 While the debugger is attached, you can make the extension break whenever a exception is thrown. To enable this feature head over to Extras -> Options -> Tools for Unity and enable Exception support
