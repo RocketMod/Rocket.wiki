@@ -23,4 +23,5 @@ Donators:
  > Keep up the good work! :)
 
 * Mash donated us a pint
-* Jake donated a tiny sip of beer to PayPal
+* Jake donated a tiny sip of beer to PayPal and wanted it back
+* Dronxa donated us a few kegs of beer
