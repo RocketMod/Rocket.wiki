@@ -1,6 +1,5 @@
-***This page is outdated and do no longer completely apply to Rocket 4.6***
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. **
 
-***Feel free to correct it - fr34kyn01535***
 ***
 
 ## Basics
