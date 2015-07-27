@@ -1,3 +1,7 @@
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS**
+
+***
+
 You have a command and now the main code for your plugin, but not everyone will want the message to say Hello! every minute.  A configuration is a good thing to have to let each server admin customize your plugin to their needs.  It is actually very simple in and of itself as Rocket does most of the work for you.  Start with:
 
     using Rocket.API;
