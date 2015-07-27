@@ -1,3 +1,7 @@
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS**
+
+***
+
 Well you created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
 
     using System;
