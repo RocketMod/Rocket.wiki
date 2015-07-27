@@ -12,7 +12,6 @@ This is how a permissionfile could look like:
 <?xml version="1.0" encoding="utf-8"?>
 <RocketPermissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">/2001/XMLSchema">
   <DefaultGroupId>default</DefaultGroupId>
-
   <Groups>
     <Group>
       <Id>default</Id>
