@@ -1,3 +1,7 @@
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS**
+
+***
+
 This page will teach you all you need to know to get started with plugin development for Rocket.
 First off we need to start with some basic requirements.
 
