@@ -1,8 +1,6 @@
-***This page is outdated and do no longer completely apply to Rocket 4.6***
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub.**
 
-***Feel free to correct it - fr34kyn01535***
 ***
-
 ##Preparation
 It is recommended that you start with a fresh install of Unturned 3 running the newest version of Rocket.
 We strongly recommend you to use SteamCMD instead of a Steam client to install and update Unturned 3 on your servers to reduce load.
