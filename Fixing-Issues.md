@@ -1,3 +1,6 @@
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub.**
+
+***
 Whenever you encounter issues with Rocket please make sure to follow the following simple steps to identify the cause. 
 
 **XMLExceptions in the console**
