@@ -1,3 +1,5 @@
+*This page is outdated and do no longer completely apply to Rocket 4.6 - feel free to correct it*
+
 ## Basics
 You can specify settings to Rocket on a per server instance level in 
 ```
