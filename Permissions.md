@@ -10,41 +10,36 @@ This is how a permissionfile could look like:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<Permissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<RocketPermissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">/2001/XMLSchema">
   <DefaultGroupId>default</DefaultGroupId>
-  <WebPermissionsUrl> </WebPermissionsUrl>
-  <WebCacheTimeout>60</WebCacheTimeout>
+
   <Groups>
     <Group>
       <Id>default</Id>
       <DisplayName>Guest</DisplayName>
       <Commands>
         <Command>p</Command>
-        <Command>p.reload</Command>
         <Command>reward</Command>
         <Command>balance</Command>
         <Command>pay</Command>
       </Commands>
     </Group>
     <Group>
-      <Id>moderator</Id>
-      <DisplayName>Moderator</DisplayName>
+      <Id>VIP</Id>
+      <DisplayName>VIP</DisplayName>
       <Members>
-        <Member>76561197960287930</Member>
+        <Member>76561198016438091</Member>
       </Members>
       <Commands>
         <Command>p</Command>
-        <Command>tp</Command>
-        <Command>tphere</Command>
-        <Command>i</Command>
-        <Command>test</Command>
+        <Command>reward</Command>
+        <Command>balance</Command>
+        <Command>pay</Command>
       </Commands>
+      <ParentGroups />
     </Group>
   </Groups>
-  <WhitelistedGroups />
-  <ReservedSlotsGroups />
-  <ReservedSlots>0</ReservedSlots>
-</Permissions>
+</RocketPermissions>
 ```
 
 ## Detailed explanations
