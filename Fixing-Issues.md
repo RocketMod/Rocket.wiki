@@ -12,7 +12,7 @@ If you can't fix an issue with a plugin configuration file the schema most likel
 
 First make sure if there where any errors or messages in the console. Read them carefully and try to fix eventual errors.
 If the server doesn't seem to show up, go to the console make sure that the ports are forwarded. Please see the handbook of your router or http://portforward.com/ for additional information. Make also sure that the Windows Firewall does not block Unturned. 
-**Important:** Beside the port of the game itself (27015 TCP), the 2 ports above MUST also be forwarded (27016 TCP, 27017 TCP) for the server to properly work.
+**Important:** Beside the port of the game itself (27015 UDP), the 2 ports above MUST also be forwarded (27016 UDP, 27017 UDP) for the server to properly work.
 
 If your network is properly setup then try to stop the server, backup & delete player and level data and start the server again.
 
