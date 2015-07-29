@@ -7,9 +7,9 @@ We strongly recommend you to use SteamCMD instead of a Steam client to install a
 **Note: Installing Rocket on your Steam client will make the game unplayable.**
 You can read more about SteamCMD in their [official Wiki](https://developer.valvesoftware.com/wiki/SteamCMD). An example on how to download & update would look like this:
 ```
-steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update 304930 -beta preview -betapassword OPERATIONMAPLELEAF +exit
+steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update 304930 +exit
 ```
-> Note: To download the "Unturned Beta" game server you must login with a Steam account. 
+> Note: To download the "Unturned" game server you must login with a Steam account. 
 
 Once you have installed Unturned 3 backup the files
 ```
