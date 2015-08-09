@@ -20,8 +20,8 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/compass** - tells you what direction you are facing
 
 ### Informative
-* **/p** - tells you what group you are in and what commands you can use
-* **/rocket** - About us :)
+* **/p &lt;player&gt; [group]** - Sets a Rocket permission group of a specific player
+* **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins
 
 
 All Unturned commands are prefixed with a **/** instead of **@**. All rocket commands use a space as the parameter separator instead of a forward slash. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
