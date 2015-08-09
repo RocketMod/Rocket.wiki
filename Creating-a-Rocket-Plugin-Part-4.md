@@ -29,6 +29,7 @@ sample.cs
     using Rocket.Unturned.Plugins;
     using Rocket.Unturned;
     using Rocket.Core.Logging;
+    using Rocket.Unturned.Chat; 
 
     namespace Sample
     {
@@ -51,7 +52,7 @@ sample.cs
 
             public static void SendChat()
             {
-                 RocketChat.Say("Hello!");
+                 UnturnedChat.Say("Hello!");
             }
 
             public void FixedUpdate()
@@ -61,5 +62,8 @@ sample.cs
             }
         }
     }
+
+Since the changes of 4.6.0.0; RocketChat became UnturnedChat
+-Sadusko
 
 [Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)  [Back to Part 3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
