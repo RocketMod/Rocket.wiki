@@ -2,24 +2,24 @@ Rocket was created by fr34kyn01535 at the end of December 2014. fr34kyn01535 was
 
 Beside fr34kyn01535, the following people have contributed to Rocket so far:
 
-*VIP*
+**VIP**
 * Nelson - Feeding me with knowledge about the code he is hiding from us, also breaking Rocket now and then
 * Big J - He had an idea
 
-*Developer*
+**Developer**
 * Zamirathe
 * Kirollos
 * cartman-2000
 
-*Documentation*
+**Documentation**
 * mullen1200
 
-*Tester*
+**Tester**
 * Gray
 * MasterCreate66
 * Trivera
 
-Donators:
+**Donators**
 * Jody donated us 6 beer
  > Keep up the great work
 
