@@ -1,11 +1,23 @@
 Rocket was created by fr34kyn01535 at the end of December 2014. fr34kyn01535 was initially helping Kunii with the kLoader when he started forking it to make major modifications and improvements. When he figured that the required changes were not longer just a contribution to kLoader but a complete rewrite he set up the community around the new born modding framework later called Rocket.
 
 Beside fr34kyn01535, the following people have contributed to Rocket so far:
+
+*VIP*
 * Nelson - Feeding me with knowledge about the code he is hiding from us, also breaking Rocket now and then
-* Gray, MasterCreate66, Trivera - Early Rocket testers
-* Zamirathe - Developer Guides on this wiki
 * Big J - He had an idea
-* mullen1200 - Editor in the wiki
+
+*Developer*
+* Zamirathe
+* Kirollos
+* cartman-2000
+
+*Documentation*
+* mullen1200
+
+*Tester*
+* Gray
+* MasterCreate66
+* Trivera
 
 Donators:
 * Jody donated us 6 beer
