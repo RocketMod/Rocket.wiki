@@ -7,8 +7,8 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * Big J - He had an idea
 
 **Developer**
-* Zamirathe
-* Kirollos
+* [Zamirathe](https://github.com/Zamirathe)
+* [Kirollos](https://github.com/Kirollos)
 * cartman-2000
 
 **Documentation**
