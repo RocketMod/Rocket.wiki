@@ -3,17 +3,17 @@ Rocket was created by fr34kyn01535 at the end of December 2014. fr34kyn01535 was
 Beside fr34kyn01535, the following people have contributed to Rocket so far:
 
 **VIP**
-* Nelson - Breaking Rocket now and then
+* [Nelson](https://github.com/SDGNelson) - Breaking Rocket now and then
 * Big J - He had an idea
 
 **Developer**
 * [Zamirathe](https://github.com/Zamirathe)
 * [Kirollos](https://github.com/Kirollos)
-* cartman-2000
+* [cartman-2000](https://github.com/cartman-2000)
 
 **Documentation**
-* mullen1200
-* @Sadusko
+* [mullen1200](https://github.com/mullen1200)
+* [Sadusko](https://github.com/Sadusko)
 
 **Tester**
 * Gray
