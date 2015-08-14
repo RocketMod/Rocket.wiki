@@ -13,7 +13,7 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 
 **Documentation**
 * mullen1200
-* Sadusko
+* @Sadusko
 
 **Tester**
 * Gray
