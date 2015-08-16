@@ -16,6 +16,15 @@ If the server doesn't seem to show up, go to the console make sure that the port
 
 If your network is properly setup then try to stop the server, backup & delete player and level data and start the server again.
 
+Also make sure your Rocket version matches with the Unturned version.
+
+**Rocket will not generate configuration files**
+
+I have seen this one around a couple of times since 4.6.0.0.
+First and foremost make sure that you are in the right folder (Unturned/Servers/yourservername), if that is correct try reloading rocket by typing "rocket reload" without the quotes.
+If this still doesn't help you try creating a new shortcut with another instance(server name).
+For a single plugin you can also try to type "rocket reload pluginname" (Make sure that your plugin is up-to-date.)
+
 **You experience lags or timeouts**
 
 If you experience lags or timeouts then watch your memory & cpu consumption. In most of the cases either the hardware on the servers are not strong enough to handle the amount of players. If you are hosting from home the network is also likely to be the bottleneck as you not only need a good download rate but a good upload rate, and most ISPs don't offer both.
