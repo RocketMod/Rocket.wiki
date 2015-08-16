@@ -4,7 +4,7 @@ Rocket is an extensible Unturned 3 Server Mod. It acts as a simple wrapper aroun
 This wiki contains usefull information about how to **setup** a Rocket server, but also covers basics in how to **develop** custom plugins. Feel free to extend or correct the wiki.
 
 If you want do download the latest Rocket, head over to our website at https://rocket.foundation/get-rocket/. 
-You can also browse the official plugin [repository](https://rocket.foundation/all-plugins/).
+You can also browse the official plugin [repository](https://dev.rocket.foundation).
 
 If you want to contact us feel free to drop us an e-mail at info@rocket.foundation or join our XMPP muc at [xmpp://rocket@conference.bam.yt](xmpp://rocket@conference.bam.yt)
 
