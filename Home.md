@@ -1,4 +1,4 @@
-| [Home](https://rocket.foundation/) | [Get Rocket](https://rocket.foundation/get-rocket) | [Plugins](https://dev.rocket.foundation/) | [Wiki](https://github.com/RocketFoundation/Rocket/wiki/) |
+| ##[Home](https://rocket.foundation/) | [Get Rocket](https://rocket.foundation/get-rocket) | [Plugins](https://dev.rocket.foundation/) | [Wiki](https://github.com/RocketFoundation/Rocket/wiki/) |
 | ------------- |:-------------:| -----:| -----:|
 
 Welcome to the Rocket wiki!
