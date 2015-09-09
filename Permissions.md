@@ -90,6 +90,7 @@ Example:
 <Commands>givekit.starter</Commands>
 ```
 P.S kit.starter is for the Kit plugin (https://dev.rocket.foundation/plugins/kits/)
+
 P.S.S givekit.starter is for the Apok Give Kit plugin (https://dev.rocket.foundation/plugins/apok-give-kit/)
 
 **Members**: List of CSteamIDs aka. STEAMID64
@@ -120,6 +121,7 @@ Example:
 
 ###ReservedSlotsGroups
 If you want to reserve slots to players in a specific group you can setup this list to contain the **Id**s of those groups.
+
 Example: 
 ```xml
 <ReservedSlotsGroups>
