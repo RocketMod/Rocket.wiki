@@ -86,8 +86,8 @@ or:
 Example:
 ```
 <Commands>help</Commands>
-<Commands>kit.starter</Commands> // If using Kit
-<Commands>givekit.starter</Commands> // If using GiveKit
+<Commands>kit.starter</Commands>
+<Commands>givekit.starter</Commands>
 ```
 P.S kit.starter is for the Kit plugin (https://dev.rocket.foundation/plugins/kits/)
 P.S.S givekit.starter is for the Apok Give Kit plugin (https://dev.rocket.foundation/plugins/apok-give-kit/)
