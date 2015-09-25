@@ -8,7 +8,7 @@ _In this guide i am listing the steps to debug the Rocket Unturned project, basi
 
 1. Download Unturned with SteamCMD and define a environment variable called **UNTURNED_HOME** pointing to the Unturned installation for your development environment (_C:\Users\fr34kyn01535\Desktop\Unturned_ in my case)
 
-2. Clone the Rocket.Unturned repo with Visual Studio: https://github.com/RocketFoundation/Rocket.Unturned
+2. Clone the Rocket.Unturned repo with Visual Studio: https://github.com/RocketMod/Rocket.Unturned
 
 ### Steps:
 
