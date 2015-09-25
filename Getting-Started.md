@@ -1,4 +1,4 @@
-> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/unturnedROCKS**
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
 
 ***
 
@@ -8,7 +8,7 @@ First off we need to start with some basic requirements.
 ### Development Requirements
 Most importantly you will need a place to write your code. If you already have a C# IDE, you can skip this step. Microsoft VS C 2013 is free, and a great tool to use if you are just getting started with C# and .NET development. You can get it [here](http://www.visualstudio.com/products/visual-studio-community-vs).
 
-Next up you need to get a hold of the Rocket API. This is your way of interacting with Unturned without making major changes to the code. You can get it [here](https://rocket.foundation/get-rocket/).
+Next up you need to get a hold of the Rocket API. This is your way of interacting with Unturned without making major changes to the code. You can get it [here](https://rocketmod.net/get-rocket/).
 
 Brilliant! Now that you have all the required components its time to get started with actual plugin development!
 
@@ -31,7 +31,7 @@ Now you should have this screen.
 Make sure you have the Solution Explorer open as this is the easiest way to add references.  If you don't have it open, go to View and click on Solution Explorer.  Then right click on References in it and click Add Reference.
 
 Now this picture shows that I have already added references before.  You will need to use browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
-You will need the following files from the [latest Rocket release](https://rocket.foundation/get-rocket/):
+You will need the following files from the [latest Rocket release](https://rocketmod.net/get-rocket/):
 * Assembly-CSharp.dll
 * UnityEngine.dll
 * Rocket.API.dll 
