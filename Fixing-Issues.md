@@ -35,6 +35,6 @@ If only specific players have issues then its most likely their internet connect
 
 If none of the solutions fixed your problem, then its important to reproduce this issue in a clean environment before you report this issue. Completely delete the Unturned folder and reinstall Unturned 3, **don't** install Rocket and don't restore backups of your level, just start the server. If the issue is no longer there, install Rocket without any plugins and check it again.
 
-Only if the issue is happening in the latest version of Rocket and NOT in the vanilla version of Unturned we can be sure it could be a Rocket bug, in this case please report it here: https://github.com/RocketFoundation/Rocket/issues
+Only if the issue is happening in the latest version of Rocket and NOT in the vanilla version of Unturned we can be sure it could be a Rocket bug, in this case please report it here: https://github.com/RocketMod/Rocket/issues
 
 If the bug also appears in vanilla untouched Unturned 3 then make sure to report the bug on the main menu of the game (Press ESC on the main menu)
