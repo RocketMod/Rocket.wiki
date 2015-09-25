@@ -5,7 +5,7 @@ Copyright (C) 2015  Smartly Dressed Games
 
 --------------------------------------------------------------------------------------
 
-The Rocket Wiki accesible at https://github.com/RocketFoundation/Rocket/wiki/ 
+The Rocket Wiki accesible at https://github.com/RocketMod/Rocket/wiki/ 
 is licensed under a Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0) License.
 You are free to share and adapt it for any purpose as long as you give appropiate 
 credit and license any derivations under the same license as the original.
