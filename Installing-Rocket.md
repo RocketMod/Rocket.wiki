@@ -18,11 +18,11 @@ Unturned\Unturned_Data\Managed\UnityEngine.dll
 ```
 
 ##Download & Install
-Download the latest Rocket from [here](https://ci.rocket.foundation/job/Rocket%20Release/lastStableBuild/artifact/RocketLoader/bin/Release/Rocket.zip) and unzip it into the folder `Unturned_Data\Managed\`.   
+Download the latest Rocket from [here](https://rocketmod.net/get-rocket) and unzip it into the folder `Unturned_Data\Managed\`.   
 Start the Unturned 3 server because Rocket will create files and directories that you'll need.
 
 ##Installation of additional Plugins
-You can get additional plugins [here](https://dev.rocket.foundation). Place the plugins and any libraries into the folder 
+You can get additional plugins [here](https://dev.rocketmod.net). Place the plugins and any libraries into the folder 
 ```
 Servers\<Instance>\Rocket\Plugins
 ```
