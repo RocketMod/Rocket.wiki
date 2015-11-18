@@ -22,6 +22,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 ### Informative
 * **/p &lt;player&gt; [group]** - Sets a Rocket permission group of a specific player
 * **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins
+
   Permissions:
   * rocket.plugins
   * rocket.reload
