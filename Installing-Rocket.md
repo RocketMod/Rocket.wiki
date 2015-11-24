@@ -30,7 +30,7 @@ Servers\<Instance>\Rocket\Plugins
 > Note: Rocket can load plugins without restarting the server. Simply type `rocket load <Plugin>` in the CLI. 
 
 ##Configuration
-
+> Note: Before you start configuring Rocket make sure that the Unturned configuration is working (Ports 27015-27018 forwarded, server name set...).
 ###Plugins
 You find the individual plugin configurations in the folders matching their name under 
 ```
