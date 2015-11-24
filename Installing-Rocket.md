@@ -31,6 +31,7 @@ Servers\<Instance>\Rocket\Plugins
 
 ##Configuration
 > Note: Before you start configuring Rocket make sure that the Unturned configuration is working (Ports 27015-27018 forwarded, server name set...).
+
 ###Plugins
 You find the individual plugin configurations in the folders matching their name under 
 ```
