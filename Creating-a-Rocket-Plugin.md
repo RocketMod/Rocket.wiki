@@ -51,12 +51,14 @@ To start off with, let's make a simple command that sends "Hello!" to chat when 
             }
             
             public List<string> Permissions
-            get
-            { 
-                return new List<string>
-                {
-                    "myplugin.permission"
-                }
+            {
+               get
+               { 
+                  return new List<string>
+                  {
+                      "myplugin.permission"
+                  }
+               }
             }
         }
     }
