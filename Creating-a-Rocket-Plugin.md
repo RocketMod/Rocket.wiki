@@ -6,20 +6,21 @@ This tutorial is going to assume that you have a working knowledge of C#.  I wil
 
 Now that you have your set up from my [Getting Started](https://github.com/RocketFoundation/Rocket/wiki/Getting-Started) and [Local Test Server](https://github.com/RocketFoundation/Rocket/wiki/Setting-Up-a-Local-Testing-Server) guides, you need to start making your plugin.
 
-To start off with, let's do a simple command that when you type /hello it send Hello! to Chat.  Here is the starting code.
+To start off with, let's make a simple command that sends "Hello!" to chat when you type /hello.  Here is the starting code.
 
     using System;
     using UnityEngine;
     using Rocket.Unturned.Player;
     using Rocket.Unturned;
     using Rocket.Unturned.Commands;
+    using Rocket.Unturned.Chat;
     using System.Collections.Generic;
 
     namespace Sample
     {
         public class CommandHello : IRocketCommand
         {
-            public bool RunFromConsole
+            public bool AllowFromConsole
             {
                 get { return false; }
             }
@@ -46,7 +47,16 @@ To start off with, let's do a simple command that when you type /hello it send H
 
             public void Execute(RocketPlayer caller, string[] command)
             {
-                RocketChat.Say("Hello!");
+                UnturnedChat.Say("Hello!");
+            }
+            
+            public List<string> Permissions
+            get
+            { 
+                return new List<string>
+                {
+                    "myplugin.permission"
+                }
             }
         }
     }
