@@ -1,5 +1,5 @@
 | [Home](https://rocketmod.net/) | [Chat](https://rocketmod.net/chat) | [Get Rocket](https://rocketmod.net/get-rocket) | [Plugins](https://dev.rocketmod.net/) | [Wiki](https://github.com/RocketMod/Rocket/wiki/) |
-| ------------- |:-------------:| -----:| -----:|
+| ------------- |:-------------:|:-------------:| -----:| -----:|
 
 Welcome to the Rocket wiki!
 Rocket is an extensible Unity3D Server Mod. It acts as a simple wrapper around the games core functionality and loads custom commands, configurations and gameobjects. With a built in permission system and growing plugin ecosystem its the best way for server admins to customize their Unturned 3 server to their needs.
