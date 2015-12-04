@@ -1,4 +1,4 @@
-| [Home](https://rocketmod.net/) | [Get Rocket](https://rocketmod.net/get-rocket) | [Plugins](https://dev.rocketmod.net/) | [Wiki](https://github.com/RocketMod/Rocket/wiki/) |
+| [Home](https://rocketmod.net/) | [Chat](https://rocketmod.net/chat) | [Get Rocket](https://rocketmod.net/get-rocket) | [Plugins](https://dev.rocketmod.net/) | [Wiki](https://github.com/RocketMod/Rocket/wiki/) |
 | ------------- |:-------------:| -----:| -----:|
 
 Welcome to the Rocket wiki!
