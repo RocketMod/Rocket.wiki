@@ -20,9 +20,9 @@ To start off with, let's make a simple command that sends "Hello!" to chat when 
     {
         public class CommandHello : IRocketCommand
         {
-            public bool AllowFromConsole
+            public AllowedCaller AllowedCaller
             {
-                get { return false; }
+                get { return AllowedCaller.Both; }
             }
 
             public string Name
