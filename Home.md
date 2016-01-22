@@ -6,7 +6,7 @@ Rocket is an extensible Unity3D Server Mod. It acts as a simple wrapper around t
 
 This wiki contains usefull information about how to **setup** a Rocket server, but also covers basics in how to **develop** custom plugins. Feel free to extend or correct the wiki.
 
-If you want do download the latest Rocket, head over to our website at https://rocketmod.net/get-rocket/. 
+If you want do download the latest Rocket, head over to our website at https://rocketmod.net/get-rocket. 
 You can also browse the official plugin [repository](https://dev.rocketmod.net).
 
 If you want to contact us feel free to drop us an e-mail at info@rocketmod.net or join our XMPP muc at [xmpp://rocket@conference.bam.yt](xmpp://rocket@conference.bam.yt)
