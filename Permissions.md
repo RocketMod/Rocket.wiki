@@ -53,7 +53,7 @@ The Id of the group that guests are in
 **WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
 The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
 
-The permission backend can also be provided by plugins, the plugin LIGHT for example provides a MySQL bachend: https://dev.rocketmod.net/plugins/light/
+The permission backend can also be provided by plugins, the plugin LIGHT for example provides a MySQL bachend: https://dev.rocketmod.net/?rplugin=light
 
 ###WebPermissionsTimeout
 This defines the interval in seconds **WebPermissions** will retrieve new permissions from your web server.
