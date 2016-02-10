@@ -51,7 +51,7 @@ For simplicity all it is going to do is check if the last time the property last
 
     public static void SendChat()
     {
-        RocketChat.Say("Hello!");
+        UnturnedChat.Say("Hello!");
     }
 All this does is what our command did, but now on a timer.  The method has been set static, so that you can now call the function from your command.  So the total plugin code would look like this.  All methods that did nothing have been removed.
 
@@ -79,7 +79,7 @@ sample.cs
 
             public static void SendChat()
             {
-                RocketChat.Say("Hello!");
+                UnturnedChat.Say("Hello!");
             }
 
             public void FixedUpdate()
@@ -101,11 +101,11 @@ commandHello.cs
 
     namespace Sample
     {
-        public class CommandHello : IRocketCommand
+        public AllowedCaller AllowedCaller
         {
             public bool RunFromConsole
             {
-                get { return false; }
+                get { return AllowedCaller.Player; }
             }
 
             public string Name
@@ -128,7 +128,7 @@ commandHello.cs
                 get { return new List<string>();}
             }
 
-            public void Execute(RocketPlayer caller, string[] command)
+            public void Execute(IRocketPlayer caller, string[] command)
             {
                 Sample.SendChat();
             }
