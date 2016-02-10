@@ -31,13 +31,13 @@ Now you need to set the default configuration so that if someone wants to use th
     {
         public class SampleConfiguration : IRocketPluginConfiguration
         {
-	    public bool Enabled;
+            public bool Enabled;
             public ushort SendInterval;
             public string SendMsg;
 
             public void LoadDefaults()
             {
-	        Enabled = true,
+                Enabled = true,
                 SendInterval = 60,
                 SendMsg = "Hello!"
             }
@@ -54,13 +54,13 @@ SampleConfiguration.cs
     {
         public class SampleConfiguration : IRocketPluginConfiguration
         {
-	    public bool Enabled;
+            public bool Enabled;
             public ushort SendInterval;
             public string SendMsg;
 
             public void LoadDefaults()
             {
-	        Enabled = true,
+                Enabled = true,
                 SendInterval = 60,
                 SendMsg = "Hello!"
             }
