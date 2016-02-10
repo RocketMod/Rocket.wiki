@@ -45,7 +45,7 @@ To start off with, let's make a simple command that sends "Hello!" to chat when 
                 get { return new List<string>();}
             }
 
-            public void Execute(RocketPlayer caller, string[] command)
+            public void Execute(IRocketPlayer caller, string[] command)
             {
                 UnturnedChat.Say("Hello!");
             }
@@ -67,9 +67,9 @@ I have changed the name of the class to be CommandHello.  This will make it easi
     public class CommandHello : IRocketCommand
 This will make your class implement the interface IRocketCommand.  This is important as this is how it gets recognized as a command.
 
-    public bool RunFromConsole
+    public AllowedCaller AllowedCaller
     {
-        get { return false; }
+        get { return AllowedCaller.Both; }
     }
 
     public string Name
@@ -96,9 +96,9 @@ Name is what you will use to call your command.  In this case, /hello. Help is s
 
 Now for the execute method.
 
-    public void Execute(RocketPlayer caller, string[] command)
+    public void Execute(IRocketPlayer caller, string[] command)
     {            
-        RocketChat.Say("Hello!");
+        UnturnedChat.Say("Hello!");
     }
 
 The game will automatically pass the id of the caller to the method, which I have here to get as caller.  It will also pass any arguments that were sent with the command as a string. 
