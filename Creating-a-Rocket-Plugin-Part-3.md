@@ -10,14 +10,9 @@ You have a command and now the main code for your plugin, but not everyone will 
     {
         public class SampleConfiguration : IRocketPluginConfiguration
         {
-            public IRocketPluginConfiguration DefaultConfiguration
+			
+            public void LoadDefaults()
             {
-                get 
-                {
-                    return new SampleConfiguration()
-                    {
-                    };
-                }
             }
         }
     }
@@ -30,16 +25,22 @@ Now add some properties.  Admins might like to be able to turn your plugin off a
 
 Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
 
-    public IRocketPluginConfiguration DefaultConfiguration
+    using Rocket.API;
+
+    namespace Sample
     {
-        get 
+        public class SampleConfiguration : IRocketPluginConfiguration
         {
-            return new SampleConfiguration()
+	    public bool Enabled;
+            public ushort SendInterval;
+            public string SendMsg;
+
+            public void LoadDefaults()
             {
-                Enabled = true,
+	        Enabled = true,
                 SendInterval = 60,
                 SendMsg = "Hello!"
-            };
+            }
         }
     }
 
@@ -53,21 +54,15 @@ SampleConfiguration.cs
     {
         public class SampleConfiguration : IRocketPluginConfiguration
         {
-            public bool Enabled;
+	    public bool Enabled;
             public ushort SendInterval;
             public string SendMsg;
 
-            public IRocketPluginConfiguration DefaultConfiguration
+            public void LoadDefaults()
             {
-                get
-                {
-                    return new SampleConfiguration()
-                    {
-                        Enabled = true,
-                        SendInterval = 60,
-                        SendMsg = "Hello!"
-                    };
-                }
+	        Enabled = true,
+                SendInterval = 60,
+                SendMsg = "Hello!"
             }
         }
     }
@@ -81,7 +76,7 @@ Sample.cs
 
     namespace Sample
     {
-        public class Sample : RocketPlugin
+        public class Sample : RocketPlugin<SampleConfiguration>
         {
             private DateTime lastCalled = DateTime.Now;
 
@@ -96,7 +91,7 @@ Sample.cs
 
             public static void SendChat()
             {
-                RocketChat.Say("Hello!");
+                UnturnedChat.Say("Hello!");
             }
 
             public void FixedUpdate()
@@ -121,9 +116,9 @@ CommandHello.cs
     {
         public class CommandHello : IRocketCommand
         {
-            public bool RunFromConsole
+            public AllowedCaller AllowedCaller
             {
-                get { return false; }
+                get { return AllowedCaller.Player; }
             }
 
             public string Name
@@ -146,7 +141,7 @@ CommandHello.cs
                 get { return new List<string>();}
             }
 
-            public void Execute(RocketPlayer caller, string[] command)
+            public void Execute(IRocketPlayer caller, string[] command)
             {
                 Sample.SendChat();
             }
