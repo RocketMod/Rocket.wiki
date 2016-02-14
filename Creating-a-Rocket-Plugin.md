@@ -10,6 +10,7 @@ To start off with, let's make a simple command that sends "Hello!" to chat when 
 
     using System;
     using UnityEngine;
+    using Rocket.API;
     using Rocket.Unturned.Player;
     using Rocket.Unturned;
     using Rocket.Unturned.Commands;
