@@ -67,7 +67,7 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 
 **Members**: List of CSteamIDs aka. STEAMID64
 
-**ParentGroups**: List of groups from which the permissions will be taken
+**ParentGroup**: List of groups from which the permissions will be taken
 
 ###WhitelistedGroups 
 If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Id**s of those groups. 
