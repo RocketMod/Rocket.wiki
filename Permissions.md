@@ -13,32 +13,33 @@ This is how a permissionfile could look like:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<RocketPermissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">/2001/XMLSchema">
-  <DefaultGroupId>default</DefaultGroupId>
+<RocketPermissions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DefaultGroup>default</DefaultGroup>
   <Groups>
     <Group>
       <Id>default</Id>
       <DisplayName>Guest</DisplayName>
+      <Color>white</Color>
+      <Members />
       <Commands>
         <Command>p</Command>
-        <Command>reward</Command>
-        <Command>balance</Command>
-        <Command>pay</Command>
+        <Command>compass</Command>
+        <Command>rocket</Command>
       </Commands>
     </Group>
     <Group>
-      <Id>VIP</Id>
+      <Id>vip</Id>
       <DisplayName>VIP</DisplayName>
+      <Color>FF9900</Color>
       <Members>
         <Member>76561198016438091</Member>
       </Members>
       <Commands>
-        <Command>p</Command>
-        <Command>reward</Command>
-        <Command>balance</Command>
-        <Command>pay</Command>
+        <Command>effect</Command>
+        <Command Cooldown="120">heal</Command>
+        <Command Cooldown="30">v</Command>
       </Commands>
-      <ParentGroups />
+      <ParentGroup>default</ParentGroup>
     </Group>
   </Groups>
 </RocketPermissions>
