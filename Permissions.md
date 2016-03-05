@@ -48,7 +48,7 @@ This is how a permissionfile could look like:
 ## Detailed explanations
 
 ###DefaultGroupId
-The Id of the group that guests are in
+The Id of the group that guests are in.
 
 ###WebPermissionsUrl
 **WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
@@ -69,29 +69,3 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 **Members**: List of CSteamIDs aka. STEAMID64
 
 **ParentGroup**: List of groups from which the permissions will be taken
-
-###WhitelistedGroups 
-If you want to limit the access to your server to a specific group in the permissions you can setup this list to contain the **Id**s of those groups. 
-**Important: The vanilla whitelist has to be disabled for this to work!**
-
-Example: 
-```xml
-<WhitelistedGroups>
-<WhitelistedGroup>moderator</WhitelistedGroup>
-<WhitelistedGroup>vip</WhitelistedGroup>
-</WhitelistedGroups>
-```
-
-###ReservedSlotsGroups
-If you want to reserve slots to players in a specific group you can setup this list to contain the **Id**s of those groups.
-
-Example: 
-```xml
-<ReservedSlotsGroups>
-<ReservedSlotsGroup>moderator</ReservedSlotsGroup>
-<ReservedSlotsGroup>vip</ReservedSlotsGroup>
-</ReservedSlotsGroups>
-```
-
-###ReservedSlots
-The amount of slots to reserve to players from the groups specified in **ReservedSlotsGroups**
