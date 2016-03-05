@@ -66,7 +66,11 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 
 **Color**: A specified color in the chat (Formats: HTML color codes and Unity3D color names)
 
+**Color**: A specified color in the chat (Formats: HTML color codes and Unity3D color names)
+
 **Commands**: List of commands this group can execute
+
+  **Command Cooldown Attribute**: Cooldown in seconds between executing commands (maximal seconds: 4294967295)
 
 **Members**: List of CSteamIDs aka. STEAMID64
 
