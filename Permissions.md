@@ -68,7 +68,7 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 
 **Commands**: List of commands this group can execute
 
-**Command Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
+* **Command Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
 
 **Members**: List of CSteamIDs aka. STEAMID64
 
