@@ -64,6 +64,8 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 
 **Displayname**: The display name of this group shown in the chat (Not implemented yet)
 
+**Color**: A specified color in the chat (Formats: HTML color codes and Unity3D color names)
+
 **Commands**: List of commands this group can execute
 
 **Members**: List of CSteamIDs aka. STEAMID64
