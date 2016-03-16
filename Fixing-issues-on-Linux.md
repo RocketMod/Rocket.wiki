@@ -36,5 +36,5 @@ Start your commands with "sudo". This will give you administrator privileges on 
 
 ***
 
-That's all for now, if you could not find the solution here you can go to [issues](https://github.com/RocketMod/Rocket/issues).
+That's all for now, if you could not find the solution here you can go to [issues](https://github.com/RocketMod/Rocket/issues) and make sure you say that you're using Linux.
 
