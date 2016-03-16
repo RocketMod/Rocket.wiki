@@ -47,7 +47,7 @@ Execute the following command to "update" Unturned on the machine.
 
 It will start updating Unturned and it will try to get all the files. This might take some time.
 
-When it's done downloading Unturned, go to the folder that has been created inside "Scripts" and go to ~/Unturned/Unturned_Data/Managed and paste all the Rocket dll files inside.
+When it's done downloading Unturned, go to the folder that has been created inside "Scripts" and go to ~/Unturned/Unturned_Data/Managed and paste all the assemblies(.dll) files inside.
 ```
 Assembly-CSharp.dll, Rocket.API.dll, Rocket.Core.dll and Rocket.Unturned.dll
 
@@ -73,7 +73,7 @@ We still need to do a couple of steps, hang on!
 As you might have noticed during extracting the rocket files, you would have seen a RocketLauncher.exe file.
 Yes, this is an executable file and yes, your Unturned server needs it.
 
-You place this file in the directory "unturned" itself inside the Scripts folder.
+You place this file in your Unturned environment itself inside the Scripts folder.
 Without this your server will probably not run and will not work.
 
 ###Starting your server!
@@ -81,6 +81,7 @@ Now for the last step, what you want to do is run this command:
 
 > ./start [instance]
 
+start.sh should start XServer and Steam if they're not running but I had "XServer: FAILED TO START" and it still worked.
 Instance means the server folder, which is where your server will be located at. 
 (In my case RocketTutorial so that would make my command "./start RocketTutorial").
 
