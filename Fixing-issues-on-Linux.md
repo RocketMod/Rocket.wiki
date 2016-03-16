@@ -20,5 +20,21 @@ This is due to RocketLauncher.exe not being in the "unturned" folder.
 
 ***
 
+**No permission when launching ./start.sh or ./update.sh**
+
+You will need to give yourself permissions through the terminal
+
+> chmod +x update.sh
+
+> chmod +x start.sh
+
+***
+
+**Are you root?**
+
+Start your commands with "sudo". This will give you administrator privileges on Linux.
+
+***
+
 That's all for now, if you could not find the solution here you can go to [issues](https://github.com/RocketMod/Rocket/issues).
 
