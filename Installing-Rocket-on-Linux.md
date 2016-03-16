@@ -10,9 +10,28 @@ Amazing isn't it? Thats probably why you would want to switch to Linux as well!
 
 
 **It is REALLY important that you read the whole page down before doing the commands, you might miss some essential information if you do not read the whole page.**
+
+###Installing prerequisites
+We firstly need to download some libraries in order for Unity 3D to work.
+What we are going to do is:
+Open up the console (CTRL + ALT + T) and type:
+> apt-get install screen htop unzip
+
+> apt-get install libmono2.0-cil monoruntime
+
+> apt-get install Xorg xinit x11-common
+
+> apt-get install libglu1-mesa libxcursor1 libxrandr2
+
+> apt-get install libc6:i386 libgl1-mesa-glx:i386 libxcursor1:i386 libxrandr2:i386
+
+If you get an error saying "are you root?" type "sudo" before "apt-get" (sudo apt-get install screen htop unzip (for example))
+
+Else if you get an error that includes "Could not open" try "sudo apt-get update"
+
 ###Installing Unturned
 We are going to install Unturned through Rocket's files available for download [here](https://rocketmod.net/get-rocket) (Download the Linux one) and we are going to unzip it anywhere you like (I will unzip it into the folder RocketTutorial on my desktop and I will be using it in this tutorial).
-Now what we're going to do is through the terminal (CTRL + ALT + T).
+Now what we're going to do is through the terminal once again.
 We are going to type 
 > cd Desktop/RocketTutorial/Scripts
 
@@ -40,6 +59,7 @@ Yes, this is an executable file and yes, your Unturned server needs it.
 You place this file in the directory "unturned" itself inside the Scripts folder.
 Without this your server will probably not run and will not work.
 
+###Starting your server!
 Now for the last step, what you want to do is run this command:
 
 > ./start [instance]
@@ -50,4 +70,8 @@ Instance means the server folder, which is where your server will be located at.
 Now the only few things you will have to do is edit your configurations files to your likings and you shall be graduated on creating your very own Linux Unturned server!
 
 
-I will create a FAQ inside of the Linux folder on the menu!
+Check out the [[Fixing issues on Linux]] page if you have any other issues.
+
+Thanks for reading and I hope this works out!
+
+-Sadusko
