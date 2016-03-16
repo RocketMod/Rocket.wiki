@@ -8,6 +8,8 @@
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
+* Linux support
+  * [[Installing Rocket on Linux]]
 * Development Guides
   * Plugin Development
     * [[Getting Started]]
