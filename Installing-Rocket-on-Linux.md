@@ -32,6 +32,7 @@ Else if you get an error that includes "Could not open" try "sudo apt-get update
 Insert these commands in the terminal (CTRL + ALT + T)
 
 > sudo useradd -m -s /bin/bash -d /home/unturnedserver unturnedserver
+
 > sudo passwd servers
 
 Why? Because security.
