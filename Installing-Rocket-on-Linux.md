@@ -50,9 +50,10 @@ We are going to type
 
 > cd u
 
-Place the files there.
+Place the files there. (~Computer/home/unturnedserver/u)
 
 For the update.sh we have to give ourself permissions to use it.
+> cd scripts
 
 > chmod +x update.sh
 
