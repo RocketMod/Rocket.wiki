@@ -1,5 +1,4 @@
 ###Introduction
-I (Sadusko) have tested this out and it works like a charm, you do need some knowledge of Linux though.
 Linux is great for running servers but to install a server it might be a pain in the ass to do for people that do not have the knowledge, for that reason I created this tutorial.
 
 ###Windows vs Linux
@@ -89,5 +88,3 @@ Now the only few things you will have to do is edit your configurations files to
 
 
 Check out the [[Fixing issues on Linux]] page if you have any other issues.
-
-Thanks for reading and I hope this works out!
