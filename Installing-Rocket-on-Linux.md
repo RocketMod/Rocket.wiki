@@ -47,9 +47,26 @@ Execute the following command to "update" Unturned on the machine.
 
 It will start updating Unturned and it will try to get all the files. This might take some time.
 
-When it's done downloading Unturned, go to the folder that has been created inside "Scripts" and go to Unturned>Unturned_Data>Managed and paste all the Rocket dll files inside.
+When it's done downloading Unturned, go to the folder that has been created inside "Scripts" and go to ~/Unturned/Unturned_Data/Managed and paste all the Rocket dll files inside.
 ```
 Assembly-CSharp.dll, Rocket.API.dll, Rocket.Core.dll and Rocket.Unturned.dll
+
+Hierarchy should look a little bit like this:
+        ~/
+            unturned/
+                    ...
+                    RocketLauncher.exe
+                    Unturned_Data/
+                                ...
+                                 Managed/
+                                        ...
+                                        Assembly-CSharp.dll
+                                        Rocket.API.dll
+                                        Rocket.Core.dll
+                                        Rocket.Unturned.dll
+            steamcmd/
+
+
 ```
 
 We still need to do a couple of steps, hang on!
