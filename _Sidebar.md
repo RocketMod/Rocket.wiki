@@ -10,6 +10,7 @@
   * [[Permissions]]
 * Linux support
   * [[Installing Rocket on Linux]]
+  * [[Fixing issues on Linux]]
 * Development Guides
   * Plugin Development
     * [[Getting Started]]
