@@ -28,6 +28,14 @@ If you get an error saying "are you root?" type "sudo" before "apt-get" (sudo ap
 
 Else if you get an error that includes "Could not open" try "sudo apt-get update"
 
+###Creating new user without sudo/root access
+Insert these commands in the terminal (CTRL + ALT + T)
+
+> sudo useradd -m -s /bin/bash -d /home/unturnedserver unturnedserver
+> sudo passwd servers
+
+Why? Because security.
+
 ###Installing Unturned
 We are going to install Unturned through Rocket's files available for download [here](https://rocketmod.net/get-rocket) (Download the Linux one) and we are going to unzip it anywhere you like (I will unzip it into the folder RocketTutorial on my desktop and I will be using it in this tutorial).
 Now what we're going to do is through the terminal once again.
