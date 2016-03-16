@@ -91,5 +91,3 @@ Now the only few things you will have to do is edit your configurations files to
 Check out the [[Fixing issues on Linux]] page if you have any other issues.
 
 Thanks for reading and I hope this works out!
-
--Sadusko
