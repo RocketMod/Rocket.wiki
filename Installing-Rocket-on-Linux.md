@@ -33,21 +33,31 @@ Insert these commands in the terminal (CTRL + ALT + T)
 
 > sudo useradd -m -s /bin/bash -d /home/unturnedserver unturnedserver
 
-> sudo passwd servers
+> sudo passwd unturnedserver
 
+You will be prompted to enter a new UNIX password. Make it a strong password.
 Why? Because security.
 
 ###Installing Unturned
-We are going to install Unturned through Rocket's files available for download [here](https://rocketmod.net/get-rocket) (Download the Linux one) and we are going to unzip it anywhere you like (I will unzip it into the folder RocketTutorial on my desktop and I will be using it in this tutorial).
+We are going to install Unturned through Rocket's files available for download [here](https://rocketmod.net/get-rocket) (Download the Linux one) and we are going to unzip it anywhere you like (I will unzip it into a folder named U and I will be using it in this tutorial).
 Now what we're going to do is through the terminal once again.
 We are going to type 
-> cd Desktop/RocketTutorial/Scripts
+> cd
+
+> cd ..
+
+> sudo mkdir u
+
+> cd u
+
+Place the files there.
+
+For the update.sh we have to give ourself permissions to use it.
 
 > chmod +x update.sh
 
 > chmod +x start.sh
 
-For the update.sh we have to give ourself permissions to use it.
 **Important:** I recommend you to use an account that **has been used before** with SteamGuard or create an new account without SteamGuard on it as it **might** affect the installation.
 
 Execute the following command to "update" Unturned on the machine.
