@@ -1,13 +1,6 @@
 ###Introduction
 Linux is great for running servers but to install a server it might be a pain in the ass to do for people that do not have the knowledge, for that reason I created this tutorial.
 
-###Windows vs Linux
-I've started out on Windows probably like everybody else did and I started noticing that my servers eventually increased in lag. This was because of many events. Linux however did NOT show these effects and actually to this day I have an good server with 3 servers on it without lag.
-Amazing isn't it? Thats probably why you would want to switch to Linux as well!
-
-***
-
-
 **It is REALLY important that you read the whole page down before doing the commands, you might miss some essential information if you do not read the whole page.**
 
 ###Installing prerequisites
