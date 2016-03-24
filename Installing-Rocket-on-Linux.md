@@ -9,7 +9,7 @@ What we are going to do is:
 Open up the console (CTRL + ALT + T) and type:
 > apt-get install screen htop unzip
 
-> apt-get install libmono2.0-cil monoruntime
+> apt-get install libmono2.0-cil mono-runtime
 
 > apt-get install Xorg xinit x11-common
 
