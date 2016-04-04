@@ -16,15 +16,14 @@ If you figure how to install Rocket on another distro or UNIX/Mac then feel free
 #####Mono
 > apt-get install libmono2.0-cil mono-runtime
 
-#####Those libraries are required for Unity 3D to work, since I didn't figure how to host x64 servers the 32bit ones should be enought
-> apt-get install libglu1-mesa libxcursor1 libxrandr2 # Native 64 bit Unity 3D prerequisites
-
-> apt-get install libc6:i386 libgl1-mesa-glx:i386 libxcursor1:i386 libxrandr2:i386 # 32 bit prerequisites for Unity 3D
+#####Unity 3D libraries x86
+> apt-get install libc6:i386 libgl1-mesa-glx:i386 libxcursor1:i386 libxrandr2:i386
 
 #####Steps to install
 1. Install the prerequisites (Shown in the recipe above)
 
-2. Copy the scripts "start.sh" and "update.sh" in the root of the folder you want your Unturned 3 environment in
+2. Copy the scripts "start.sh" and "update.sh" in the root of the folder you want your Unturned 3 environment in.
+
     The scripts will by default create a new hierarchy that looks like this:
 
          ~/
