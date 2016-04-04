@@ -8,9 +8,9 @@ This is due to RocketLauncher.exe not being in the "unturned" folder.
 
 You will need to give yourself permissions through the terminal
 
-> chmod +x update.sh
+> chmod 755 update.sh
 
-> chmod +x start.sh
+> chmod 755 start.sh
 
 ***
 
