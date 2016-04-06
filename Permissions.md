@@ -47,17 +47,8 @@ This is how a permissionfile could look like:
 
 ## Detailed explanations
 
-###DefaultGroupId
+###DefaultGroup
 The Id of the group that guests are in.
-
-###WebPermissionsUrl
-**WebPermissions** is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers.
-The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
-
-The permission backend can also be provided by plugins, the plugin LIGHT for example provides a MySQL bachend: https://dev.rocketmod.net/?rplugin=light
-
-###WebPermissionsTimeout
-This defines the interval in seconds **WebPermissions** will retrieve new permissions from your web server.
 
 ###Groups
 **Id**: The internal name of this group
@@ -66,10 +57,10 @@ This defines the interval in seconds **WebPermissions** will retrieve new permis
 
 **Color**: A specified color in the chat (Formats: HTML color codes and Unity3D color names)
 
+**Members**: List of CSteamIDs aka. STEAMID64
+
 **Commands**: List of commands this group can execute
 
 * **Command Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
-
-**Members**: List of CSteamIDs aka. STEAMID64
 
 **ParentGroup**: List of groups from which the permissions will be taken
