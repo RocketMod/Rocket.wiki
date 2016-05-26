@@ -26,18 +26,12 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/home**- teleports you to your last bed placed
 
 ### Informative
-* **/p &lt;player&gt; [group]** - shows your permissions or sets a Rocket permission group of a specific player
-* **/permissions &lt;player&gt; [group]** - shows your permissions or sets a Rocket permission group of a specific player
-* **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins
+* **/p &lt;player&gt;** - shows your permissions (p)
+* **/p [add | remove] &lt;player&gt; &lt;group&gt;** - add / remove player to group (p.add, p.remove)
+* **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins (rocket.plugins, rocket.reload, rocket.reloadplugin, rocket.unloadplugin, rocket.loadplugin)
 * **/investigate** **&lt;"player name">** - tells you the player's Steam 64 id
 
-  Permissions:
-  * rocket.plugins
-  * rocket.reload
-  * rocket.reloadplugin
-  * rocket.unloadplugin
-  * rocket.loadplugin
-
-All Unturned commands are prefixed with a **/** instead of **@**. All rocket commands use a space as the parameter separator instead of a forward slash. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
+By default a permission required to execute command is its name (/kit would require **kit**). If you grand multi level permissions (like **kit.test**) the player is automatically granted the kit permission. If you grant wildcard permissions (like **kit.***) the player is automatically granted the kit, and all permissions starting with kit. .
+All Unturned commands are prefixed with a **/**. All rocket commands use a space as the parameter separator. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
 
 All commands are available to admins. All other groups will only have access to the commands listed in the Permissions.config.xml file.
