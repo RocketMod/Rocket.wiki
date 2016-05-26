@@ -14,7 +14,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/i** **&lt;item>** **[amount]** - gives you items
 * **/item** **&lt;item>** **[amount]** - gives you items
 * **/v** **&lt;vehicle>** - gives you a vehicle
-* **/tp &lt;player id / name>** - teleports you to a given player
+* **/tp &lt;player>** - teleports you to a given player
 * **/tphere** **&lt;player>** - teleports a given player to you
 * **/broadcast** **&lt;message>** - broadcasts a message to server
 * **/exit** - disconnects you from server
@@ -34,5 +34,6 @@ This is a list of all of the commands available in Rocket.  This does not includ
 ###Important
 By default a permission required to execute command is its name (/kit would require **kit**). If you grand multi level permissions (like **kit.test**) the player is automatically granted the kit permission. If you grant wildcard permissions (like **kit.&#42;**) the player is automatically granted the kit, and all permissions starting with kit. .
 All Unturned commands are prefixed with a **/**. All rocket commands use a space as the parameter separator. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
+Player, vehicle or item parameters can be either their name or ids.
 
 All commands are available to admins. All other groups will only have access to the commands listed in the Permissions.config.xml file.
