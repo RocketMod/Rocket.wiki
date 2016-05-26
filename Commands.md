@@ -34,7 +34,7 @@ This is a list of all of the commands available in Rocket.  This does not includ
 
 ### Hints
 * By default a permission required to execute command is its name (/kit would require **kit**). 
-* If you grand multi level permissions (like **kit.test**) the player is automatically granted the kit permission. 
+* If you grant multi level permissions (like **kit.test**) the player is automatically granted the kit permission. 
 * If you grant wildcard permissions (like **kit.&#42;**) the player is automatically granted the kit, and all permissions starting with kit. .
 *All Unturned commands are prefixed with a **/**. 
 * All rocket commands use a space as the parameter separator. Rocket command parameters with spaces in them, like a player name, or an item name, will need to be encased in quotes.
