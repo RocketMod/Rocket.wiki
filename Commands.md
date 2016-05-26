@@ -26,7 +26,8 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/home**- teleports you to your last bed placed
 
 ### Informative
-* **/p &lt;player&gt;** - shows your permissions (p)
+* **/p &lt;player&gt;** - shows your permissions, or the permissions of others (p)
+* **/p reload** - reloads the permissions (p.reload)
 * **/p [add | remove] &lt;player&gt; &lt;group&gt;** - add / remove player to group (p.add, p.remove)
 * **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins (rocket.plugins, rocket.reload, rocket.reloadplugin, rocket.unloadplugin, rocket.loadplugin)
 * **/investigate** **&lt;player>** - tells you the player's Steam 64 id
