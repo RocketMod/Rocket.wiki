@@ -9,7 +9,7 @@ Unturned\<Instance>\Rocket\Permissions.config.xml
 
 This file contains basic options to customize the permission features, groups with permissions and assignments and a whitelist for groups.
 
-This is how a permissionfile could look like:
+This is how a permission file could look like:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -61,6 +61,6 @@ The Id of the group that guests are in.
 
 **Commands**: List of commands this group can execute
 
-* **Command Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
+* **Permission Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
 
 **ParentGroup**: List of groups from which the permissions will be taken
