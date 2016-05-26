@@ -6,16 +6,16 @@ This is a list of all of the commands available in Rocket.  This does not includ
 
 ### Admin
 * **/exec** **&lt;command>** - executes command from console
-* **/admin** **&lt;player name>** - adds the specified player to admin list
-* **/unadmin** **&lt;player name>** - removes the specified player from admin list
+* **/admin** **&lt;player>** - adds the specified player to admin list
+* **/unadmin** **&lt;player>** - removes the specified player from admin list
 * **/god** - turns on and off god mode
 * **/vanish** - turns on and off invisibility to other players
-* **/heal [player id / name]** - heals a given player / leave blank for self-heal
-* **/i** **&lt;item id / name>** **[amount]** - gives you items
-* **/item** **&lt;item id / name>** **[amount]** - gives you items
-* **/v** **&lt;vehicle id / name>** - gives you a vehicle
+* **/heal [player]** - heals a given player / leave blank for self-heal
+* **/i** **&lt;item>** **[amount]** - gives you items
+* **/item** **&lt;item>** **[amount]** - gives you items
+* **/v** **&lt;vehicle>** - gives you a vehicle
 * **/tp &lt;player id / name>** - teleports you to a given player
-* **/tphere** **&lt;player id / name>** - teleports a given player to you
+* **/tphere** **&lt;player>** - teleports a given player to you
 * **/broadcast** **&lt;message>** - broadcasts a message to server
 * **/exit** - disconnects you from server
 * **/help** - shows help information
