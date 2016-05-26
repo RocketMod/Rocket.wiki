@@ -59,7 +59,7 @@ The Id of the group that guests are in.
 
 **Members**: List of CSteamIDs aka. STEAMID64
 
-**Commands**: List of commands this group can execute
+**Permissions**: List of permissions this group can execute
 
 * **Permission Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
 
