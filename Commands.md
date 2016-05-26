@@ -5,9 +5,9 @@
 This is a list of all of the commands available in Rocket.  This does not include any commands added by plugins.
 
 ### Admin
-* **/exec** **&lt;"command">** - executes command from console
-* **/admin** **&lt;"player name">** - adds the specified player to admin list
-* **/unadmin** **&lt;"player name">** - removes the specified player from admin list
+* **/exec** **&lt;command>** - executes command from console
+* **/admin** **&lt;player name>** - adds the specified player to admin list
+* **/unadmin** **&lt;player name>** - removes the specified player from admin list
 * **/god** - turns on and off god mode
 * **/vanish** - turns on and off invisibility to other players
 * **/heal [player id / "name"]** - heals a given player / leave blank for self-heal
