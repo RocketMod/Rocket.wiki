@@ -21,11 +21,11 @@ This is how a permissionfile could look like:
       <DisplayName>Guest</DisplayName>
       <Color>white</Color>
       <Members />
-      <Commands>
-        <Command>p</Command>
-        <Command>compass</Command>
-        <Command>rocket</Command>
-      </Commands>
+      <Permissions>
+        <Permission Cooldown="0">p</Permission>
+        <Permission Cooldown="0">compass</Permission>
+        <Permission Cooldown="0">rocket</Permission>
+      </Permissions>
     </Group>
     <Group>
       <Id>vip</Id>
@@ -34,12 +34,12 @@ This is how a permissionfile could look like:
       <Members>
         <Member>76561198016438091</Member>
       </Members>
-      <Commands>
-        <Command>effect</Command>
-        <Command Cooldown="120">heal</Command>
-        <Command Cooldown="30">v</Command>
-      </Commands>
       <ParentGroup>default</ParentGroup>
+      <Permissions>
+        <Permission Cooldown="0">effect</Permission>
+        <Permission Cooldown="120">heal</Permission>
+        <Permission Cooldown="30">v</Permission>
+      </Permissions>
     </Group>
   </Groups>
 </RocketPermissions>
