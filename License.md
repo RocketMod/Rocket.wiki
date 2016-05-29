@@ -20,12 +20,13 @@ You are free to share it as long as you give appropiate credit and
 don't distribute modified versions.
 See http://creativecommons.org/licenses/by-nd/3.0/ for the human-readable summary
 and http://creativecommons.org/licenses/by-nd/3.0/legalcode for the full license.
+Copyright (C) 2016 Sven Mawby <fr34kyn01535@bam.yt>
 
 --------------------------------------------------------------------------------------
 
 Rocket.Unturned, the API used in plugins is licensed under GPLv2.
 All plugins are automatically sub licensed under the same license.
-Copyright (C) 2015  Rocket Foundation
+Copyright (C) 2016 Sven Mawby <fr34kyn01535@bam.yt>
 
 --------------------------------------------------------------------------------------
 
