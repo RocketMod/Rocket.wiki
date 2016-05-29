@@ -22,4 +22,4 @@
   * Rocket Development
     * [[Debugging Rocket]]
 * [[Contributors]]
-* [[License]]
+* [License](https://github.com/RocketMod/Rocket/blob/master/LICENSE)
