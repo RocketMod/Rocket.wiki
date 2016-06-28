@@ -35,6 +35,7 @@ You will need the following files from the [latest Rocket release](https://rocke
 * Assembly-CSharp.dll
 * UnityEngine.dll
 * Rocket.API.dll 
+* Rocket.Core.dll 
 * Rocket.Unturned.dll 
 
 <a href="http://tinypic.com?ref=6zvabm" target="_blank"><img src="http://i57.tinypic.com/6zvabm.png" border="0" alt="Image and video hosting by TinyPic"></a>
