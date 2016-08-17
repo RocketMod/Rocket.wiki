@@ -10,39 +10,3 @@ If you want do download the latest Rocket, head over to our website at https://r
 You can also browse the official plugin [repository](https://dev.rocketmod.net).
 
 If you want to contact us feel free to drop us an e-mail at info@rocketmod.net or join our XMPP muc at [xmpp://rocket@conference.bam.yt](xmpp://rocket@conference.bam.yt)
-
-
-                                            
-                                                   ,:
-                                                 ,' |
-                                                /   :
-                                             --'   /
-                                             \/ />/
-                                             / <//_\            
-                                          __/   /               
-                                          )'-. /
-                                          ./  :\
-                                           /.' '
-                                         '/'
-                                         +
-                                        '
-                                      `.
-                                  .-"-
-                                 (    |
-                              . .-'  '.
-                             ( (.   )8:
-                         .'    / (_  )
-                          _. :(.   )8P  `
-                      .  (  `-' (  `.   .
-                       .  :  (   .a8a)
-                      /_`( "a `a. )"'
-                  (  (/  .  ' )=='
-                 (   (    )  .8"   +
-                   (`'8a.( _(   (
-                ..-. `8P    ) `  )  +
-              -'   (      -ab:  )
-            '    _  `    (8P"Ya
-          _(    (    )b  -`.  ) +
-         ( 8)  ( _.aP" _a   \( \   *
-       +  )/    (8P   (88    )  )
-          (      "     `"       `
