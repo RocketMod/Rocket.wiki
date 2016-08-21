@@ -1,4 +1,4 @@
-This script can be used to create a Unturned 3 environment on various linux distros.
+This script can be used to create an Unturned 3 environment on various Linux distros.
 Before you launch your server there are a few dependencies that have to be installed.
 
 Right now there is only a recipe available tested on Ubuntu 12.04 LTS / Ubuntu 14.04 LTS.
