@@ -30,8 +30,8 @@ URI to the WebConfigurations XML, if set Rocket will initially retreive it from 
 ###WebPermissions
 WebPermissions is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers. The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
 
-URI to the WebPermissions XML, if set Rocket will retreive it from there.;
-Interval that Rocket will wait before it will update the WebPermissions XML.
+URI to the WebPermissions XML, if set Rocket will retrieve it from there.;
+The interval that Rocket will wait before it will update the WebPermissions XML.
 ###LanguageCode
 Translations to use for all plugins and Rocket.
 ###MaxFrames
