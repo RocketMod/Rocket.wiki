@@ -1,12 +1,12 @@
-> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
 
 ***
 
-Well you created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
+Well, you've created a command, but now you want your plugin to do or check for something every game update.  This allows you to have your code run on a timer.  Here is the basic setup below.
 
     using System;
     using Rocket.API;
-    using Rocket.Unturned.Plugins;
+    using Rocket.Core.Plugins;
     using Rocket.Unturned;
 
     namespace Sample
@@ -25,7 +25,7 @@ Well you created a command, but now you want your plugin to do or check for some
             }
         }
     }
-I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each are useful.
+I have left the class name the same as the namespace as this will be the main start of the plugin.  The class extends RocketPlugin<RocketConfiguration>.  You will also notice I included a property to hold a date.  The main things to notice are the methods.  None of these methods are required, but each is useful.
 * Load() is run after start by Rocket but still at initial load of the plugin
 * FixedUpdate() is called every game update
 
@@ -53,7 +53,7 @@ For simplicity all it is going to do is check if the last time the property last
     {
         UnturnedChat.Say("Hello!");
     }
-All this does is what our command did, but now on a timer.  The method has been set static, so that you can now call the function from your command.  So the total plugin code would look like this.  All methods that did nothing have been removed.
+All this does is what our command did, but now on a timer.  The method has been set static so that you can now call the function from your command.  So the total plugin code would look like this.  All methods that did nothing have been removed.
 
 sample.cs
 
@@ -135,6 +135,6 @@ commandHello.cs
         }
     }
 
-Now you have a plugin that will spam the global chat every minute with Hello! and also allow you to use the command /hello.  In the next part I will introduce a configuration so you can add a configuration file to your plugin for admins to configure to their needs.
+Now you have a plugin that will spam the global chat every minute with Hello! and also allow you to use the command /hello.  In the next part, I will introduce a configuration so you can add a configuration file to your plugin for admins to configure to their needs.
 
 [Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Forward to Part 3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
