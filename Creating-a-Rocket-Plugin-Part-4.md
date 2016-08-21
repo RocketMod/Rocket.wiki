@@ -1,4 +1,4 @@
-> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
 
 ***
 
@@ -64,6 +64,6 @@ sample.cs
     }
 
 Since the changes of 4.6.0.0; RocketChat became UnturnedChat
--Sadusko
+- Sadusko
 
 [Back to Part 1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)  [Back to Part 2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)  [Back to Part 3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
