@@ -1,4 +1,4 @@
-> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
+> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in in GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of my plugins on https://github.com/BAMdevelopment**
 
 ***
 
@@ -23,7 +23,7 @@ Now add some properties.  Admins might like to be able to turn your plugin off a
     public ushort SendInterval;
     public string SendMsg;
 
-Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on first run after install.
+Now you need to set the default configuration so that if someone wants to use the default, no changes are necessary.  This default will also be saved to the config file when it is made on the first run after install.
 
     using Rocket.API;
 
@@ -44,7 +44,7 @@ Now you need to set the default configuration so that if someone wants to use th
         }
     }
 
-Now edit the the main code to point to your config class instead the default config and run off the settings there.  As an example, your total plugin will now look like this.
+Now edit the main code to point to your config class instead the default config and run off the settings there.  As an example, your total plugin will now look like this.
 
 SampleConfiguration.cs
 
@@ -151,7 +151,7 @@ CommandHello.cs
 You will notice a few differences.
 
 1. It is now derived from `RocketPlugin<SampleConfiguration>` instead of `RocketPlugin<RocketConfiguration>`.
-2. Set the properties of the main plugin on load of the plugin instead of on the line of the property being initialized.
+2. Set the properties of the main plugin on the load of the plugin instead of on the line of the property being initialized.
 3. Added into the check on the FixedUpdate to check the config on whether the plugin config Enabled is true
 4. The message sent to chat and how often it is sent is now dependent on the config.
 
