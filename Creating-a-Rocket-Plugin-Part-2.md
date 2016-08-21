@@ -7,7 +7,7 @@ Well, you've created a command, but now you want your plugin to do or check for 
     using System;
     using Rocket.API;
     using Rocket.Core.Plugins;
-    using Rocket.Unturned;
+    using Rocket.Unturned.Chat;
 
     namespace Sample
     {
@@ -59,8 +59,8 @@ sample.cs
 
     using System;
     using Rocket.API;
-    using Rocket.Unturned.Plugins;
-    using Rocket.Unturned;
+    using Rocket.Core.Plugins;
+    using Rocket.Unturned.Chat;
 
     namespace Sample
     {
