@@ -11,9 +11,10 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * [Kirollos](https://github.com/Kirollos)
 * [cartman-2000](https://github.com/cartman-2000)
 
-**Documentation**
+**Documentation and Wiki**
 * [mullen1200](https://github.com/mullen1200)
 * [Sadusko](https://github.com/Sadusko)
+* [Kr4ken-9](https://github.com/Kr4ken-9)
 
 **Tester**
 * Gray
