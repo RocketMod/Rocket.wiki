@@ -80,23 +80,30 @@ Sample.cs
         {
             private DateTime lastCalled = DateTime.Now;
 
+            public static Sample Instance;
+
             private void checkChat()
             {
-                if ((DateTime.Now - this.lastCalled).TotalSeconds > 60)
+                if ((DateTime.Now - this.lastCalled).TotalSeconds > Instance.Configuration.Instance.SendInterval)
                 {
                     SendChat();
                     this.lastCalled = DateTime.Now;
                 }
             }
 
+            Protected override void Load()
+            {
+                Instance = this;
+            }
+
             public static void SendChat()
             {
-                UnturnedChat.Say("Hello!");
+                UnturnedChat.Say(Instance.Configuration.Instance.SendMsg);
             }
 
             public void FixedUpdate()
             {
-                if (this.Loaded)
+                if (Instance.Configuration.Instance.Enabled)
                 this.checkChat();
             }
         }
