@@ -19,6 +19,8 @@ This is how a permission file could look like:
     <Group>
       <Id>default</Id>
       <DisplayName>Guest</DisplayName>
+      <Prefix />
+      <Suffix />
       <Color>white</Color>
       <Members />
       <Permissions>
@@ -30,6 +32,8 @@ This is how a permission file could look like:
     <Group>
       <Id>vip</Id>
       <DisplayName>VIP</DisplayName>
+      <Prefix />
+      <Suffix />
       <Color>FF9900</Color>
       <Members>
         <Member>76561198016438091</Member>
@@ -64,3 +68,7 @@ The Id of the group that guests are in.
 * **Permission Cooldown**: Cooldown in seconds between executing a specified command (Must be positive!)
 
 **ParentGroup**: List of groups from which the permissions will be taken
+
+**Prefix**: Text in front of a Player's name
+
+**Suffix**: Text after a Player's name
