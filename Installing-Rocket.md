@@ -4,21 +4,14 @@
 ##Preparation
 It is recommended that you start with a fresh install of Unturned 3 running the newest version of Rocket.
 We strongly recommend that you use SteamCMD instead of a Steam client to install and update Unturned 3 on your servers to reduce the load.
-**Note: Installing Rocket on your Steam client will make the game unplayable.**
 You can read more about SteamCMD in their [official Wiki](https://developer.valvesoftware.com/wiki/SteamCMD). An example on how to download & update would look like this:
 ```
 steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update 304930 +exit
 ```
 > Note: To download the "Unturned" game server you must log in with a Steam account. 
 
-Once you have installed Unturned 3 backup the files
-```
-Unturned\Unturned_Data\Managed\Assembly-CSharp.dll
-Unturned\Unturned_Data\Managed\UnityEngine.dll
-```
-
 ##Download & Install
-Download the latest Rocket from [here](https://rocketmod.net/get-rocket) and unzip it into the folder `Unturned_Data\Managed\`.   
+Download the latest Rocket from [here](https://rocketmod.net/get-rocket) and unzip it into the Unturned folder.
 Start the Unturned 3 server because Rocket will create files and directories that you'll need.
 
 ##Installation of additional Plugins
