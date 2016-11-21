@@ -32,8 +32,8 @@ This is how a permission file could look like:
     <Group>
       <Id>vip</Id>
       <DisplayName>VIP</DisplayName>
-      <Prefix />
-      <Suffix />
+      <Prefix>[VIP]</Prefix>
+      <Suffix>[VIP]</Suffix>
       <Color>FF9900</Color>
       <Members>
         <Member>76561198016438091</Member>
