@@ -21,45 +21,21 @@ To start off with, let's make a simple command that sends "Hello!" to chat when 
     {
         public class CommandHello : IRocketCommand
         {
-            public AllowedCaller AllowedCaller
-            {
-                get { return AllowedCaller.Both; }
-            }
+            public AllowedCaller AllowedCaller => AllowedCaller.Both;
 
-            public string Name
-            {
-                get { return "hello"; }
-            }
+            public string Name => "hello";
 
-            public string Help
-            {
-                get { return "A sample command";}
-            }
+            public string Help => "A sample command";
             
-            public string Syntax
-            {
-                get { return "<player>";}
-            }
+            public string Syntax => "<player>";
 
-            public List<string> Aliases
-            {
-                get { return new List<string>();}
-            }
+            public List<string> Aliases => new List<string>();
+
+            public List<string> Permissions => new List<string>() { "myplugin.permission" };
 
             public void Execute(IRocketPlayer caller, string[] command)
             {
                 UnturnedChat.Say("Hello!");
-            }
-            
-            public List<string> Permissions
-            {
-               get
-               { 
-                  return new List<string>
-                  {
-                      "myplugin.permission"
-                  }
-               }
             }
         }
     }
@@ -68,32 +44,19 @@ I have changed the name of the class to be CommandHello.  This will make it easi
     public class CommandHello : IRocketCommand
 This will make your class implement the interface IRocketCommand.  This is important as this is how it gets recognized as a command.
 
-    public AllowedCaller AllowedCaller
-    {
-        get { return AllowedCaller.Both; }
-    }
+public AllowedCaller AllowedCaller => AllowedCaller.Both;
 
-    public string Name
-    {
-        get { return "hello"; }
-    }
+public string Name => "hello";
 
-    public string Help
-    {
-        get { return "A sample command";}
-    }
+public string Help => "A sample command";
+            
+public string Syntax => "<player>";
 
-    public string Syntax
-    {
-        get { return "<player>";}
-    }
+public List<string> Aliases => new List<string>();
 
-    public List<string> Aliases
-    {
-        get { return new List<string>();}
-    }
+public List<string> Permissions => new List<string>() { "myplugin.permission" };
 
-Name is what you will use to call your command.  In this case, /hello. Help is shown if the game is asked to show the command help.
+Name is what you will use to call your command.  In this case, /hello. Help is shown if the game is asked to show the command help. (Added lambda because it compiles into the unsexy get properties anyway)
 
 Now for the execute method.
 
