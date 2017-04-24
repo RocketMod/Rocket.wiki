@@ -113,6 +113,8 @@ commandHello.cs
 
             public List<string> Aliases => new List<string>();
 
+            public List<string> Permissions => new List<string>() { "myplugin.permission" };
+
             public void Execute(IRocketPlayer caller, string[] command)
             {
                 Sample.SendChat();
