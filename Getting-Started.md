@@ -2,7 +2,7 @@
 
 ***
 
-This page will teach you all you need to know to get started with plugin development for Rocket.
+This page will teach you all you need to know to get started with plugin development for Rocket in Unturned.
 First off we need to start with some basic requirements.
 
 ### Development Requirements
