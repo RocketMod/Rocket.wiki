@@ -1,4 +1,4 @@
-| [Home](https://rocketmod.net/) | [Chat](https://rocketmod.net/chat) | [Get Rocket](https://rocketmod.net/get-rocket) | [Plugins](https://dev.rocketmod.net/) | [Wiki](https://github.com/RocketMod/Rocket/wiki/) |
+| [Home](https://rocketmod.net/) | [Chat](https://rocketmod.net/chat) | [Discord](http://discord.rocketmod.net/) | [Get Rocket](https://rocketmod.net/get-rocket) | [Plugins](https://dev.rocketmod.net/) | [Wiki](https://github.com/RocketMod/Rocket/wiki/) |
 | ------------- |:-------------:|:-------------:| -----:| -----:|
 
 Welcome to the Rocket wiki!
@@ -9,4 +9,4 @@ This wiki contains useful information about how to **setup** a Rocket server, bu
 If you want do download the latest Rocket, head over to our website at https://rocketmod.net/get-rocket. 
 You can also browse the official plugin [repository](https://dev.rocketmod.net).
 
-If you want to contact us feel free to drop us an e-mail at info@rocketmod.net or join our XMPP MUC at [xmpp://rocket@conference.bam.yt](xmpp://rocket@conference.bam.yt)
+If you want to contact us feel free to drop us an e-mail at info@rocketmod.net, join our XMPP MUC at [xmpp://rocket@conference.bam.yt](xmpp://rocket@conference.bam.yt), or join us on [Discord](http://discord.rocketmod.net/)
