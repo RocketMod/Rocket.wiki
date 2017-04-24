@@ -44,17 +44,17 @@ I have changed the name of the class to be CommandHello.  This will make it easi
     public class CommandHello : IRocketCommand
 This will make your class implement the interface IRocketCommand.  This is important as this is how it gets recognized as a command.
 
-public AllowedCaller AllowedCaller => AllowedCaller.Both;
+    public AllowedCaller AllowedCaller => AllowedCaller.Both;
 
-public string Name => "hello";
+    public string Name => "hello";
 
-public string Help => "A sample command";
+    public string Help => "A sample command";
             
-public string Syntax => "<player>";
+    public string Syntax => "<player>";
 
-public List<string> Aliases => new List<string>();
+    public List<string> Aliases => new List<string>();
 
-public List<string> Permissions => new List<string>() { "myplugin.permission" };
+    public List<string> Permissions => new List<string>() { "myplugin.permission" };
 
 Name is what you will use to call your command.  In this case, /hello. Help is shown if the game is asked to show the command help. (Added lambda because it compiles into the unsexy get properties anyway)
 
