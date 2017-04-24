@@ -123,30 +123,17 @@ CommandHello.cs
     {
         public class CommandHello : IRocketCommand
         {
-            public AllowedCaller AllowedCaller
-            {
-                get { return AllowedCaller.Player; }
-            }
+            public AllowedCaller AllowedCaller => AllowedCaller.Player;
 
-            public string Name
-            {
-                get { return "hello"; }
-            }
+            public string Name => "hello";
 
-            public string Help
-            {
-                get { return "A sample command";}
-            }
+            public string Help => "A sample command";
 
-            public string Syntax
-            {
-                get { return "<player>";}
-            }
+            public string Syntax => "<player>";
 
-            public List<string> Aliases
-            {
-                get { return new List<string>();}
-            }
+            public List<string> Aliases => new List<string>();
+
+            public List<string> Permissions => new List<string>() { "myplugin.permissions" };
 
             public void Execute(IRocketPlayer caller, string[] command)
             {
