@@ -7,20 +7,21 @@
 This is a list of all of the commands available in Rocket.  This does not include any commands added by plugins.
 
 ### Admin
-* **/exec** **&lt;command>** - executes command from console
 * **/admin** **&lt;player>** - adds the specified player to admin list
-* **/unadmin** **&lt;player>** - removes the specified player from admin list
+* **/broadcast** **&lt;message>** - broadcasts a message to server
+* **/exec** **&lt;command>** - executes command from console
+* **/exit** - disconnects you from server
 * **/god** - turns on and off god mode
-* **/vanish** - turns on and off invisibility to other players
 * **/heal [player]** - heals a given player / leave blank for self-heal
+* **/help** - shows help information
 * **/i** **&lt;item>** **[amount]** - gives you items
 * **/item** **&lt;item>** **[amount]** - gives you items
-* **/v** **&lt;vehicle>** - gives you a vehicle
+* **/more** **<amount>** - gives more items
 * **/tp &lt;player>** - teleports you to a given player
 * **/tphere** **&lt;player>** - teleports a given player to you
-* **/broadcast** **&lt;message>** - broadcasts a message to server
-* **/exit** - disconnects you from server
-* **/help** - shows help information
+* **/unadmin** **&lt;player>** - removes the specified player from admin list
+* **/vanish** - turns on and off invisibility to other players
+* **/v** **&lt;vehicle>** - gives you a vehicle
 
 ### Features
 * **/compass** - tells you what direction you are facing
@@ -28,11 +29,11 @@ This is a list of all of the commands available in Rocket.  This does not includ
 * **/home**- teleports you to your last bed placed
 
 ### Informative
+* **/investigate** **&lt;player>** - tells you the player's Steam 64 id
 * **/p &lt;player&gt;** - shows your permissions, or the permissions of others (p)
 * **/p reload** - reloads the permissions (p.reload)
 * **/p [add | remove] &lt;player&gt; &lt;group&gt;** - add / remove player to group (p.add, p.remove)
 * **/rocket &lt;plugins | reload&gt; | &lt;reload | unload | load&gt; &lt;plugin&gt;** - Reloading Rocket or individual plugins (rocket.plugins, rocket.reload, rocket.reloadplugin, rocket.unloadplugin, rocket.loadplugin)
-* **/investigate** **&lt;player>** - tells you the player's Steam 64 id
 
 ### Hints
 * By default a permission required to execute command is its name (/kit would require **kit**). 
