@@ -5,3 +5,4 @@ Todo:
 - Explain CommandContext
 - Explain new Event system
 - Explain Sandbox Checker
+- Explain Scripts
