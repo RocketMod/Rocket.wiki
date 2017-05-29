@@ -16,8 +16,7 @@ Todo:
 | IRocketCommand.Execute(IRocketPlayer, string[]) | IRocketCommand.Execute(ICommandContext) |
 | R.Translation                                   | R.Translations                          |
 | Logger.Debug / Logger.Info ...                  | R.Logger.Log                            |
-| R.Commands                                      | R.Commands.Commands                     |
-| Any Event (OnXXXX)                              | See new Event API                       |
+| Any event (OnXXXX) (e.g. OnPlayerConnected)     | See new Event API                       |
 | IRocketPermissionsProvider                      | IRocketPermissionDataProvider           |
 
 # Permission changes
