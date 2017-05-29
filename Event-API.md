@@ -45,7 +45,7 @@ listener.Register(this);
 EventHandlers can have priorities by using `[EventHandler(Priority = EventPriority.X)]`
 The method with `LOWEST` will be executed first, and `MONITOR` will be executed last. `MONITOR` should be only be used by listener which do not do any changes.
 If any event listener decides to cancel the event before your event listener is called, your listener will not be called.
-You can use `[EventHandler(IgnoreCancelled = true)]` to receive cancelled events. This also allows you to un-cancel events.
+You can use `[EventHandler(IgnoreCancelled = true)]` to receive cancelled events. This also allows you to un-cancel events by setting `Event.IsCancelled` to false.
 
 ## Creating custom events (e.g. for other plugins)
 Create a new class which extends `Rocket.API.Event.Event`. If you want to have it cancellable, add `ICancellableEvent` to it. You can trigger your event like this:
