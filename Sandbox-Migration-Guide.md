@@ -5,12 +5,18 @@ Todo:
 - Explain Sandbox Checker
 - Explain Scripts
 
+When migrating to thew new RocketMod 5, you should first reference the new assemblies. Do not forget to add a reference to `Rocket.Plugins.Native.dll` (there should be also references to `Rocket.API.dll`, `Rocket.Core.dll` and `Rocket.Unturned.dll`.
+ 
+After that, change the `<MyPlugin> : RocketPlugin<X>` part of your main plugin file to  `<MyPlugin> : NativeRocketPlugin<X>`.
+
+Now update your API usage, below you can see what has changed.
+
 # Common API Changes
 
 | **Old API**                                     | **New API**                             |
 |-------------------------------------------------|-----------------------------------------|
 | UnturnedChat.Say                                | R.Implementation.Chat.Say               |
-| IRocketPlugin                                   | NativeRocketPlugin                      |
+| RocketPlugin<>                                  | NativeRocketPlugin<>                    |
 | IRocketCommand.Execute(IRocketPlayer, string[]) | IRocketCommand.Execute(ICommandContext) |
 | R.Translation                                   | R.Translations                          |
 | Logger.Debug / Logger.Info ...                  | R.Logger.Log                            |
