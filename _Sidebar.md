@@ -2,7 +2,11 @@
 
 * [[Home]]
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
-* Administrative Guides
+* Sandbox
+  * [[Sandbox Migration Guide]]
+  * [[Event API]]
+  * [[Providers]]
+ * Administrative Guides
   * [[Installing Rocket]]
   * [[Fixing Issues]]
   * [[Rocket Settings]]
@@ -13,7 +17,6 @@
   * [[Fixing issues on Linux]]
 * Development Guides
   * Plugin Development
-    * [[Sandbox Migration Guide]]
     * [[Getting Started]]
     * Creating your first Plugin
       * [Part1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
