@@ -16,7 +16,7 @@ public interface IMyCustomProvider : IRocketProviderBase
 }
 ```
 
-After that, call `R.Providers.LoadFromAssembly(typeof(MyPlugin).Assembly)` to register them.
+After that, call `R.Providers.LoadFromAssembly(typeof(MyPlugin).Assembly)` to register it.
 
 ## Registering custom implementations
 TODO since this is not implemented / working yet anyway
