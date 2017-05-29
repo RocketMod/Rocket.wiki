@@ -64,7 +64,7 @@ public void MyEventListener : IListener
 ```
 
 ## Event priorities and cancellation
-EventHandlers can have priorities.
+EventHandlers can have priorities by using `[EventHandler(Priority = EventPriority.X)]`
 The method with `LOWEST` will be executed first, and `MONITOR` will be executed last. `MONITOR` should be only be used by listener which do not do any changes.
 If any event listener decides to cancel the event before your event listener is called, your listener will not be called.
 You can use `[EventHandler(IgnoreCancelled = true)]` to receive cancelled events. This also allows you to un-cancel events.
