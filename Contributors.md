@@ -10,6 +10,7 @@ Beside fr34kyn01535, the following people have contributed to Rocket so far:
 * [Zamirathe](https://github.com/Zamirathe)
 * [Kirollos](https://github.com/Kirollos)
 * [cartman-2000](https://github.com/cartman-2000)
+* [Trojaner](https://github.com/Trojaner25)
 
 **Documentation and Wiki**
 * [mullen1200](https://github.com/mullen1200)
