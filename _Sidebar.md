@@ -6,7 +6,8 @@
   * [[Sandbox Migration Guide]]
   * [[Event API]]
   * [[Providers]]
- * Administrative Guides
+  * [[Database API]]
+* Administrative Guides
   * [[Installing Rocket]]
   * [[Fixing Issues]]
   * [[Rocket Settings]]
