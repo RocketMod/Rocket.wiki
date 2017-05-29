@@ -5,7 +5,7 @@ Todo:
 - Explain Sandbox Checker
 - Explain Scripts
 
-When migrating to thew new RocketMod 5, you should first reference the new assemblies. Do not forget to add a reference to `Rocket.Plugins.Native.dll` (there should be also references to `Rocket.API.dll`, `Rocket.Core.dll` and `Rocket.Unturned.dll`.
+When migrating to the new RocketMod 5, you should first reference the new assemblies. Do not forget to add a reference to `Rocket.Plugins.Native.dll` (there should be also references to `Rocket.API.dll`, `Rocket.Core.dll` and `Rocket.Unturned.dll`.
  
 After that, change the `<MyPlugin> : RocketPlugin<X>` part of your main plugin file to  `<MyPlugin> : NativeRocketPlugin<X>`.
 
