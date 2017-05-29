@@ -28,7 +28,4 @@ Permission plugins will have to implement a provider extending IRocketPermission
 See [[Event API]]
 
 # Providers
-## Getting provider implementations
-## Registering custom providers 
-## Registering custom provider implementations
-## Provider proxies
+See [[Providers]]
