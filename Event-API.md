@@ -9,10 +9,10 @@ Add `[EventHandler]` attribute to your method so it can be registered as listene
 Do not forget to call `EventManager.RegisterEvents(IListener, IRocketPlugin)` on plugin load to register your events. 
 
 
-### Example event class
+### Example listener class
 
 ```
-public void MyEventListener : IListener
+public class MyEventListener : IListener
 {
     public void Register(IRocketPlugin plugin)
     {
