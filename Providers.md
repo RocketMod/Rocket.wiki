@@ -1,6 +1,11 @@
 ## Getting provider implementations
 To get a provider implementation, use `R.Providers.GetProvider<T>()` where T is the provider you want to get. If there are multiple implementations, a proxy provider will be returned (see below). If you want to deal with the different provider implementations yourself use `R.Providers.GetProviders<T>()`.
 
+```
+IRocketLoggingProvider logger = R.Providers.GetProvider<IRocketLoggingProvider>();
+logger.Log(LogLevel.INFO, "Hello world!");
+```
+
 ## Registering custom providers 
 You can register a custom provider type by making an interface which extends `IRocketProviderBase` and which has `RocketProvider` attribute.
 ```
@@ -13,7 +18,7 @@ public interface IMyCustomProvider : IRocketProviderBase
 
 After that, call `R.Providers.LoadFromAssembly(typeof(MyPlugin).Assembly)` to register them.
 
-## Registering custom provider implementations
+## Registering custom implementations
 TODO since this is not implemented / working yet anyway
 
 ## Provider proxies
