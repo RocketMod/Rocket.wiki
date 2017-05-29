@@ -1,7 +1,4 @@
 Todo:
-- Explain Providers
-- Explain Database ORM
-- Explain CommandContext
 - Explain Sandbox Checker
 - Explain Scripts
 
