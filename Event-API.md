@@ -36,6 +36,11 @@ public class MyEventListener : IListener
 }
 ```
 
+```
+MyEventListener listener = new MyEventListener();
+listener.Register(this);
+```
+
 ## Event priorities and cancellation
 EventHandlers can have priorities by using `[EventHandler(Priority = EventPriority.X)]`
 The method with `LOWEST` will be executed first, and `MONITOR` will be executed last. `MONITOR` should be only be used by listener which do not do any changes.
