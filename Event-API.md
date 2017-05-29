@@ -4,7 +4,7 @@ The default C# events used with old Rocket API were very limited. It was not pos
 To listen to events, you will have to create a class which implements `IListener`. 
 Add methods for your events, e.g. `OnPlayerConnected` (the name of the method is ignored).
 The method may only have one parameter, which is the event class it wants to listen to.
-Add [EventHandler] attribute to your method so it can be registered as listener method.
+Add `[EventHandler]` attribute to your method so it can be registered as listener method.
 
 Do not forget to call `EventManager.RegisterEvents(IListener, IRocketPlugin)` on plugin load to register your events. 
 
