@@ -20,7 +20,7 @@ Now update your API usage, below you can see what has changed.
 | IRocketCommand.Execute(IRocketPlayer, string[]) | IRocketCommand.Execute(ICommandContext) |
 | R.Translation                                   | R.Translations                          |
 | Logger.Debug / Logger.Info ...                  | R.Logger.Log                            |
-| Any event (OnXXXX) (e.g. OnPlayerConnected)     | See new Event API                       |
+| Any event (OnXXXX) (e.g. OnPlayerConnected)     | See new [[Event API]]                   |
 | IRocketPermissionsProvider                      | IRocketPermissionDataProvider           |
 
 # Permission changes
