@@ -2,6 +2,7 @@
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
 * [[Licensing]]
+
 ## Sandbox
   * [[Sandbox Migration Guide]]
   * [[Event API]]
@@ -19,11 +20,11 @@
 ## Development Guides
 ### Plugin Development
     * [[Getting Started]]
-    * Creating your first Plugin
-      * [Part1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
-      * [Part2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
-      * [Part3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
-      * [Part4](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
+#### Creating your first Plugin
+  * [Part1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
+  * [Part2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
+  * [Part3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
+  * [Part4](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
 ### Rocket Development
-    * [[Debugging Rocket]]
+  * [[Debugging Rocket]]
 
