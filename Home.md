@@ -1,7 +1,8 @@
 Welcome to the RocketMod wiki!
+
 RocketMod is an extensible Unity3D Server Mod.
-It consists of two major parts, the Rocket Core and special implementations of its API for Unity3D Games.
-The implementations act as a simple wrapper around the game's core functionality and loads custom commands, configurations, and gameobjects. With a built-in permission system and growing plugin ecosystem, RocketMod aims to become the middleware between Games and Modifications, following .NET Best Practices and Design Patterns. 
+It consists of two major parts - the Rocket Core - and special implementations of its API for Unity3D Games.
+The implementations act as a simple wrapper around the game's core functionality and loads custom commands, configurations, and gameobjects. With a built-in permission system and growing plugin ecosystem, RocketMod aims to become the middleware between Games and Plugins altering their gameplay, following .NET Best Practices. 
 
 [Unturned](http://smartlydressedgames.com/) is the first implementation of the RocketMod API and is maintained in a [seperate repository](https://github.com/RocketMod/Rocket.Unturned).
 
