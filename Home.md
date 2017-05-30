@@ -1,3 +1,39 @@
+									
+                                                   ,:
+                                                 ,' |
+                                                /   :
+                                             --'   /
+                                             \/ />/
+                                             / <//_\        
+                                          __/   /           
+                                          )'-. /
+                                          ./  :\
+                                           /.' '
+                                         '/'
+                                         +
+                                        '
+                                      `.
+                                  .-"-
+                                 (    |
+                              . .-'  '.
+                             ( (.   )8:
+                         .'    / (_  )
+                          _. :(.   )8P  `
+                      .  (  `-' (  `.   .
+                       .  :  (   .a8a)
+                      /_`( "a `a. )"'
+                  (  (/  .  ' )=='
+                 (   (    )  .8"   +
+                   (`'8a.( _(   (
+                ..-. `8P    ) `  )  +
+              -'   (      -ab:  )
+            '    _  `    (8P"Ya
+          _(    (    )b  -`.  ) +
+         ( 8)  ( _.aP" _a   \( \   *
+       +  )/    (8P   (88    )  )
+          (      "     `"       `
+
+
 Welcome to the Rocket wiki!
 Rocket is an extensible Unity3D Server Mod. It acts as a simple wrapper around the game's core functionality and loads custom commands, configurations, and gameobjects. With a built-in permission system and growing plugin ecosystem, it's the best way for server admins to customize their Unturned 3 server to their needs.
 
