@@ -7,7 +7,16 @@
 #### API
  * [[Event API]]
  * [[Database API]]
-#### [[Providers]]
+#### Basic Providers
+ * [[Logging Provider]]
+ * [[Remoting Provider]]
+ * [[Plugin Provider]]
+ * [[Command Provider]]
+##### [[Data Provider]]
+ * [[Permissions Data Provider]]
+ * [[Configuration Data Provider]]
+##### [[Implementation Provider]]
+ * [[Player Provider]]
 ## Administrative Guides
   * [[Rocket Settings]]
   * [[Commands]]
