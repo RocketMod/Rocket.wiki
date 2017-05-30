@@ -5,8 +5,8 @@
 ## Sandbox
   * [[Sandbox Migration Guide]]
 #### API
- * [[Event API]]
- * [[Database API]]
+ * [[Eventing]]
+ * [[Persistence]]
 #### Basic Providers
  * [[Logging Provider]]
  * [[Remoting Provider]]
