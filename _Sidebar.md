@@ -15,6 +15,7 @@
 ##### [[Data Provider]]
  * [[Permissions Data Provider]]
  * [[Configuration Data Provider]]
+ * [[Translation Data Provider]]
 ##### [[Implementation Provider]]
  * [[Player Provider]]
 ## Administrative Guides
