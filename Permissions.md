@@ -51,10 +51,10 @@ This is how a permission file could look like:
 
 ## Detailed explanations
 
-###DefaultGroup
+### DefaultGroup
 The Id of the group that guests are in.
 
-###Groups
+### Groups
 **Id**: The internal name of this group
 
 **Displayname**: The display name of this group shown in the chat (Not implemented yet)
