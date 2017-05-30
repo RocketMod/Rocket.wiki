@@ -1,9 +1,9 @@
-## RocketLauncher not found.
+### RocketLauncher not found.
 
 This is due to RocketLauncher.exe not being in the "unturned" folder.
 
 
-## No permission when launching ./start.sh or ./update.sh
+### No permission when launching ./start.sh or ./update.sh
 
 You will need to give yourself permissions through the terminal
 
