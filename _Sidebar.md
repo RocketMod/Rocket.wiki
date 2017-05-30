@@ -12,6 +12,7 @@
  * [[Remoting Provider]]
  * [[Plugin Provider]]
  * [[Command Provider]]
+ * [[GameObject Provider]]
 ##### [[Data Provider]]
  * [[Permissions Data Provider]]
  * [[Configuration Data Provider]]
