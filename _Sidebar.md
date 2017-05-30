@@ -2,21 +2,21 @@
 
 * [[Home]]
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
-#Sandbox
+## Sandbox
   * [[Sandbox Migration Guide]]
   * [[Event API]]
   * [[Providers]]
   * [[Database API]]
-#Administrative Guides
+## Administrative Guides
   * [[Installing Rocket]]
   * [[Fixing Issues]]
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
-#Linux support
+## Linux support
   * [Installing Rocket on Linux](https://github.com/RocketMod/Rocket.Unturned/blob/master/Rocket.Unturned/Scripts/Linux/README)
   * [[Fixing issues on Linux]]
-#Development Guides
+## Development Guides
   * Plugin Development
     * [[Getting Started]]
     * Creating your first Plugin
