@@ -7,7 +7,7 @@
 #### API
  * [[Eventing]]
  * [[Persistence]]
-#### Basic Providers
+#### [[Providers]]
  * [[Logging Provider]]
  * [[Remoting Provider]]
  * [[Plugin Provider]]
