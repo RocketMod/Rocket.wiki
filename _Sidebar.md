@@ -19,7 +19,7 @@
   * [[Fixing issues on Linux]]
 ## Development Guides
 ### Plugin Development
-    * [[Getting Started]]
+  * [[Getting Started]]
 #### Creating your first Plugin
   * [Part1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
   * [Part2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
