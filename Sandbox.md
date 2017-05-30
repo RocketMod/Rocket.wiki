@@ -2,7 +2,7 @@ Sandbox is the codename of our current rework. Going forward with RocketMod and 
 
 The theory:
 
-First of a game serves as provider of the RocketMod Implementation. The implementation provider forces the game to offer certain additional providers like the generic command provider or the player provider that wraps around specific implementation. 
+First of the supported Unity3d game serves as provider and therefor implementation of the RocketMod Implementation interface. The implementation provider forces the game to offer certain additional providers like the generic command provider or the player provider that wraps around specific implementation. 
 
 The next core feature is a public persistence API that offers generalized way of storing data. Data Providers are special as they force a certain format of data to be stored in the persistence API without being tied to a special storage mechanism. They simply *provide* the data for translations, configurations and permissions and add functionality around the data.
 
