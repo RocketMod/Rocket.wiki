@@ -11,7 +11,7 @@
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
-## Linux support
+#### Linux support
   * [Installing Rocket on Linux](https://github.com/RocketMod/Rocket.Unturned/blob/master/Rocket.Unturned/Scripts/Linux/README)
   * [[Fixing issues on Linux]]
 ## Development Guides
