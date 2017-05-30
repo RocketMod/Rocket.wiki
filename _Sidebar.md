@@ -16,7 +16,7 @@
   * [[Fixing Issues]]
 #### Linux specific
   * [Installing Rocket](https://github.com/RocketMod/Rocket.Unturned/blob/master/Rocket.Unturned/Scripts/Linux/README)
-  * [Fixing issues on Linux](https://github.com/RocketMod/Rocket/wiki/Fixing-issues-on-Linux)
+  * [Fixing Issues](https://github.com/RocketMod/Rocket/wiki/Fixing-issues-on-Linux)
 ## Development Guides
 ### Plugin Development
   * [[Getting Started]]
