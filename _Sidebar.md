@@ -4,9 +4,10 @@
 
 ## Sandbox
   * [[Sandbox Migration Guide]]
-  * [[Event API]]
-  * [[Providers]]
-  * [[Database API]]
+#### API
+ * [[Event API]]
+ * [[Database API]]
+#### [[Providers]]
 ## Administrative Guides
   * [[Rocket Settings]]
   * [[Commands]]
