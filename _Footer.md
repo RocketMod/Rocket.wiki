@@ -1,1 +1,1 @@
-Rocket is a project by [fr34kyn01535](http://freakynois.es) and [[Contributors]] | [License](https://github.com/RocketMod/Rocket/blob/master/LICENSE)
+Rocket is a project by [fr34kyn01535](http://freakynois.es) and [[Contributors]] | [License](https://github.com/RocketMod/Rocket/blob/master/Rocket.LICENSE)
