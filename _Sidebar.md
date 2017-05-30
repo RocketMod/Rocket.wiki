@@ -9,13 +9,14 @@
   * [[Database API]]
 ## Administrative Guides
   * [[Installing Rocket]]
-  * [[Fixing Issues]]
   * [[Rocket Settings]]
   * [[Commands]]
   * [[Permissions]]
-#### Linux support
+#### Windows specific
+  * [[Fixing Issues]]
+#### Linux specific
   * [Installing Rocket on Linux](https://github.com/RocketMod/Rocket.Unturned/blob/master/Rocket.Unturned/Scripts/Linux/README)
-  * [[Fixing issues on Linux]]
+  * [[Fixing issues]]
 ## Development Guides
 ### Plugin Development
   * [[Getting Started]]
