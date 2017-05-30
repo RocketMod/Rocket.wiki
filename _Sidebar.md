@@ -2,7 +2,7 @@
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
 
-## Sandbox
+## [[Sandbox]]
   * [[Sandbox Migration Guide]]
 #### API
  * [[Eventing]]
