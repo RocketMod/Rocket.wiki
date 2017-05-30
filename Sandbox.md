@@ -6,7 +6,7 @@ First off, the supported Unity3d game serves as provider and therefor implementa
 
 The next core feature is a public persistence API that offers generalized way of storing data. Data Providers are special as they force a certain format of data to be stored in the persistence API without being tied to a special storage mechanism. They simply *provide* the data for translations, configurations and permissions and add functionality around the data.
 
-Plugins will come out of plugin providers, allowing developers to add their own plugin loaders and offer wrapping interpreters for other scripting languages and interaction between them.
+Plugins will come out of plugin providers. Allowing developers to add their own plugin providers ('loaders') and offer wrapping interpreters for other scripting languages and interaction between them.
 
 Finally all kind of game logic will be covered with general providers like command providers, remoting, logging, game object data. These provider may come out of different sources, maybe the implementation, maybe other plugins. 
 
