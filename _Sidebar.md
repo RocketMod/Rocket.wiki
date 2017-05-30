@@ -1,7 +1,6 @@
-* [[Home]]
+## [[Home]]
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
-* [[Licensing]]
 
 ## Sandbox
   * [[Sandbox Migration Guide]]
