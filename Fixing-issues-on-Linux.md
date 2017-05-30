@@ -1,10 +1,9 @@
-**RocketLauncher not found.**
+## RocketLauncher not found.
 
 This is due to RocketLauncher.exe not being in the "unturned" folder.
 
-***
 
-**No permission when launching ./start.sh or ./update.sh**
+## No permission when launching ./start.sh or ./update.sh
 
 You will need to give yourself permissions through the terminal
 
@@ -12,9 +11,14 @@ You will need to give yourself permissions through the terminal
 
 > chmod 755 start.sh
 
-***
 
-**Can't launch after update!**
+## Common issues
 
-Unturned has been changed up. There should be a Unturned_Headless_Data folder in your Unturned directory now which is where it runs the server. You should download the Rocket files and place them inside the Managed folder there.
-
+Symptoms:
+	My server crashes frequently or not so frequently during startup, runtime or shutdown. 
+	The console becomes unresponsive and output freezes completely but it does forward console input to the server instance. 
+	After being unresponsive for an unknown time period the server finally crashes with a SIGSEGV exception.
+Solution: 
+	Downgrade from Mono v4.x.x to Mono v3.12.1
+System:
+	Ubuntu 16.04, 64-bit
