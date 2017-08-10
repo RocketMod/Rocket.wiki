@@ -1,4 +1,4 @@
-Rocket was created by fr34kyn01535 at the end of December 2014. fr34kyn01535 was initially helping Kunii with the kLoader when he started forking it to make major modifications and improvements. When he figured that the required changes were not longer just a contribution to kLoader but a complete rewrite he set up the community around the newborn modding framework later called Rocket.
+Rocket was published by fr34kyn01535 at the end of December 2014. fr34kyn01535 was initially helping Kunii with the kLoader when he started forking it to make major modifications and improvements. When he figured that the required changes were not longer just a contribution to kLoader but a complete rewrite he set up the community around the newborn modding framework later called Rocket.
 
 **Maintainer**
 * [fr34kyn01535](https://github.com/fr34kyn01535)
