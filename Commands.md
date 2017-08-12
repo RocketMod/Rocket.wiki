@@ -1,4 +1,4 @@
-> **Important: Now, you can find all commands avaiable on your server on the file "Commands.config.xml", you can in this file enable/disable commands and adjust the priority. It contains also commands of plugins.**
+> **Important: Now, you can find all commands available on your server on the file "Commands.config.xml", you can in this file enable/disable commands and adjust the priority. It contains also commands of plugins.**
 
 > **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in on GitHub.**
 
