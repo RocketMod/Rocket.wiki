@@ -9,7 +9,7 @@ The implementations act as a simple wrapper around the game's core functionality
 This wiki contains useful information about how to **setup** a RocketMod server for Unturned, but also covers basics in how to **develop** custom plugins for RocketMod. Feel free to extend or correct the wiki.
 
 If you want do download the latest version of RocketMod, head over to our [website](https://rocketmod.net/get-rocket). 
-You can also browse the official plugin [repository](https://dev.rocketmod.net) there.
+You can also browse the official plugin [repository](https://rocketmod.net/plugins) there.
 								
                                                    ,:
                                                  ,' |
