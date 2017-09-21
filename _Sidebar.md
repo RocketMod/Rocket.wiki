@@ -30,11 +30,13 @@
 ## Development Guides
 ### Plugin Development
   * [[Getting Started]]
+#### Plugin Testing Environment
+  * [Local Server](https://github.com/RocketMod/Rocket/wiki/Setting-Up-a-Local-Testing-Server)
 #### Creating your first Plugin
-  * [Part1](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
-  * [Part2](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
-  * [Part3](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
-  * [Part4](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
+  * [Commands](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin)
+  * [Actions Per Game Update](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-2)
+  * [Configuration](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-3)
+  * [Logging](https://github.com/RocketFoundation/Rocket/wiki/Creating-a-Rocket-Plugin-Part-4)
 ### Rocket Development
   * [[Debugging Rocket]]
 
