@@ -9,7 +9,6 @@ This is a list of all of the commands available in Rocket.  This does not includ
 ### Admin
 * **/admin** **&lt;player>** - adds the specified player to admin list
 * **/broadcast** **&lt;message>** - broadcasts a message to server
-* **/exec** **&lt;command>** - executes command from console
 * **/exit** - disconnects you from server
 * **/god** - turns on and off god mode
 * **/heal [player]** - heals a given player / leave blank for self-heal
