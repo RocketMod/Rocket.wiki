@@ -1,4 +1,4 @@
-> **Important: The examples in here may be outdated, feel free to help us keeping them up to date, you can simply edit them if you are logged in on GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of the plugins on https://rocketmod.net/plugins**
+> **Important: The examples in here may be outdated, feel free to help us keep them up to date, you can simply edit them if you are logged in on GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of the plugins on https://rocketmod.net/plugins**
 
 ***
 
@@ -14,13 +14,13 @@ Brilliant! Now that you have all the required components its time to get started
 
 ### Setting Up Your Project
 
-Alright! Time to get down to business. This tutorial will be written for VS17, but should be easy enough to follow along with if you are using another IDE.
+Alright! Time to get down to business. This tutorial will be written for VS17 but should be easy enough to follow along with if you are using another IDE.
 
 When you open VS you should be met by this screen:
 
 <a href="https://cdn.discordapp.com/attachments/304384664230166529/360334786553839626/unknown.png" target="_blank"><img src="https://cdn.discordapp.com/attachments/304384664230166529/360334786553839626/unknown.png" border="0" alt="- Image -"></a>
 
-Now the next thing you want to do is create a new project.  Go to File -> New -> Project... (or Ctrl+Shift+N).  Make sure you select a Class Library (.NET Framework) and that the target framework is .NET Framework 3.5 as that will create a .dll file that will run correctly with Unturned.  Edit the name for what your project will be and click okay.  For this, I named it, "sample".
+Now the next thing you want to do is create a new project.  Go to File -> New -> Project... (or Ctrl+Shift+N).  Make sure you select a Class Library (.NET Framework) and that the target framework is .NET Framework 3.5 as that will create a .dll file that will run correctly with Unturned and Rocket.  Edit the name for what your project will be and click okay.  For this, I named it, "sample".
 
 <a href="https://cdn.discordapp.com/attachments/304384664230166529/360335278251966465/unknown.png" target="_blank"><img src="https://cdn.discordapp.com/attachments/304384664230166529/360335278251966465/unknown.png" border="0" alt="- Image -"></a>
 
@@ -30,11 +30,12 @@ Now you should have this screen.
 
 Make sure you have the Solution Explorer open as this is the easiest way to add references.  If you don't have it open, go to View and click on Solution Explorer.  Then right click on References in it and click Add Reference.
 
-Now this picture shows the references when added.  You will need to browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
+Now, this picture shows the references when added.  You will need to browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
 You will need the following files from the [latest Rocket release](https://rocketmod.net/downloads/):
 * Rocket.API.dll 
 * Rocket.Core.dll 
 * Rocket.Unturned.dll 
+
 And the following files from your own Unturned Installation (found at Unturned\Unturned_Data\Managed):
 * Assembly-CSharp.dll
 * ASsembly-CSharp-firstpass.dll
