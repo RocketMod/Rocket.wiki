@@ -1,9 +1,7 @@
 ## [[Home]]
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
-
-## [[Sandbox]]
-  * [[Sandbox Migration Guide]]
+igration Guide]]
 #### API
  * [[Eventing]]
  * [[Persistence]]
