@@ -15,9 +15,15 @@ Download the latest Rocket from [here](https://rocketmod.net/get-rocket) and unz
 Start the Unturned 3 server because Rocket will create files and directories that you'll need.
 
 ## Installation of additional Plugins
-You can get additional plugins [here](https://dev.rocketmod.net). Place the plugins and any libraries into the folder 
+You can get additional plugins [here](https://hub.rocketmod.net). Place the plugins and any libraries into the folder
+
+For plugins
 ```
 Servers\<Instance>\Rocket\Plugins
+```
+For libraries
+```
+Servers\<Instance>\Rocket\Libraries
 ```
 > Note: A Plugin creates a directory containing configuration file(s) when Rocket loads the plugin.   
 > Note: Rocket can load plugins without restarting the server. Simply type `rocket load <Plugin>` in the CLI. 
