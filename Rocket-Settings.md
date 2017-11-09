@@ -29,7 +29,7 @@ This is the password you have to login with.
 Interval in seconds the server is automaticly shutdown (in order to restart with an external restart script for example).
 
 ### WebConfigurations
-URI to the WebConfigurations XML, if set Rocket will initially retreive it from there.
+URI to the WebConfigurations XML, if set Rocket will initially retreive it from there. (There is an example (here)[https://gist.github.com/fr34kyn01535/802cf6c5ce62428c47fe].)
 
 ### WebPermissions
 WebPermissions is a feature that allows you to host a list of groups on a web server. This enables server administrators to map the groups to groups from a forum software - for example, and makes it easier to distribute one set of groups & permissions across multiple servers. The hosted permissions contains the following the same as the generated config file. Remember this, as the format of the permission file can change, and the web permissions output then has to be changed accordingly.
