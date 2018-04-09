@@ -12,9 +12,6 @@ public MyDatabaseContext : DatabaseContext
     public MyDatabaseContext(IRocketPlugin plugin, IDatabaseProvider provider) : base(plugin, provider)
     {
     }
-
-    public Table<MyTable> MyTable => GetTable<MyTable>();
-    public Table<PlayerScore> PlayerScores => GetTable<PlayerScore>();
 }
 ```
 
@@ -32,6 +29,17 @@ if(result.State == ContextInitializationState.CONNECTED)
 # Tables
 After you have got a database context, you can create a table. Just add a `public Table<MyTable> MyTable => GetTable<MyTable>();` to your context class. A context can have multiple tables.
 
+```cs
+public MyDatabaseContext : DatabaseContext
+{
+    public MyDatabaseContext(IRocketPlugin plugin, IDatabaseProvider provider) : base(plugin, provider)
+    {
+    }
+
+    public Table<MyTable> MyTable => GetTable<MyTable>();
+    public Table<PlayerScore> PlayerScores => GetTable<PlayerScore>();
+}
+```
 Create a class which extends database and has properties setup like this:
 ```cs
 [Table]
