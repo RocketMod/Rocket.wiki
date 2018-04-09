@@ -4,9 +4,9 @@
 
 ## [[Sandbox]]
   * [[Sandbox Migration Guide]]
-#### API
+#### Rocket.API
  * [[Eventing]]
- * [[Persistence]]
+ * [[Database]]
 #### [[Providers]]
  * [[Logging Provider]]
  * [[Remoting Provider]]
