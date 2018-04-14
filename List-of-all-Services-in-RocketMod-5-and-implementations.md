@@ -1,11 +1,12 @@
-* IChatManager
-* IChatHandler
-* IChatProvider
-* IConfiguration
-* IEventManager
-* ITranslations
-* ILogging
-* IPermissionsManager
-* IPlayerManager
-* IPluginManager
-* ITaskScheduler
+RocketMod 5:
+  * IChatManager
+  * IChatHandler
+  * IChatProvider
+  * IConfiguration
+  * IEventManager
+  * ITranslations
+  * ILogging
+  * IPermissionsManager
+  * IPlayerManager
+  * IPluginManager
+  * ITaskScheduler
