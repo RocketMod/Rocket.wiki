@@ -2,8 +2,8 @@
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
 
-## [[Rocket 5]]
-  * [[Rocket 5 Migration Guide]]
+## [[RocketMod 5]]
+  * [[RocketMod 5 Migration Guide]]
 #### Rocket.API
  * [[Eventing]]
  * [[Database]]
