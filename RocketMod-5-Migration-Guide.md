@@ -1,6 +1,8 @@
-When migrating to the new RocketMod 5, you should first reference the new assemblies. Do not forget to add a reference to `Rocket.Plugins.Native.dll` (there should be also references to `Rocket.API.dll`, `Rocket.Core.dll` and `Rocket.Unturned.dll`).
+When migrating to RocketMod 5, you should firstly reference the NuGet packages: Rocket.API, Rocket.Core and (if your plugin depends on Rocket.Unturned features or the Unturned dlls) Rocket.Unturned.
  
-After that, change the `<MyPlugin> : RocketPlugin<X>` part of your main plugin file to  `<MyPlugin> : NativeRocketPlugin<X>`.
+Please read [[Services]] before continuing.
+
+After that, change `<MyPlugin> : RocketPlugin<X>` part of your main plugin file to  `<MyPlugin> : Plugin`.
 
 Now update your API usage, below you can see what has changed.
 
@@ -8,21 +10,15 @@ Now update your API usage, below you can see what has changed.
 
 | **Old API**                                     | **New API**                             |
 |-------------------------------------------------|-----------------------------------------|
-| UnturnedChat.Say                                | R.Implementation.Chat.Say               |
-| RocketPlugin<>                                  | NativeRocketPlugin<>                    |
+| UnturnedChat                                    | [[ChatManager]]                         |
+| RocketPlugin<>                                  | Plugin                                  |
 | IRocketCommand.Execute(IRocketPlayer, string[]) | IRocketCommand.Execute(ICommandContext) |
-| R.Translation                                   | R.Translations                          |
-| Logger.Debug / Logger.Info ...                  | R.Logger.Log                            |
-| Any event (OnXXXX) (e.g. OnPlayerConnected)     | See new [[Event API]]                   |
-| IRocketPermissionsProvider                      | IRocketPermissionDataProvider           |
+| R.Translation                                   | [[Translations]]                        |
+| Logger.Debug / Logger.Info ...                  | [[Logging]]                             |
+| Any event (OnXXXX) (e.g. OnPlayerConnected)     | [[Event API]]                           |
+| IRocketPermissionsProvider                      | [[Permissions]]                         |
 
 # Permission changes
 For better provider integrations `bool IRocketPermissionsProvider.HasPermission(IRocketPlayer, List<string>)` has been changed to `PermissionResult IRocketPermissionDataProvider.HasPermission(IRocketPlayer, string)`. PermissionResult can return "Grant" (explicit allow), "Deny" (explicit disallow) or "Default" (not set; should be handled the same as "Deny" but is up to the plugin using it).
 
-Permission plugins will have to implement a provider extending `IRocketPermissionDataProvider` and register it.
-
-# Events
-See [[Event API]]
-
-# Providers
-See [[Providers]]
+Permission plugins will have to implement a provider extending `IPermissionManager` and register it.
