@@ -10,7 +10,7 @@ Do not forget to call `EventManager.AddEventListener(YourPlugin, YourIListener)`
 
 ### Example listener class
 
-```
+```cs
 public class MyEventListener : IEventListener<PlayerConnectedEvent>, IEventListener<PlayerChatEvent>
 {
     private IChatManager manager;
