@@ -13,6 +13,7 @@
  * [[PluginManager]]
  * [[PermissionManager]]
  * [[Configurations]]
+ * [[Scheduling]]
 ## Administrative Guides
   * [[Rocket Settings]]
   * [[Commands]]
