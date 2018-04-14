@@ -6,13 +6,13 @@
 ### Guides
   * [[RocketMod 5 Migration Guide]]
 ### Rocket.API
- * [[Eventing]]
  * [[Database]]
 ### [[Services]]
+ * [[Eventing]]
  * [[Logging]]
  * [[Remoting]]
  * [[PluginManager]]
- * [[PermissionManager]]
+ * [[Permissions]]
  * [[Configurations]]
  * [[Scheduling]]
  * [[Translations]]
