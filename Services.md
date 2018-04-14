@@ -62,10 +62,15 @@ public interface IMyService
 ```
 If your service is a handler, make it inherit from `IHandler`.
 
-After that add an implementation:
+After that add an implementation (the implementation can get other dependencies via Depenedency Injection):
 ```cs
 public class MyService : IMyService
 {
+    private readonly IChatManager chatManager;
+    public MyService(IChatManager chatManager) 
+    {
+       this.chatManager = chatManager; 
+    }
     public bool MyMethod(string parameter) 
     {
         // Do something
