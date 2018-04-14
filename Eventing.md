@@ -13,16 +13,16 @@ You have to register your event listener with `EventManager.AddEventListener(You
 ```cs
 public class MyEventListener : IEventListener<PlayerConnectedEvent>, IEventListener<PlayerChatEvent>
 {
-    private IChatManager manager;
-    public MyEventListener(IChatManager manager)
+    private IChatManager chatManager;
+    public MyEventListener(IChatManager chatManager)
     {
-        this.manager = manager;
+        this.chatManager = chatManager;
     }
 
     [EventHandler]
     public void HandleEvent(IEventEmitter emitter, PlayerConnectedEvent @event)
     {
-        manager.Broadcast(@event.Player.Name + " joined");
+        chatManager.Broadcast(@event.Player.Name + " joined");
     }
 
     [EventHandler]
@@ -32,6 +32,26 @@ public class MyEventListener : IEventListener<PlayerConnectedEvent>, IEventListe
         {
             @event.IsCancelled = true;
         }
+    }
+    
+    public bool ContainsBadWord(string message)
+            => return message.Contains("Trojaner");
+}
+
+public class MyPlugin : Plugin
+{
+    private readonly IChatManager chatManager;
+    private readonly IEventManager eventManager;
+
+    public HelloWorldPluginMain(IDependencyContainer container, IChatManager chatManager, IEventManager eventManager) : base("HelloWorldPlugin", container)
+    {
+        this.chatManager = chatManager;
+        this.eventManager = eventManager;
+    }
+
+    protected override void OnLoad()
+    {
+        eventManager.AddEventListener(this, new MyEventListener(chatManager));
     }
 }
 ```
