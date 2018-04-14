@@ -11,3 +11,5 @@ public class MyPlugin : Plugin
     }
 }
 ```
+
+To register your own logger, see [[Services]].
