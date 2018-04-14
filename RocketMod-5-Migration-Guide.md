@@ -1,5 +1,6 @@
 When migrating to RocketMod 5, you should firstly reference the NuGet packages: Rocket.API, Rocket.Core and (if your plugin depends on Rocket.Unturned features or the Unturned dlls) Rocket.Unturned.
- 
+You will have to reference UnityEngine.dll yourself as we can not provide it because of licensing issues.
+
 Please read [[Services]] before continuing.
 
 After that, change `<MyPlugin> : RocketPlugin<X>` part of your main plugin file to  `<MyPlugin> : Plugin`.
