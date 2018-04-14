@@ -2,9 +2,10 @@ Rocket was published by fr34kyn01535 at the end of December 2014. fr34kyn01535 w
 
 **Maintainer**
 * [fr34kyn01535](https://github.com/fr34kyn01535)
+* [Trojaner](https://github.com/Trojaner25)
 
 **Active Contributors**
-* [Trojaner](https://github.com/Trojaner25)
+* [ChubbyQuokka](https://github.com/ChubbyQuokka)
 
 **Contributors**
 * [Zamirathe](https://github.com/Zamirathe)
@@ -15,6 +16,7 @@ Rocket was published by fr34kyn01535 at the end of December 2014. fr34kyn01535 w
 * [mullen1200](https://github.com/mullen1200)
 * [Sadusko](https://github.com/Sadusko)
 * [Kr4ken-9](https://github.com/Kr4ken-9)
+* [Trojaner](https://github.com/Trojaner25)
 
 **Special Thanks**
 * [Nelson](https://github.com/SDGNelson) - Breaking Rocket now and then
