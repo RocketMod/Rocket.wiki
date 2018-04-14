@@ -6,9 +6,12 @@ The following services are expected to be implemented (see [[Services]] for regi
 * ITaskScheduler //This is not needed if you use UnityEngine or UnrealEngine packages
 * IChatManager
 * IPlayerManager
+* IImplementation
 
 The following events **must** be implemented:
 * ImplementationReadyEvent
 
+When your assembly loads, call `Runtime.Bootstrap()`. If everything works, your `Implementation.Load()` will be called.
+You need to load plugins from each `IPluginManager` at this point using `IPluginManager.Init()`.
 
 You can visist [Rocket.Unturned](https://github.com/RocketMod/Rocket.Unturned) for an example implementation.
