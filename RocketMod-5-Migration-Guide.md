@@ -15,7 +15,7 @@ Now update your API usage, below you can see what has changed.
 | IRocketCommand.Execute(IRocketPlayer, string[]) | IRocketCommand.Execute(ICommandContext) |
 | R.Translation                                   | [[Translations]]                        |
 | Logger.Debug / Logger.Info ...                  | [[Logging]]                             |
-| Any event (OnXXXX) (e.g. OnPlayerConnected)     | [[Event API]]                           |
+| Any event (OnXXXX) (e.g. OnPlayerConnected)     | [[Eventing]]                            |
 | IRocketPermissionsProvider                      | [[Permissions]]                         |
 
 # Permission changes
