@@ -76,9 +76,13 @@ You can trigger your event like this:
 ```cs
 MyEvent @event = new MyEvent();
 @event.SomeData = data; 
-eventManager.Emit(plugin, @event); // plugins listening to events can change "SomeData"
+eventManager.Emit(plugin, @event, 
+(sender, e) => {
+   //event finished and all callbacks were called
+   if(@event.IsCancelled) //if your event extends ICancellableEvent
+      return;
+   // do something with @event.SomeData        
+}); // plugins listening to events can change "SomeData"
 
-if(@event.IsCancelled) //if your event extends ICancellableEvent
-   return;
-// do something with @event.SomeData 
+
 ```
