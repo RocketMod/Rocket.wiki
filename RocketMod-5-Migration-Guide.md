@@ -7,6 +7,7 @@ After that, change `<MyPlugin> : RocketPlugin<X>` part of your main plugin file 
 Now update your API usage, below you can see what has changed.
 
 # Common API Changes
+
 |-------------------------------------------------|-----------------------------------------|
 | **Old API**                                     | **New API**                             |
 |-------------------------------------------------|-----------------------------------------|
