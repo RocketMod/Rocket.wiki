@@ -1,4 +1,6 @@
-Rocket was published by fr34kyn01535 at the end of December 2014. fr34kyn01535 was initially helping Kunii with the kLoader when he started forking it to make major modifications and improvements. When he figured that the required changes were not longer just a contribution to kLoader but a complete rewrite he set up the community around the newborn modding framework later called Rocket. In April 2018 Rocket was completely rewritten from scratch by Trojaner and fr34kyn01535 to fix issues of the older RocketMod. 
+RocketMod was published by fr34kyn01535 at the end of December 2014. fr34kyn01535 was initially helping Kunii with the kLoader when he started forking it to make major modifications and improvements. When he figured that the required changes were not longer just a contribution to kLoader but a complete rewrite he set up the community around the newborn modding framework later called RocketMod. 
+
+In April 2018 RocketMod was completely rewritten from scratch by Trojaner and fr34kyn01535 to fix issues of the older RocketMod. 
 
 **Maintainer**
 * [fr34kyn01535](https://github.com/fr34kyn01535)
