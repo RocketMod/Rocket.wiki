@@ -11,8 +11,6 @@
 ### [[Services]]
  * [[Eventing]]
  * [[Logging]]
- * [[Remoting]]
- * [[PluginManager]]
  * [[Permissions]]
  * [[Configurations]]
  * [[Scheduling]]
