@@ -1,10 +1,10 @@
-With RocketMod 5 the [Ioc pattern](https://stackoverflow.com/questions/3058/what-is-inversion-of-control) is used.
+With RocketMod 5 the [IoC pattern](https://stackoverflow.com/questions/3058/what-is-inversion-of-control) is used.
 
 # Getting Dependencies / Services
 For example, if you want to access the IChatManager, you can use any of these 2 ways:
 
 1. Using Dependency Injection (preferred way):
-```
+```cs
     public class MyPlugin : Plugin
     {
         private readonly IChatManager chatManager;
@@ -25,7 +25,7 @@ For example, if you want to access the IChatManager, you can use any of these 2 
 ```
 
 2. Using IoC Container:
-```
+```cs
     public class MyPlugin : Plugin
     {
         private readonly IChatManager chatManager;
