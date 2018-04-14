@@ -102,7 +102,7 @@ Other plugins can now add IMyService to their constructor or use container.Get<I
 # Difference between Transient and Singleton dependencies
 Singleton dependencies share the same instance across all injections. Transient dependencies are always created new on each injection.
 
-For example, IConfiguration and ITranslations are transient, because plugins don't share configs. Each IConfiguration and ITranslation is created new on each `container.Get<>` or injection to constructor. Meanwhile, stuff like IEventManager and IPermissionManagers are shared, because these are always the same for all plugins.
+For example, IConfiguration and ITranslations are transient, because plugins don't share the same config. Each IConfiguration and ITranslation is created new on each `container.Get<>` or injection to constructor. Meanwhile, stuff like IEventManager and IPermissionManagers are shared, because these are always the same for all plugins.
 
 # Mapping names
 When getting or setting dependencies, you can use mapping names. For example, to get JsonConfiguration and not the default configuration, you can use `container.Get<IConfiguration>("json")`. When the mapping name is `null`, it will be the default provider for that interface when no mapping name is given (and the one used for dependency injection).
