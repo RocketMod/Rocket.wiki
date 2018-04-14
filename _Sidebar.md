@@ -2,18 +2,22 @@
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
 
-## [[RocketMod 5]]
+# [[RocketMod 5]]
+### Guides
   * [[RocketMod 5 Migration Guide]]
-#### Rocket.API
+### Rocket.API
  * [[Eventing]]
  * [[Database]]
-#### [[Services]]
+### [[Services]]
  * [[Logging]]
  * [[Remoting]]
  * [[PluginManager]]
  * [[PermissionManager]]
  * [[Configurations]]
  * [[Scheduling]]
+ * [[Translations]]
+
+# RocketMod 4
 ## Administrative Guides
   * [[Rocket Settings]]
   * [[Commands]]
