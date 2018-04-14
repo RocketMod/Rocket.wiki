@@ -7,7 +7,7 @@ After that, change `<MyPlugin> : RocketPlugin<X>` part of your main plugin file 
 Now update your API usage, below you can see what has changed.
 
 # Common API Changes
-
+|-------------------------------------------------|-----------------------------------------|
 | **Old API**                                     | **New API**                             |
 |-------------------------------------------------|-----------------------------------------|
 | UnturnedChat                                    | [[ChatManager]]                         |
@@ -17,7 +17,9 @@ Now update your API usage, below you can see what has changed.
 | Logger.Debug / Logger.Info ...                  | [[Logging]]                             |
 | Any event (OnXXXX) (e.g. OnPlayerConnected)     | [[Eventing]]                            |
 | IRocketPermissionsProvider                      | [[Permissions]]                         |
-
+| R and U                                         | [[Services]]                            |
+| Plugin.Configuration                            | [[Configurations]]                      |
+|-------------------------------------------------|-----------------------------------------|
 # Permission changes
 For better provider integrations `bool IRocketPermissionsProvider.HasPermission(IRocketPlayer, List<string>)` has been changed to `PermissionResult IRocketPermissionDataProvider.HasPermission(IRocketPlayer, string)`. PermissionResult can return "Grant" (explicit allow), "Deny" (explicit disallow) or "Default" (not set; should be handled the same as "Deny" but is up to the plugin using it).
 
