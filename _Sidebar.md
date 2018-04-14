@@ -2,8 +2,8 @@
 * [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
 * [[Contributors]]
 
-## [[Sandbox]]
-  * [[Sandbox Migration Guide]]
+## [[Rocket 5]]
+  * [[Rocket 5 Migration Guide]]
 #### Rocket.API
  * [[Eventing]]
  * [[Database]]
