@@ -104,6 +104,8 @@ public void Register(IDependencyContainer container, IDependencyResolver resolve
 
 Other plugins can now add IMyService to their constructor or use container.Get<IMyService>!
 
+You can also implement a [[built in service | List of all Services in RocketMod 5 and implementations]] and replace it this way.
+
 # Difference between Transient and Singleton dependencies
 Singleton dependencies share the same instance across all injections. Transient dependencies are always created new on each injection.
 
