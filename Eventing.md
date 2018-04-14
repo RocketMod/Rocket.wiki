@@ -1,4 +1,4 @@
-The default C# events used with old Rocket API were very limited. It was not possible to have prioritized events. The new API allows controlling lifespan and execution order of events.
+The default C# events used with old RocketMod 4 were very limited. It was not possible to have prioritized events. The new API allows controlling lifespan and execution order of events.
 
 ## Listening for events
 To listen to events, you will have to create a class which implements `IListener`. 
@@ -6,27 +6,27 @@ Add methods for your events, e.g. `OnPlayerConnected` (the name of the method is
 The method may only have one parameter, which is the event class it wants to listen to.
 Add `[EventHandler]` attribute to your method so it can be registered as listener method.
 
-Do not forget to call `EventManager.RegisterEvents(IListener, IRocketPlugin)` on plugin load to register your events. 
-
+Do not forget to call `EventManager.AddEventListener(YourPlugin, YourIListener)` on plugin load to register your events. 
 
 ### Example listener class
 
 ```
-public class MyEventListener : IListener
+public class MyEventListener : IEventListener<PlayerConnectedEvent>, IEventListener<PlayerChatEvent>
 {
-    public void Register(IRocketPlugin plugin)
+    private IChatManager manager;
+    public MyEventListener(IChatManager manager)
     {
-        EventManager.RegisterEvents(this, plugin);
+        this.manager = manager;
     }
 
     [EventHandler]
-    public void OnPlayerConnected(PlayerConnectedEvent @event)
+    public void HandleEvent(IEventEmitter emitter, PlayerConnectedEvent @event)
     {
-        R.Implementation.Chat.Say("Hello, " + @event.Player.DisplayName + "!");
+        manager.BroadCast(@event.Player.Name + " joined");
     }
 
     [EventHandler]
-    public void OnPlayerChat(PlayerChatEvent @event)
+    public void HandleEvent(IEventEmitter emitter, PlayerChatEvent @event)
     { 
         if(ContainsBadWord(@event.Message))
         {
@@ -36,26 +36,49 @@ public class MyEventListener : IListener
 }
 ```
 
-```
-MyEventListener listener = new MyEventListener();
-listener.Register(this);
-```
-
 ## Event priorities and cancellation
 EventHandlers can have priorities by using `[EventHandler(Priority = EventPriority.X)]`
-The method with `LOWEST` will be executed first, and `MONITOR` will be executed last. `MONITOR` should be only be used by listener which do not do any changes.
+The method with `Lowest` will be executed first, and `Monitor` will be executed last. `Monitor` should be only be used by listener which do not do any changes.
 If any event listener decides to cancel the event before your event listener is called, your listener will not be called.
 You can use `[EventHandler(IgnoreCancelled = true)]` to receive cancelled events. This also allows you to un-cancel events by setting `Event.IsCancelled` to false.
 
 ## Creating custom events (e.g. for other plugins)
-Create a new class which extends `Rocket.API.Event.Event`. If you want to have it cancellable, add `ICancellableEvent` to it. You can trigger your event like this:
+Create a new class which extends `Rocket.API.Eventing.Event`. If you want to have it cancellable, add `ICancellableEvent` to it. 
 
+```cs
+public class MyEvent: Event, ICancellableEvent
+{
+        public string SomeData { get; set; }
+
+        public MyEvent() : this(true)
+        {
+
+        }
+
+        public MyEvent(bool global = true) : base(global)
+        {
+        }
+
+        public MyEvent(EventExecutionTargetContext executionTarget = EventExecutionTargetContext.Sync, bool global = true) : base(executionTarget, global)
+        {
+        }
+
+        public MyEvent(string name = null, EventExecutionTargetContext executionTarget = EventExecutionTargetContext.Sync, bool global = true) : base(name, executionTarget, global)
+        {
+        }
+
+        public bool IsCancelled { get; set; }
+}
 ```
+
+You can trigger your event like this:
+
+```cs
 MyEvent @event = new MyEvent();
-@event.Data = data; 
-@event.Fire(); // plugins listening to events can change "Data"
+@event.SomeData = data; 
+eventManager.Emit(plugin, @event); // plugins listening to events can change "SomeData"
 
 if(@event.IsCancelled) //if your event extends ICancellableEvent
    return;
-// do something with @event.Data 
+// do something with @event.SomeData 
 ```
