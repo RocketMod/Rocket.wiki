@@ -102,9 +102,11 @@ public void Register(IDependencyContainer container, IDependencyResolver resolve
 }
 ```
 
-Other plugins can now add IMyService to their constructor or use container.Get<IMyService>!
+Other plugins can now add IMyService to their constructor or use container.Get<IMyService>(<mapping name>)!
 
 You can also implement a [[built in service | List of all Services in RocketMod 5 and implementations]] and replace it this way.
+
+For information about mapping names, see below.
 
 # Difference between Transient and Singleton dependencies
 Singleton dependencies share the same instance across all injections. Transient dependencies are always created new on each injection.
@@ -113,3 +115,5 @@ For example, IConfiguration and ITranslations are transient, because plugins don
 
 # Mapping names
 When getting or setting dependencies, you can use mapping names. For example, to get JsonConfiguration and not the default configuration, you can use `container.Get<IConfiguration>("json")`. When the mapping name is `null`, it will be the default provider for that interface when no mapping name is given (and the one used for dependency injection).
+
+Make sure that your own services always have at least 2 mapping names: one unique to identify your provider and one which is set to `null` so it will act as default service implementation
