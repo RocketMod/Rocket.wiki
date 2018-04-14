@@ -1,0 +1,11 @@
+* IChatManager
+* IChatHandler
+* IChatProvider
+* IConfiguration
+* IEventManager
+* ITranslations
+* ILogging
+* IPermissionsManager
+* IPlayerManager
+* IPluginManager
+* ITaskScheduler
