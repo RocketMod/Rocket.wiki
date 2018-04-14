@@ -22,7 +22,7 @@ public class MyEventListener : IEventListener<PlayerConnectedEvent>, IEventListe
     [EventHandler]
     public void HandleEvent(IEventEmitter emitter, PlayerConnectedEvent @event)
     {
-        manager.BroadCast(@event.Player.Name + " joined");
+        manager.Broadcast(@event.Player.Name + " joined");
     }
 
     [EventHandler]
