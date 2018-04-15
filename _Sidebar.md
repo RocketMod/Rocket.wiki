@@ -5,7 +5,7 @@
 # [[RocketMod 5]]
 ### Guides
   * [[RocketMod 5 Migration Guide]]
-  * [[Making own implementation]]
+  * [[Making your own implementation]]
 ### Rocket.API
  * [[Database]]
 ### [[Services]]
