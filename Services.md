@@ -116,4 +116,9 @@ For example, IConfiguration and ITranslations are transient, because plugins don
 # Mapping names
 When getting or setting dependencies, you can use mapping names. For example, to get JsonConfiguration and not the default configuration, you can use `container.Get<IConfiguration>("json")`. When the mapping name is `null`, it will be the default provider for that interface when no mapping name is given (and the one used for dependency injection).
 
-Make sure that your own services always have at least 2 mapping names: one unique to identify your provider and one which is set to `null` so it will act as default service implementation
+Make sure that your own services always have at least 2 mapping names: one unique to identify your provider and one which is set to `null` so it will act as default service implementation.
+
+**NOTE**: If you are registering one of the following providers, DO NOT INCLUDE "null" MAPPING (your providers name as mapping name).
+* IPermissionsProvider
+* ICommandHandler
+* ICommandProvider
