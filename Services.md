@@ -122,3 +122,5 @@ Make sure that your own services always have at least 2 mapping names: one uniqu
 * IPermissionsProvider
 * ICommandHandler
 * ICommandProvider
+
+These services are automatically proxied. See [[Service Proxy]] for more information.
