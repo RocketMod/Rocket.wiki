@@ -20,6 +20,10 @@ Now update your API usage, below you can see what has changed.
 | IRocketPermissionsProvider                      | [[Permissions]]                         |
 | R and U                                         | [[Services]]                            |
 | Plugin.Configuration                            | [[Configurations]]                      |
+| Update(), FixedUpdate(), etc...                 | [[Scheduling]]                          |
+
+# MonoBehaviours
+If you want to make true universal plugins, you should avoid using MonoBehaviour under all circumstances. You can use the [[TaskScheduler | Scheduling]] instead. Only use MonoBehaviours if you need to add components which need access to other component data and hooks (e.g. OnCollision, Rigidbodies, etc).
 
 # Permission changes
 For better provider integrations `bool IRocketPermissionsProvider.HasPermission(IRocketPlayer, List<string>)` has been changed to `PermissionResult IRocketPermissionDataProvider.HasPermission(IRocketPlayer, string)`. PermissionResult can return "Grant" (explicit allow), "Deny" (explicit disallow) or "Default" (not set; should be handled the same as "Deny" but is up to the plugin using it).
