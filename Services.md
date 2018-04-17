@@ -1,4 +1,4 @@
-With RocketMod 5 the [IoC pattern](https://stackoverflow.com/questions/3058/what-is-inversion-of-control) is used.
+RocketMod 5 uses the [IoC pattern](https://stackoverflow.com/questions/3058/what-is-inversion-of-control).
 
 # Getting Dependencies / Services
 For example, if you want to access the IChatManager, you can use any of these 2 ways:
