@@ -6,7 +6,7 @@ Rocket.API:
   * IDependencyContainer
   * IEconomyProvider
   * IEventManager
-  * ILogging
+  * ILogger
   * IPermissionsManager
   * IPlayerManager
   * IPluginManager
