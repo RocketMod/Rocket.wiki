@@ -1,3 +1,6 @@
+** OUTDATED **
+This page has not been updated for RocketMod 5. It will be updated once RocketMod 5 supports Databases.
+
 Rocket has an ORM API (based on Linq to Sql) so plugins do not have to deal with database connections.
 The API is abstract and all you need to care about is creating some classes. 
 Connections, credentials etc are all managed by Rocket.
