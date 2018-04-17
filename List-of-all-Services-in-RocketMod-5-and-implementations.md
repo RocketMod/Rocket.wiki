@@ -1,4 +1,4 @@
-RocketMod 5:
+Rocket.API:
   * IChatManager
   * IChatHandler
   * IChatProvider
@@ -6,9 +6,9 @@ RocketMod 5:
   * IDependencyContainer
   * IEconomyProvider
   * IEventManager
-  * ITranslations
   * ILogging
   * IPermissionsManager
   * IPlayerManager
   * IPluginManager
   * ITaskScheduler
+  * ITranslations
