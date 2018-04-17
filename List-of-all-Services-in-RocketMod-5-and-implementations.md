@@ -3,6 +3,7 @@ RocketMod 5:
   * IChatHandler
   * IChatProvider
   * IConfiguration
+  * IDependencyContainer
   * IEconomyProvider
   * IEventManager
   * ITranslations
