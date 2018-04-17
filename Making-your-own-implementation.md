@@ -1,4 +1,4 @@
-With RocketMod it is very easy to implement to your own game:
+With RocketMod it is very easy to implement your own game:
 First import Rocket.API, Rocket.Core, Rocket.Runtime and (if you use .NET 3.5) Rocket.Compability from NuGet.
 If you use UnityEngine or UnrealEngine, make sure you also import Rocket.UnityEngine or Rocket.UnrealEngine.
 
