@@ -60,7 +60,6 @@ public interface IMyService
     bool MyMethod(string parameter);
 }
 ```
-If your service is a handler, make it inherit from `IHandler`.
 
 After that add an implementation (the implementation can get other dependencies via Depenedency Injection):
 ```cs
