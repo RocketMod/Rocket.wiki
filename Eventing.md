@@ -56,6 +56,10 @@ public class MyPlugin : Plugin
 }
 ```
 
+**Note:** Execution order of events is like this:
+`Lowest -> Low -> Normal -> High -> Highest -> Monitor`
+You should only use monitor when it does not impact anything ingame, for example you can use it for logging purposes.
+
 ## Listening with Callbacks
 
 ## Event priorities and cancellation
