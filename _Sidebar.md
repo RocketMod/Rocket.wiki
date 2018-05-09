@@ -1,6 +1,5 @@
 ## [[Home]]
-* [FAQ](https://github.com/RocketMod/Rocket/issues?q=label%3Afaq+is%3Aclosed)
-* [[Contributors]]
+**THE GUIDES HAVE MOVED TO https://rocketmod.guide**
 
 # RocketMod 4
 ## Administrative Guides
