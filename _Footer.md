@@ -1,1 +1,0 @@
-RocketMod | [[Contributors]] | [License](https://github.com/RocketMod/Rocket/blob/master/Rocket.LICENSE)
