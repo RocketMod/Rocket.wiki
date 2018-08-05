@@ -1,6 +1,7 @@
 --------------
 Comment #1:
-thanks a lot,
+thanks a lot
+
 M22
 --------------
 Comment #2:
