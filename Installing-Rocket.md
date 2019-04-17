@@ -6,7 +6,7 @@ It is recommended that you start with a fresh install of Unturned 3 running the 
 We strongly recommend that you use SteamCMD instead of a Steam client to install and update Unturned 3 on your servers to reduce the load.
 You can read more about SteamCMD in their [official Wiki](https://developer.valvesoftware.com/wiki/SteamCMD). An example on how to download & update would look like this:
 ```
-steamcmd +login <username> +force_install_dir ..\Unturned +app_update 304930 +exit
+steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update 304930 +exit
 ```
 > Note: To download the "Unturned" game server you must log in with a Steam account. 
  ## Download & Install
