@@ -10,7 +10,7 @@ steamcmd +login <username> <password> +force_install_dir ..\Unturned +app_update
 ```
 > Note: To download the "Unturned" game server you must log in with a Steam account. 
  ## Download & Install
-Download the latest Rocket from [here](https://rocketmod.net/get-rocket) and unzip it into the Unturned folder.
+Download the latest Rocket from [here](https://ci.rocketmod.net/job/Rocket.Unturned/lastSuccessfulBuild/artifact/Rocket.Unturned/bin/Release/Rocket.zip) and unzip it into the Unturned folder.
 Start the Unturned 3 server because Rocket will create files and directories that you'll need.
 > Note: Do **NOT** install this in the same installation as the one you play from (which you probably downloaded with the steam client and not with SteamCMD like the top of this page told you to). Installing it in the same installation as the one you play on will cause kicks by BattlEye due to unofficial modules.
  ## Installation of additional Plugins
