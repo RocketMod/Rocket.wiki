@@ -1,1 +1,1 @@
-Maybe wana fix this RocketMod? I can just tye what ever I wan't lol.
+Maybe wana fix this RocketMod? I can just type what ever I wan't lol.
