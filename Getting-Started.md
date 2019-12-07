@@ -1,4 +1,4 @@
-> **Important: The examples in here may be outdated, feel free to help us keep them up to date, you can simply edit them if you are logged in on GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of the plugins on https://harbor.rocketmod.net/**
+> **Important: The examples in here may be outdated, feel free to help us keep them up to date, you can simply edit them if you are logged in on GitHub. To see working examples of commands, configurations, and MySQL connections check the source code of the plugins on https://rocketmod.io/**
 
 ***
 
@@ -8,7 +8,7 @@ First off we need to start with some basic requirements.
 ### Development Requirements
 Most importantly you will need a place to write your code. If you already have a C# IDE, you can skip this step. Microsoft VS Community is free, and a great tool to use if you are just getting started with C# and .NET development. You can get it [here](https://visualstudio.microsoft.com/vs/community/).
 
-Next, you need to get a hold of the Rocket API. This is your way of interacting with Unturned without making major changes to the code. You can get it [here](https://rocketmod.net/) (Make sure to download RocketMod 4, not RocketMod 5).
+Next, you need to get a hold of the Rocket API. This is your way of interacting with Unturned without making major changes to the code. You can get it [here](https://github.com/RocketMod/Rocket.Unturned/releases/latest) (Make sure to download RocketMod 4, not RocketMod 5).
 
 Brilliant! Now that you have all the required components its time to get started with actual plugin development!
 
@@ -33,7 +33,7 @@ Now click `Create` and you should soon see the following:
 Make sure you have the Solution Explorer open as this is the easiest way to add references.  If you don't have it open, go to `View` and click on `Solution Explorer`. When it's open, right click on `References` in the viewer and click `Add Reference`.
 
 Now, this picture shows the references when added.  You will need to browse to go select the files that you need to reference.  Do this for each file.  VS will then remember what you added before and you can easily select them again, which is what this shows.
-You will need the following files from the [latest RocketMod 4 release](https://rocketmod.net/):
+You will need the following files from the [latest RocketMod 4 release](https://github.com/RocketMod/Rocket.Unturned/releases/latest):
 * Rocket.API.dll 
 * Rocket.Core.dll 
 * Rocket.Unturned.dll 
